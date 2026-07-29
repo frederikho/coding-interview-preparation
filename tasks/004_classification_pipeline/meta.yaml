@@ -1,0 +1,8 @@
+id: 4
+title: "Build a churn-prediction pipeline and choose the right metric"
+topic: ml_modeling
+subtopics: [pipelines_columntransformer, train_test_discipline, classification_evaluation, feature_importance, hyperparameter_tuning]
+difficulty: hard
+estimated_minutes: 35
+status: ready
+tags: [sklearn, pipeline, columntransformer, logistic_regression, random_forest, roc_auc]

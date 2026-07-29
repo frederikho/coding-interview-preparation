@@ -1,0 +1,2001 @@
+customer_id,contract_type,tenure_months,internet_service,tech_support,num_support_calls,monthly_charges,total_charges,churn
+1,One year,10,DSL,Yes,1,44.78,435.6,0
+2,Month-to-month,46,Fiber optic,No,2,53.48,2417.94,0
+3,Month-to-month,62,Fiber optic,Yes,1,62.98,3785.62,0
+4,Month-to-month,4,DSL,Yes,1,41.71,163.49,0
+5,Month-to-month,20,DSL,No,0,31.56,609.73,0
+6,Two year,43,DSL,Yes,4,46.17,1925.97,0
+7,Two year,51,Fiber optic,Yes,1,68.97,3448.98,0
+8,Month-to-month,8,DSL,Yes,1,44.08,344.21,0
+9,Two year,6,DSL,Yes,2,37.25,215.41,0
+10,Two year,9,Fiber optic,No,2,56.31,497.42,0
+11,Month-to-month,46,Fiber optic,No,2,54.48,2409.22,0
+12,Month-to-month,11,None,Yes,1,34.11,363.22,1
+13,Two year,12,Fiber optic,No,2,63.45,757.09,1
+14,Month-to-month,4,None,No,2,16.83,64.08,1
+15,One year,4,None,Yes,2,26.45,105.09,1
+16,One year,69,Fiber optic,No,2,55.96,3713.47,0
+17,Two year,28,DSL,No,1,24.67,661.52,0
+18,Month-to-month,41,None,No,2,15.0,600.9,0
+19,One year,3,Fiber optic,No,3,57.22,165.71,1
+20,Month-to-month,6,DSL,No,1,30.29,178.4,0
+21,Month-to-month,23,Fiber optic,Yes,1,65.86,1484.75,1
+22,Month-to-month,3,Fiber optic,No,2,58.89,170.39,0
+23,Month-to-month,57,Fiber optic,No,1,51.09,2906.54,0
+24,One year,9,None,Yes,1,41.67,361.54,0
+25,Month-to-month,7,DSL,No,1,31.71,220.37,1
+26,Month-to-month,28,Fiber optic,No,2,55.93,1523.5,0
+27,Month-to-month,4,Fiber optic,Yes,0,57.62,229.66,1
+28,One year,43,DSL,No,2,29.39,1253.12,0
+29,Two year,10,Fiber optic,No,1,67.09,645.61,0
+30,One year,20,Fiber optic,No,1,59.92,1181.82,0
+31,Two year,72,DSL,Yes,5,45.0,3198.53,0
+32,Two year,14,Fiber optic,No,1,62.86,870.16,0
+33,Month-to-month,12,DSL,Yes,6,46.71,553.65,1
+34,Two year,39,None,Yes,2,19.27,751.31,0
+35,One year,16,None,Yes,3,27.19,420.96,0
+36,Month-to-month,4,Fiber optic,Yes,1,59.64,230.19,1
+37,One year,5,Fiber optic,Yes,1,61.75,297.44,0
+38,Two year,48,Fiber optic,No,3,56.57,2682.51,0
+39,Month-to-month,11,None,Yes,1,25.66,279.72,0
+40,Month-to-month,6,DSL,No,2,36.36,211.97,1
+41,Month-to-month,33,DSL,No,1,29.1,957.6,1
+42,One year,5,DSL,No,3,38.29,191.37,0
+43,Month-to-month,8,Fiber optic,Yes,2,57.91,451.06,0
+44,One year,22,Fiber optic,No,1,55.88,1181.87,0
+45,Month-to-month,1,DSL,No,1,30.87,30.45,1
+46,Month-to-month,72,DSL,Yes,3,38.21,2626.74,0
+47,Month-to-month,2,Fiber optic,No,3,51.77,100.0,0
+48,Month-to-month,17,DSL,No,2,36.78,623.84,1
+49,Month-to-month,12,None,No,4,21.37,252.21,0
+50,Month-to-month,10,DSL,No,2,42.82,413.41,1
+51,Month-to-month,20,Fiber optic,No,1,49.61,968.59,1
+52,Month-to-month,10,Fiber optic,No,4,53.25,510.06,1
+53,Month-to-month,20,Fiber optic,No,1,65.45,1306.0,1
+54,Month-to-month,64,DSL,No,2,24.06,1493.95,1
+55,One year,11,Fiber optic,No,3,48.97,526.37,1
+56,Month-to-month,7,DSL,No,2,45.1,311.19,1
+57,Two year,72,None,Yes,1,24.33,1667.29,0
+58,One year,6,None,No,0,26.6,158.23,0
+59,Month-to-month,41,DSL,No,0,31.61,1269.3,1
+60,Two year,10,Fiber optic,No,1,53.68,535.64,0
+61,Month-to-month,7,DSL,Yes,0,39.53,275.48,1
+62,One year,22,None,No,0,24.36,531.81,0
+63,One year,72,DSL,No,4,22.67,1568.7,0
+64,Month-to-month,14,DSL,No,0,30.38,405.91,1
+65,Month-to-month,45,Fiber optic,Yes,1,68.52,2997.05,0
+66,Month-to-month,8,Fiber optic,Yes,0,64.4,508.24,1
+67,Month-to-month,3,DSL,No,1,24.06,70.39,1
+68,One year,49,None,No,1,15.97,769.19,0
+69,Two year,8,DSL,Yes,1,53.69,412.23,0
+70,Month-to-month,12,Fiber optic,Yes,4,65.46,775.91,0
+71,Month-to-month,12,None,Yes,3,35.15,412.93,1
+72,Month-to-month,57,Fiber optic,No,1,60.41,3332.96,0
+73,Month-to-month,10,None,Yes,1,23.02,223.85,1
+74,One year,3,DSL,No,2,34.28,99.87,1
+75,Month-to-month,16,DSL,No,1,41.15,628.74,1
+76,Month-to-month,15,None,No,2,26.08,375.8,1
+77,One year,10,None,Yes,0,29.64,294.47,0
+78,One year,40,DSL,No,0,30.31,1208.39,0
+79,Month-to-month,70,Fiber optic,No,0,57.77,4039.57,0
+80,Month-to-month,6,DSL,Yes,1,50.08,295.94,0
+81,Month-to-month,8,DSL,Yes,0,49.3,392.67,0
+82,One year,6,Fiber optic,Yes,3,62.42,360.77,1
+83,Month-to-month,21,None,No,1,19.64,396.46,0
+84,Month-to-month,12,None,No,0,23.8,278.38,0
+85,Month-to-month,55,Fiber optic,No,0,59.28,3250.48,0
+86,Two year,4,None,No,1,15.72,62.41,1
+87,Two year,4,Fiber optic,Yes,1,71.01,283.16,1
+88,Month-to-month,8,Fiber optic,Yes,0,60.04,479.37,1
+89,Two year,12,Fiber optic,No,1,47.47,544.56,0
+90,Month-to-month,17,Fiber optic,No,3,51.18,866.37,1
+91,Two year,29,DSL,No,1,31.92,880.33,0
+92,One year,22,DSL,No,2,40.52,864.47,1
+93,One year,16,Fiber optic,Yes,2,62.12,948.88,1
+94,Month-to-month,5,Fiber optic,No,3,51.93,251.81,1
+95,Month-to-month,13,Fiber optic,No,2,57.76,741.96,0
+96,Month-to-month,32,DSL,Yes,2,46.4,1472.44,0
+97,Month-to-month,1,Fiber optic,No,0,55.27,53.9,0
+98,Two year,8,Fiber optic,No,4,49.34,387.23,1
+99,Month-to-month,2,None,Yes,1,25.53,48.95,1
+100,Month-to-month,10,Fiber optic,Yes,2,61.18,584.55,1
+101,One year,3,DSL,Yes,2,41.52,120.8,0
+102,Month-to-month,53,None,No,3,16.57,867.39,1
+103,Two year,1,None,No,1,19.53,18.73,1
+104,Month-to-month,38,None,No,2,21.08,773.23,1
+105,Month-to-month,2,None,Yes,1,38.0,73.18,1
+106,One year,4,Fiber optic,No,2,50.94,196.35,0
+107,Two year,8,DSL,No,2,43.95,346.1,0
+108,Month-to-month,29,Fiber optic,No,1,57.46,1592.12,1
+109,One year,17,DSL,Yes,1,33.91,560.38,1
+110,Month-to-month,7,Fiber optic,Yes,1,60.66,412.7,0
+111,One year,19,DSL,Yes,2,45.61,854.92,1
+112,Month-to-month,24,DSL,No,2,41.77,965.7,0
+113,Month-to-month,43,DSL,Yes,3,44.03,1864.27,0
+114,Month-to-month,40,None,No,0,20.96,799.03,0
+115,Month-to-month,2,None,Yes,0,30.96,61.39,1
+116,Month-to-month,15,DSL,Yes,2,46.29,679.0,1
+117,One year,16,DSL,Yes,2,44.84,683.9,0
+118,Month-to-month,53,Fiber optic,No,3,58.53,2985.86,0
+119,One year,2,Fiber optic,No,2,59.3,115.21,1
+120,Month-to-month,11,Fiber optic,Yes,1,65.44,712.62,1
+121,Two year,6,DSL,Yes,1,42.18,247.92,1
+122,Month-to-month,4,None,Yes,1,24.81,97.28,0
+123,One year,64,Fiber optic,Yes,1,63.83,3967.86,0
+124,One year,72,DSL,Yes,3,41.13,2933.54,0
+125,Month-to-month,36,DSL,No,1,35.68,1263.53,0
+126,Month-to-month,3,None,No,2,27.43,82.25,1
+127,Month-to-month,72,DSL,No,2,43.7,3100.97,1
+128,Month-to-month,10,DSL,Yes,3,44.28,434.06,1
+129,Month-to-month,11,None,Yes,0,27.96,296.9,1
+130,Month-to-month,19,Fiber optic,Yes,1,66.44,1251.78,0
+131,Month-to-month,55,Fiber optic,No,2,53.38,2863.88,0
+132,One year,5,None,Yes,0,27.6,137.31,0
+133,Month-to-month,71,None,Yes,3,23.88,1686.85,0
+134,Month-to-month,5,Fiber optic,Yes,0,61.86,295.45,0
+135,Two year,2,None,Yes,1,31.08,61.14,0
+136,One year,24,Fiber optic,No,3,58.62,1403.29,0
+137,Month-to-month,61,Fiber optic,No,1,54.43,3237.19,0
+138,Two year,32,DSL,No,1,32.76,1010.09,0
+139,Month-to-month,10,Fiber optic,No,1,59.51,565.76,0
+140,Month-to-month,64,Fiber optic,No,1,55.69,3472.24,1
+141,Two year,2,DSL,No,0,24.08,46.14,0
+142,Month-to-month,18,None,No,0,27.7,490.95,0
+143,Two year,14,Fiber optic,Yes,1,68.27,934.14,0
+144,Month-to-month,55,Fiber optic,Yes,0,68.84,3751.11,0
+145,Month-to-month,52,Fiber optic,No,0,61.59,3126.74,0
+146,One year,8,Fiber optic,No,1,46.6,370.78,1
+147,Two year,5,None,No,3,26.88,129.0,1
+148,Month-to-month,2,Fiber optic,Yes,1,71.01,136.66,0
+149,Month-to-month,11,DSL,No,0,39.1,415.33,1
+150,Month-to-month,20,Fiber optic,No,2,58.6,1157.09,1
+151,Month-to-month,3,None,Yes,2,28.63,83.85,1
+152,Month-to-month,8,Fiber optic,No,0,49.11,382.38,1
+153,One year,28,Fiber optic,No,3,59.46,1656.51,0
+154,Month-to-month,8,Fiber optic,No,3,52.04,414.26,0
+155,One year,72,DSL,No,2,33.02,2356.59,0
+156,Two year,0,None,Yes,1,32.51,0.0,0
+157,Month-to-month,3,Fiber optic,Yes,2,61.92,178.21,1
+158,Month-to-month,56,Fiber optic,No,4,53.97,2929.94,0
+159,Two year,9,None,Yes,1,29.73,265.11,0
+160,Two year,5,Fiber optic,No,0,54.77,265.52,0
+161,Month-to-month,24,Fiber optic,Yes,4,62.37,1437.0,1
+162,Two year,20,Fiber optic,No,0,54.41,1056.43,0
+163,Month-to-month,6,DSL,Yes,1,43.32,258.94,0
+164,Month-to-month,8,DSL,No,1,41.19,315.37,1
+165,Month-to-month,30,Fiber optic,Yes,2,64.36,1860.63,0
+166,One year,4,DSL,No,1,36.74,145.32,0
+167,Month-to-month,25,DSL,No,2,39.96,975.27,0
+168,One year,68,DSL,No,3,35.64,2370.77,1
+169,Month-to-month,38,DSL,No,2,38.48,1434.04,1
+170,Month-to-month,17,Fiber optic,No,0,54.94,889.63,1
+171,Month-to-month,37,None,No,1,23.61,853.37,1
+172,One year,46,DSL,Yes,6,41.8,1857.45,0
+173,Month-to-month,20,Fiber optic,Yes,0,67.82,1329.58,1
+174,Month-to-month,48,Fiber optic,Yes,0,65.67,3114.1,0
+175,Two year,27,Fiber optic,Yes,0,64.1,1673.49,0
+176,Month-to-month,3,None,No,4,20.22,59.05,1
+177,One year,46,DSL,Yes,1,43.73,1946.96,0
+178,One year,27,DSL,Yes,1,40.65,1086.27,0
+179,One year,28,Fiber optic,No,2,57.53,1587.45,1
+180,Two year,0,Fiber optic,No,1,54.41,0.0,0
+181,One year,19,DSL,No,2,28.76,534.17,0
+182,Month-to-month,3,DSL,No,1,33.83,98.67,1
+183,Month-to-month,3,None,No,1,17.78,51.8,1
+184,Month-to-month,7,DSL,No,2,29.0,200.4,0
+185,Month-to-month,1,DSL,Yes,2,42.21,41.49,0
+186,One year,17,Fiber optic,Yes,0,64.37,1060.87,0
+187,Month-to-month,29,DSL,Yes,1,41.87,1172.63,1
+188,Month-to-month,8,Fiber optic,No,3,51.42,400.16,1
+189,Two year,24,DSL,No,0,37.99,909.03,1
+190,Month-to-month,19,Fiber optic,No,2,56.83,1069.17,1
+191,Month-to-month,24,Fiber optic,Yes,0,73.26,1736.57,0
+192,Two year,42,None,No,1,24.33,989.97,0
+193,One year,58,DSL,No,1,32.34,1848.89,0
+194,Two year,59,DSL,Yes,2,43.51,2516.63,0
+195,Month-to-month,30,Fiber optic,No,2,54.86,1607.05,1
+196,Month-to-month,5,None,Yes,1,21.11,100.3,1
+197,Month-to-month,5,Fiber optic,Yes,0,61.14,298.99,1
+198,Month-to-month,6,Fiber optic,No,2,46.93,269.02,0
+199,Month-to-month,72,DSL,No,3,34.45,2375.37,0
+200,Month-to-month,16,DSL,Yes,0,43.44,688.57,1
+201,One year,31,Fiber optic,No,0,50.84,1497.99,0
+202,Month-to-month,50,None,Yes,2,27.57,1325.23,0
+203,Month-to-month,2,None,Yes,1,26.57,52.72,0
+204,Month-to-month,11,DSL,No,1,40.61,441.63,0
+205,Month-to-month,7,Fiber optic,Yes,1,67.45,470.47,0
+206,Month-to-month,0,None,Yes,2,31.36,0.0,1
+207,Month-to-month,3,Fiber optic,No,2,61.09,183.15,1
+208,Two year,18,Fiber optic,Yes,3,54.09,933.41,1
+209,Two year,4,Fiber optic,Yes,1,65.21,248.74,0
+210,Month-to-month,52,None,Yes,1,24.46,1219.3,1
+211,Month-to-month,6,DSL,No,0,37.04,211.52,0
+212,Month-to-month,43,DSL,No,2,35.39,1484.94,0
+213,Month-to-month,43,Fiber optic,No,2,46.74,1952.79,1
+214,One year,29,Fiber optic,Yes,2,68.3,1918.69,0
+215,One year,37,DSL,Yes,0,44.28,1621.14,0
+216,Month-to-month,23,Fiber optic,No,3,54.88,1219.91,1
+217,Month-to-month,53,DSL,Yes,3,39.4,2028.42,0
+218,One year,11,DSL,No,3,30.5,333.01,1
+219,Month-to-month,4,Fiber optic,No,3,48.51,191.84,0
+220,Two year,42,Fiber optic,No,2,55.88,2304.32,1
+221,Month-to-month,11,None,Yes,1,29.94,320.95,1
+222,Month-to-month,71,Fiber optic,No,3,46.62,3269.52,0
+223,One year,38,DSL,Yes,2,53.49,2027.35,0
+224,Two year,5,Fiber optic,Yes,0,53.42,261.76,1
+225,Month-to-month,25,DSL,Yes,2,41.77,1043.81,1
+226,Two year,14,Fiber optic,No,1,59.7,815.95,0
+227,Month-to-month,56,DSL,No,0,30.98,1674.12,1
+228,Month-to-month,0,DSL,No,1,34.52,0.0,1
+229,Month-to-month,0,None,No,0,17.39,0.0,1
+230,Month-to-month,63,None,No,2,19.65,1177.23,0
+231,Two year,24,DSL,No,1,41.16,960.28,0
+232,Two year,60,DSL,No,0,28.12,1605.96,0
+233,Month-to-month,1,Fiber optic,No,1,56.19,53.45,1
+234,One year,3,None,No,0,15.0,43.6,0
+235,One year,64,Fiber optic,No,1,46.67,2838.54,0
+236,Two year,25,Fiber optic,No,1,54.36,1310.04,0
+237,Month-to-month,12,DSL,No,0,27.57,320.55,0
+238,One year,1,Fiber optic,No,0,57.26,56.19,1
+239,Two year,11,Fiber optic,Yes,0,62.82,658.57,1
+240,One year,3,Fiber optic,No,2,60.51,179.63,1
+241,One year,9,None,No,2,23.08,205.25,0
+242,Two year,72,Fiber optic,No,4,52.62,3706.42,0
+243,Month-to-month,6,Fiber optic,No,4,49.62,297.61,1
+244,Month-to-month,18,DSL,No,1,41.29,735.91,1
+245,Month-to-month,1,Fiber optic,No,0,56.8,55.35,1
+246,One year,63,DSL,No,2,38.1,2287.83,0
+247,Month-to-month,11,DSL,No,2,36.77,398.83,1
+248,Month-to-month,9,DSL,Yes,1,45.52,398.56,0
+249,Month-to-month,26,None,No,1,21.55,557.86,0
+250,Month-to-month,28,DSL,No,0,37.58,1003.68,0
+251,Month-to-month,10,DSL,Yes,1,50.51,495.14,0
+252,One year,39,DSL,No,1,26.85,1039.28,1
+253,Month-to-month,16,Fiber optic,No,2,52.84,821.01,1
+254,Two year,3,DSL,Yes,2,47.21,135.31,1
+255,Month-to-month,12,None,No,0,15.0,173.57,0
+256,Month-to-month,20,None,No,1,15.82,315.0,0
+257,Two year,4,None,No,1,21.6,82.98,1
+258,Month-to-month,13,Fiber optic,No,0,61.63,783.53,1
+259,Two year,10,DSL,No,4,36.96,361.83,1
+260,One year,51,DSL,Yes,0,45.28,2230.45,0
+261,Two year,8,Fiber optic,No,1,57.57,460.45,0
+262,Month-to-month,16,None,No,5,18.76,297.15,1
+263,Month-to-month,4,DSL,No,1,32.55,123.9,1
+264,Month-to-month,25,Fiber optic,No,1,49.3,1177.73,1
+265,Month-to-month,18,Fiber optic,No,0,49.02,849.18,0
+266,Month-to-month,9,None,No,1,18.9,167.9,0
+267,Month-to-month,57,Fiber optic,Yes,2,63.82,3525.29,1
+268,One year,72,Fiber optic,Yes,3,67.13,4689.86,0
+269,Two year,15,None,No,1,26.73,391.95,0
+270,Month-to-month,2,Fiber optic,No,1,56.52,107.76,1
+271,Two year,24,None,No,2,15.0,345.72,0
+272,Month-to-month,18,Fiber optic,Yes,2,66.55,1159.2,0
+273,Month-to-month,47,DSL,No,0,18.39,854.96,1
+274,One year,24,Fiber optic,No,1,49.32,1179.67,0
+275,Month-to-month,20,Fiber optic,Yes,0,64.02,1254.13,1
+276,Two year,72,DSL,Yes,1,48.1,3299.99,1
+277,Month-to-month,3,DSL,No,2,28.71,84.04,1
+278,Month-to-month,8,Fiber optic,No,1,57.95,458.12,0
+279,One year,21,DSL,No,1,39.85,808.34,1
+280,Month-to-month,5,DSL,Yes,0,40.07,199.35,0
+281,Two year,25,Fiber optic,No,0,58.59,1401.45,0
+282,Month-to-month,30,Fiber optic,Yes,2,66.17,1890.79,1
+283,Month-to-month,2,Fiber optic,No,1,52.17,100.32,1
+284,Month-to-month,20,Fiber optic,No,4,54.01,1043.49,0
+285,Month-to-month,4,DSL,No,2,38.62,148.96,1
+286,Month-to-month,6,DSL,No,2,35.14,210.59,1
+287,Month-to-month,18,Fiber optic,Yes,1,69.79,1206.43,1
+288,Month-to-month,1,Fiber optic,No,0,58.17,57.8,0
+289,Two year,7,Fiber optic,No,2,60.12,417.73,0
+290,One year,61,Fiber optic,No,1,51.07,2995.63,0
+291,Month-to-month,25,None,Yes,2,28.49,687.3,0
+292,Two year,26,DSL,No,0,29.66,742.85,0
+293,One year,30,DSL,No,2,34.36,1025.85,0
+294,One year,4,None,Yes,1,21.78,84.03,0
+295,One year,8,Fiber optic,No,4,53.68,416.93,1
+296,Month-to-month,2,Fiber optic,Yes,1,65.61,130.47,1
+297,Month-to-month,51,DSL,Yes,1,42.19,2139.25,0
+298,Two year,9,Fiber optic,No,3,43.26,388.72,0
+299,Month-to-month,34,DSL,No,4,41.18,1355.66,1
+300,Month-to-month,14,DSL,No,1,23.43,314.39,0
+301,Month-to-month,22,Fiber optic,No,3,54.52,1172.71,0
+302,One year,27,DSL,Yes,3,41.79,1101.58,0
+303,Month-to-month,6,Fiber optic,No,1,54.22,317.18,1
+304,Month-to-month,18,Fiber optic,No,0,52.71,921.52,1
+305,Month-to-month,1,Fiber optic,No,4,61.65,58.65,1
+306,Month-to-month,8,Fiber optic,Yes,1,59.17,456.39,0
+307,Month-to-month,29,Fiber optic,No,3,52.54,1484.26,1
+308,One year,17,Fiber optic,No,1,51.16,838.25,0
+309,Month-to-month,35,None,No,0,23.67,787.31,0
+310,One year,22,Fiber optic,No,1,51.14,1091.72,1
+311,Month-to-month,2,Fiber optic,Yes,3,66.87,129.23,1
+312,Two year,30,Fiber optic,No,0,53.93,1607.95,0
+313,Month-to-month,3,DSL,Yes,0,49.92,144.08,0
+314,Month-to-month,3,Fiber optic,No,1,58.16,169.75,1
+315,Two year,6,None,No,1,15.0,87.95,1
+316,Month-to-month,37,Fiber optic,Yes,3,64.98,2298.81,1
+317,Two year,8,Fiber optic,Yes,2,57.76,450.16,0
+318,Two year,34,None,Yes,2,18.32,598.48,0
+319,One year,10,DSL,No,0,37.77,365.62,1
+320,One year,72,None,No,0,20.54,1439.32,0
+321,Month-to-month,22,None,No,2,19.89,418.0,1
+322,Month-to-month,1,Fiber optic,Yes,2,72.28,69.0,1
+323,Month-to-month,17,Fiber optic,Yes,2,58.97,1001.77,1
+324,One year,19,Fiber optic,No,1,59.67,1098.68,0
+325,Two year,61,DSL,No,3,33.43,1943.78,1
+326,Month-to-month,15,DSL,No,1,41.64,593.74,1
+327,Month-to-month,10,Fiber optic,Yes,0,62.57,624.22,1
+328,Two year,3,Fiber optic,No,0,54.48,160.26,0
+329,Two year,9,Fiber optic,No,2,59.19,509.4,0
+330,Month-to-month,63,Fiber optic,No,1,44.34,2722.68,0
+331,One year,14,DSL,No,0,32.03,444.11,0
+332,Month-to-month,3,DSL,No,2,39.15,114.61,1
+333,Month-to-month,12,None,No,1,23.7,271.9,1
+334,One year,11,DSL,Yes,6,36.65,396.15,0
+335,Month-to-month,7,DSL,No,1,40.83,275.84,1
+336,One year,5,Fiber optic,No,1,50.7,246.33,1
+337,Month-to-month,37,DSL,Yes,1,41.05,1463.42,0
+338,Two year,58,DSL,Yes,2,44.49,2530.62,0
+339,One year,20,DSL,Yes,0,41.66,806.82,0
+340,Two year,52,Fiber optic,No,1,55.77,2840.51,1
+341,Month-to-month,8,DSL,Yes,3,40.19,310.17,1
+342,Two year,10,Fiber optic,Yes,3,56.58,563.18,0
+343,Two year,17,None,No,2,25.27,425.43,0
+344,Month-to-month,53,Fiber optic,No,1,56.96,2944.41,1
+345,Month-to-month,39,Fiber optic,Yes,3,70.47,2725.73,0
+346,Month-to-month,14,DSL,No,2,29.37,396.26,1
+347,Month-to-month,27,Fiber optic,No,1,57.67,1505.56,1
+348,Month-to-month,23,Fiber optic,Yes,3,52.82,1159.43,1
+349,Month-to-month,38,DSL,No,3,41.84,1548.67,0
+350,Month-to-month,8,Fiber optic,No,1,57.59,452.22,1
+351,Month-to-month,14,Fiber optic,No,3,52.14,711.17,1
+352,Month-to-month,7,DSL,No,0,26.65,181.51,1
+353,One year,72,None,No,1,24.95,1753.71,0
+354,Month-to-month,10,None,Yes,1,30.23,287.72,1
+355,Month-to-month,32,Fiber optic,No,2,56.16,1717.74,0
+356,Two year,8,DSL,No,5,35.01,266.99,1
+357,Month-to-month,9,Fiber optic,Yes,3,58.73,510.45,0
+358,Month-to-month,2,DSL,No,2,30.87,61.14,1
+359,Two year,10,Fiber optic,Yes,1,62.03,594.92,0
+360,One year,24,Fiber optic,Yes,3,55.88,1308.46,0
+361,Month-to-month,16,DSL,No,2,37.87,590.64,1
+362,Month-to-month,24,DSL,Yes,2,48.57,1142.34,1
+363,Month-to-month,9,Fiber optic,No,0,51.17,438.9,1
+364,Month-to-month,3,None,Yes,1,23.66,68.79,1
+365,One year,4,None,No,1,25.44,98.03,0
+366,Month-to-month,14,DSL,No,0,32.4,440.7,1
+367,Month-to-month,3,Fiber optic,No,1,53.05,158.95,0
+368,One year,11,DSL,No,1,34.05,360.02,1
+369,One year,44,Fiber optic,No,2,57.09,2478.7,0
+370,One year,26,DSL,No,3,40.95,1040.07,0
+371,Month-to-month,5,Fiber optic,Yes,2,64.99,315.66,1
+372,Month-to-month,32,Fiber optic,No,3,52.89,1655.76,1
+373,Month-to-month,2,Fiber optic,No,2,58.09,115.77,0
+374,One year,9,None,Yes,0,22.77,198.45,0
+375,Month-to-month,5,Fiber optic,No,1,49.44,244.17,1
+376,Month-to-month,62,None,No,2,26.44,1603.53,0
+377,Two year,6,Fiber optic,No,0,53.48,315.04,1
+378,Month-to-month,15,None,Yes,2,26.86,398.89,0
+379,Two year,21,Fiber optic,No,0,62.65,1287.84,0
+380,One year,32,DSL,No,3,31.03,946.7,1
+381,One year,19,Fiber optic,No,0,59.29,1073.13,0
+382,Month-to-month,37,Fiber optic,Yes,2,58.99,2123.33,0
+383,One year,56,DSL,No,0,36.49,2041.37,0
+384,Two year,15,DSL,No,0,43.69,625.49,0
+385,Month-to-month,12,Fiber optic,Yes,1,56.28,665.22,1
+386,Month-to-month,37,Fiber optic,No,1,59.45,2120.05,0
+387,Month-to-month,20,Fiber optic,Yes,2,60.35,1195.41,1
+388,Month-to-month,1,DSL,No,2,34.63,33.42,0
+389,Two year,46,None,Yes,2,33.79,1552.56,0
+390,One year,9,None,No,6,18.26,162.06,0
+391,Month-to-month,17,DSL,Yes,4,50.68,861.1,0
+392,Month-to-month,1,DSL,Yes,2,52.7,51.05,1
+393,Month-to-month,11,None,No,5,21.07,225.6,0
+394,Two year,28,DSL,Yes,2,43.38,1166.06,0
+395,Month-to-month,8,Fiber optic,Yes,2,66.61,514.84,1
+396,Month-to-month,24,DSL,No,3,34.02,781.35,1
+397,Month-to-month,10,DSL,Yes,1,47.57,458.37,0
+398,One year,0,DSL,Yes,2,42.21,0.0,0
+399,Two year,52,Fiber optic,No,2,65.33,3284.12,0
+400,One year,4,DSL,No,1,39.68,152.77,0
+401,Month-to-month,10,DSL,No,1,30.57,301.89,0
+402,Month-to-month,8,DSL,No,2,38.16,292.26,1
+403,Month-to-month,3,Fiber optic,No,2,59.43,172.44,1
+404,One year,7,Fiber optic,No,1,56.92,394.57,0
+405,One year,20,DSL,No,2,40.3,795.99,0
+406,Two year,0,DSL,No,2,38.91,0.0,0
+407,Two year,2,DSL,No,2,31.99,62.83,0
+408,One year,6,Fiber optic,No,0,48.25,279.84,0
+409,Two year,42,Fiber optic,No,0,53.58,2225.69,0
+410,One year,17,Fiber optic,Yes,1,72.18,1216.87,1
+411,Two year,72,Fiber optic,No,3,48.79,3414.5,0
+412,Month-to-month,28,DSL,No,2,32.69,896.23,0
+413,Month-to-month,16,DSL,Yes,1,43.21,673.48,0
+414,One year,14,Fiber optic,No,2,48.9,674.01,0
+415,Two year,10,DSL,No,4,36.47,355.66,1
+416,Month-to-month,71,Fiber optic,Yes,3,51.17,3592.65,0
+417,One year,21,Fiber optic,Yes,1,65.12,1356.13,0
+418,Month-to-month,6,DSL,Yes,2,47.13,272.99,0
+419,Month-to-month,7,None,Yes,2,27.92,193.75,1
+420,Two year,26,DSL,Yes,1,40.95,1017.73,1
+421,Month-to-month,66,None,Yes,2,26.34,1688.74,0
+422,One year,27,Fiber optic,No,2,59.24,1531.72,0
+423,Month-to-month,12,Fiber optic,No,0,46.66,539.62,0
+424,Two year,23,Fiber optic,No,1,52.1,1194.87,0
+425,Month-to-month,39,Fiber optic,No,0,53.61,2086.42,0
+426,Month-to-month,57,DSL,No,2,47.49,2639.83,1
+427,Month-to-month,8,None,Yes,3,32.72,253.79,0
+428,Month-to-month,9,DSL,Yes,0,34.17,300.91,0
+429,Two year,10,DSL,No,3,34.46,340.46,0
+430,Month-to-month,14,Fiber optic,No,1,56.27,774.01,1
+431,Month-to-month,42,Fiber optic,No,0,52.5,2189.87,0
+432,Month-to-month,67,Fiber optic,No,1,52.06,3369.76,0
+433,One year,54,DSL,No,1,39.41,2036.89,0
+434,Month-to-month,6,Fiber optic,No,1,50.32,295.93,1
+435,Month-to-month,62,Fiber optic,No,0,57.28,3434.84,0
+436,One year,2,Fiber optic,No,2,51.92,100.86,0
+437,Month-to-month,25,Fiber optic,No,3,51.97,1243.09,1
+438,Month-to-month,41,DSL,No,2,34.77,1420.1,0
+439,One year,0,DSL,Yes,2,33.23,0.0,1
+440,Two year,20,None,No,1,21.43,411.7,0
+441,Two year,49,DSL,No,0,30.21,1464.59,0
+442,One year,25,Fiber optic,No,1,49.39,1214.87,0
+443,Two year,55,DSL,Yes,2,44.56,2345.0,0
+444,Two year,43,Fiber optic,No,3,48.6,2088.63,0
+445,One year,8,Fiber optic,Yes,5,69.42,550.9,0
+446,One year,16,DSL,Yes,2,43.73,673.08,0
+447,Two year,9,Fiber optic,No,1,52.34,465.87,0
+448,Two year,10,DSL,No,2,43.85,417.6,0
+449,Month-to-month,3,DSL,No,0,35.64,103.99,0
+450,Two year,2,DSL,No,0,33.63,66.59,0
+451,One year,11,Fiber optic,Yes,0,65.39,695.07,1
+452,Month-to-month,2,Fiber optic,Yes,1,58.73,111.94,1
+453,Month-to-month,31,Fiber optic,No,1,53.5,1633.92,0
+454,One year,38,DSL,No,4,36.26,1368.57,0
+455,Month-to-month,15,DSL,No,2,37.57,546.84,0
+456,Two year,18,Fiber optic,Yes,0,61.91,1104.96,0
+457,One year,5,Fiber optic,Yes,3,62.2,309.3,1
+458,Two year,2,Fiber optic,No,1,56.33,107.04,0
+459,One year,72,DSL,Yes,1,45.7,3127.6,0
+460,Month-to-month,16,Fiber optic,No,2,60.45,957.3,0
+461,Two year,21,DSL,Yes,2,40.27,831.99,0
+462,One year,28,Fiber optic,Yes,1,60.45,1671.49,0
+463,Month-to-month,18,Fiber optic,No,1,47.13,811.37,1
+464,Month-to-month,39,DSL,Yes,0,50.59,1888.04,0
+465,Month-to-month,4,Fiber optic,No,1,55.27,217.13,0
+466,Month-to-month,2,Fiber optic,No,4,61.22,120.55,0
+467,One year,12,None,Yes,2,25.08,296.88,0
+468,Month-to-month,13,None,Yes,2,28.31,351.55,1
+469,One year,3,Fiber optic,No,2,56.89,168.57,0
+470,Two year,4,Fiber optic,No,0,55.61,217.92,0
+471,One year,4,Fiber optic,Yes,1,67.13,255.52,0
+472,Month-to-month,30,DSL,Yes,3,49.28,1439.8,1
+473,Month-to-month,4,Fiber optic,Yes,2,59.4,228.14,0
+474,Month-to-month,15,DSL,No,0,37.59,545.8,1
+475,Month-to-month,58,DSL,No,1,35.12,2004.15,0
+476,Two year,52,Fiber optic,Yes,1,61.22,3088.84,0
+477,Month-to-month,47,DSL,No,1,39.44,1798.61,1
+478,One year,12,Fiber optic,Yes,0,60.24,712.33,0
+479,Month-to-month,6,Fiber optic,No,5,56.18,322.35,1
+480,Two year,17,Fiber optic,No,2,53.28,873.62,0
+481,Month-to-month,0,None,No,3,17.04,0.0,1
+482,Month-to-month,45,Fiber optic,No,2,51.87,2314.36,0
+483,One year,5,DSL,No,2,33.91,168.38,0
+484,Month-to-month,23,DSL,No,1,30.34,696.21,1
+485,One year,20,Fiber optic,Yes,0,67.2,1302.69,0
+486,Month-to-month,5,None,No,2,21.64,107.8,1
+487,Two year,55,DSL,Yes,2,35.54,1943.6,0
+488,One year,2,None,No,2,23.2,45.33,0
+489,One year,13,DSL,No,1,31.38,390.75,0
+490,Two year,48,Fiber optic,No,3,58.13,2700.56,1
+491,Month-to-month,61,DSL,No,0,35.95,2088.97,0
+492,Two year,15,Fiber optic,No,1,52.89,773.0,0
+493,Month-to-month,19,DSL,No,1,41.1,756.9,1
+494,Two year,18,Fiber optic,No,5,55.2,968.99,0
+495,One year,26,DSL,No,1,34.26,876.51,0
+496,One year,33,DSL,No,1,33.46,1088.19,1
+497,Month-to-month,54,DSL,No,0,33.1,1757.33,0
+498,Month-to-month,72,DSL,No,5,34.63,2465.32,0
+499,Two year,72,None,Yes,1,33.15,2374.61,0
+500,Month-to-month,72,None,Yes,2,42.76,2999.36,0
+501,Two year,42,Fiber optic,Yes,0,65.01,2670.86,0
+502,Month-to-month,14,Fiber optic,Yes,2,62.02,858.45,1
+503,Two year,3,DSL,No,0,35.25,100.73,0
+504,Two year,5,DSL,No,3,33.05,161.01,0
+505,Month-to-month,11,None,No,2,20.38,222.39,1
+506,Two year,31,None,No,3,16.52,508.37,0
+507,Month-to-month,9,DSL,Yes,3,50.83,435.64,1
+508,Month-to-month,34,DSL,No,4,33.08,1119.93,1
+509,Month-to-month,25,DSL,No,2,28.38,686.48,1
+510,Two year,12,DSL,No,2,27.31,323.32,0
+511,Month-to-month,72,Fiber optic,No,1,65.51,4690.5,0
+512,One year,37,DSL,No,2,44.28,1597.26,0
+513,Month-to-month,33,DSL,No,3,37.42,1197.27,0
+514,One year,12,Fiber optic,Yes,0,60.46,694.41,0
+515,Month-to-month,3,None,No,1,18.28,52.83,1
+516,Two year,1,DSL,No,2,33.08,33.02,1
+517,Two year,72,Fiber optic,Yes,3,65.66,4660.2,0
+518,Two year,2,Fiber optic,No,0,53.01,104.41,0
+519,Two year,40,DSL,Yes,0,42.2,1604.3,0
+520,Month-to-month,37,DSL,Yes,2,42.38,1567.12,0
+521,Month-to-month,8,DSL,No,0,35.94,286.54,1
+522,Month-to-month,26,Fiber optic,Yes,0,57.9,1490.49,1
+523,Month-to-month,17,None,No,1,18.35,306.31,1
+524,Month-to-month,10,Fiber optic,Yes,0,67.19,658.3,1
+525,Two year,49,Fiber optic,No,1,54.19,2572.6,1
+526,Month-to-month,23,Fiber optic,No,2,54.92,1254.69,0
+527,Month-to-month,39,DSL,No,2,32.09,1198.97,0
+528,Two year,46,Fiber optic,No,1,57.14,2551.67,0
+529,Month-to-month,5,DSL,No,1,40.12,199.32,1
+530,Month-to-month,1,DSL,No,1,37.17,36.2,0
+531,One year,67,None,No,2,22.62,1478.68,0
+532,One year,65,DSL,Yes,1,40.81,2568.24,0
+533,Month-to-month,11,None,Yes,1,20.64,224.58,0
+534,Month-to-month,13,DSL,No,3,32.17,406.44,1
+535,One year,16,Fiber optic,No,1,62.2,979.62,0
+536,Month-to-month,5,Fiber optic,No,1,51.83,247.53,0
+537,One year,52,DSL,No,2,36.23,1839.51,0
+538,One year,1,None,No,2,24.25,23.43,1
+539,One year,13,Fiber optic,No,2,55.58,705.55,0
+540,Month-to-month,43,Fiber optic,No,0,54.07,2213.81,0
+541,Month-to-month,12,Fiber optic,Yes,4,60.71,727.03,1
+542,Month-to-month,17,DSL,No,0,34.74,574.9,0
+543,One year,10,Fiber optic,Yes,2,54.53,523.74,1
+544,One year,9,Fiber optic,No,2,51.07,455.56,0
+545,One year,27,Fiber optic,No,1,53.88,1386.35,0
+546,Two year,4,Fiber optic,No,1,51.93,198.59,1
+547,Two year,9,Fiber optic,No,1,50.96,457.15,1
+548,Month-to-month,2,Fiber optic,No,2,55.01,109.9,1
+549,One year,18,DSL,No,5,45.25,775.82,1
+550,One year,1,Fiber optic,No,3,55.28,53.07,0
+551,Month-to-month,10,DSL,No,2,30.43,292.99,0
+552,Month-to-month,2,None,Yes,3,31.25,61.77,0
+553,Month-to-month,2,Fiber optic,No,1,55.72,108.21,1
+554,Month-to-month,24,DSL,No,1,25.57,603.89,1
+555,Two year,8,Fiber optic,No,4,57.74,446.94,0
+556,One year,14,Fiber optic,No,1,53.09,737.65,0
+557,Month-to-month,8,Fiber optic,Yes,2,57.69,451.96,1
+558,Month-to-month,18,DSL,Yes,1,39.46,704.12,0
+559,Month-to-month,4,None,Yes,1,22.59,87.04,0
+560,One year,2,Fiber optic,Yes,2,60.91,121.21,0
+561,Two year,47,DSL,No,0,42.21,1936.28,0
+562,Month-to-month,2,DSL,Yes,0,35.65,69.25,0
+563,Month-to-month,3,None,No,2,20.49,60.88,1
+564,One year,2,None,Yes,3,35.89,69.61,1
+565,Month-to-month,65,Fiber optic,Yes,2,62.14,3981.64,1
+566,One year,16,Fiber optic,No,1,49.9,768.85,1
+567,Month-to-month,57,Fiber optic,Yes,1,58.29,3272.86,1
+568,Two year,6,Fiber optic,Yes,0,57.33,330.72,0
+569,One year,6,Fiber optic,Yes,1,67.24,393.32,1
+570,Two year,32,Fiber optic,Yes,1,61.14,1913.37,0
+571,One year,17,Fiber optic,No,1,52.9,856.08,0
+572,One year,72,Fiber optic,Yes,5,55.32,3971.39,0
+573,One year,72,DSL,Yes,2,48.36,3481.35,0
+574,One year,1,Fiber optic,No,1,53.4,52.42,1
+575,Month-to-month,13,None,No,1,22.43,290.88,1
+576,Month-to-month,5,None,No,2,22.52,108.65,1
+577,Month-to-month,21,DSL,No,3,40.26,836.38,0
+578,Month-to-month,46,Fiber optic,Yes,3,68.19,3114.5,0
+579,Month-to-month,46,DSL,Yes,1,48.69,2146.34,0
+580,Two year,72,Fiber optic,No,1,57.44,4001.5,0
+581,One year,13,Fiber optic,No,5,56.25,725.5,1
+582,Month-to-month,33,DSL,No,0,33.89,1068.93,0
+583,Month-to-month,13,Fiber optic,No,3,58.22,756.38,1
+584,Two year,23,None,No,1,17.75,392.97,0
+585,One year,15,Fiber optic,No,2,50.86,759.73,0
+586,One year,12,DSL,No,0,35.8,427.12,1
+587,Two year,32,None,No,1,23.35,741.68,0
+588,Two year,12,DSL,No,1,40.36,475.42,0
+589,One year,4,Fiber optic,Yes,1,63.8,244.42,1
+590,Two year,44,Fiber optic,No,0,61.52,2693.69,0
+591,Month-to-month,14,Fiber optic,No,1,54.75,733.09,1
+592,One year,51,Fiber optic,No,4,53.13,2612.19,0
+593,Month-to-month,55,DSL,Yes,1,33.64,1833.63,0
+594,Month-to-month,68,DSL,Yes,3,39.45,2616.97,0
+595,Month-to-month,24,DSL,No,0,38.69,910.39,0
+596,Month-to-month,18,Fiber optic,No,2,59.62,1069.07,1
+597,One year,17,None,No,1,21.84,371.02,0
+598,Month-to-month,14,DSL,No,3,44.03,600.02,0
+599,Month-to-month,30,None,Yes,1,34.29,981.53,0
+600,Month-to-month,17,Fiber optic,Yes,1,61.76,1023.07,0
+601,Month-to-month,16,Fiber optic,Yes,1,59.68,950.74,1
+602,Two year,55,Fiber optic,Yes,0,52.43,2805.7,0
+603,Two year,17,DSL,Yes,1,47.55,769.82,0
+604,Month-to-month,16,Fiber optic,No,1,43.76,673.06,0
+605,One year,2,DSL,Yes,1,48.9,93.86,0
+606,Month-to-month,4,None,Yes,3,35.12,138.44,0
+607,Month-to-month,20,Fiber optic,No,0,60.44,1196.19,0
+608,One year,65,None,Yes,0,31.8,1979.27,0
+609,Month-to-month,19,DSL,Yes,2,40.08,755.79,1
+610,Month-to-month,3,DSL,No,1,27.38,79.26,0
+611,Month-to-month,14,Fiber optic,No,2,61.83,833.07,1
+612,Month-to-month,45,Fiber optic,No,1,55.73,2492.06,0
+613,Month-to-month,12,Fiber optic,No,3,54.82,655.1,1
+614,Month-to-month,2,None,No,0,22.76,43.67,1
+615,Month-to-month,51,None,No,0,22.28,1085.79,0
+616,Month-to-month,24,Fiber optic,Yes,2,61.58,1421.03,1
+617,Month-to-month,6,None,Yes,3,28.86,169.37,1
+618,Month-to-month,9,DSL,No,0,32.37,289.29,1
+619,Month-to-month,6,None,Yes,3,24.21,138.16,0
+620,Month-to-month,72,Fiber optic,Yes,3,60.07,4209.7,1
+621,One year,8,None,No,0,24.2,189.87,0
+622,One year,8,DSL,No,0,40.73,315.27,0
+623,Two year,28,DSL,No,0,34.48,942.87,0
+624,Month-to-month,72,None,No,1,15.0,1072.68,0
+625,Two year,61,Fiber optic,No,1,57.25,3320.4,0
+626,Two year,42,Fiber optic,Yes,3,63.08,2637.69,0
+627,Month-to-month,11,Fiber optic,No,5,55.9,609.11,1
+628,Month-to-month,13,DSL,No,1,52.04,650.76,1
+629,Month-to-month,6,Fiber optic,No,0,62.71,367.19,1
+630,One year,3,DSL,No,1,34.57,99.71,0
+631,One year,8,DSL,No,3,37.49,299.35,1
+632,Two year,16,Fiber optic,No,1,58.05,918.78,0
+633,Month-to-month,1,Fiber optic,No,1,56.25,53.9,1
+634,Month-to-month,16,None,No,3,29.68,457.32,1
+635,Month-to-month,4,Fiber optic,No,1,63.32,241.24,1
+636,One year,44,Fiber optic,No,1,54.5,2301.53,0
+637,Month-to-month,66,DSL,Yes,0,43.39,2841.61,0
+638,One year,37,Fiber optic,No,3,53.66,1983.22,1
+639,Month-to-month,26,None,Yes,1,26.01,667.51,0
+640,Two year,16,DSL,Yes,4,41.26,651.92,1
+641,Month-to-month,12,DSL,No,1,39.88,467.53,0
+642,Month-to-month,4,Fiber optic,No,1,49.1,194.48,0
+643,Month-to-month,72,DSL,Yes,1,49.76,3446.56,0
+644,Month-to-month,7,Fiber optic,Yes,1,61.29,413.58,1
+645,Month-to-month,4,None,Yes,1,25.81,100.76,1
+646,Month-to-month,14,DSL,No,2,36.65,511.2,1
+647,Month-to-month,69,DSL,Yes,1,39.61,2659.31,0
+648,Two year,4,DSL,Yes,1,39.1,149.52,0
+649,Two year,18,DSL,No,2,29.95,520.93,0
+650,One year,5,Fiber optic,No,1,52.0,248.4,0
+651,One year,43,Fiber optic,No,3,53.32,2283.3,1
+652,One year,5,Fiber optic,Yes,2,49.77,241.05,0
+653,Month-to-month,37,Fiber optic,Yes,3,58.77,2083.85,0
+654,Month-to-month,14,DSL,No,3,40.02,547.17,1
+655,Month-to-month,18,DSL,No,4,30.89,536.01,1
+656,Month-to-month,4,Fiber optic,Yes,1,62.81,246.93,1
+657,Month-to-month,38,DSL,No,1,33.65,1235.34,1
+658,Month-to-month,35,Fiber optic,No,1,48.42,1675.11,0
+659,One year,7,DSL,No,4,26.38,183.88,1
+660,Two year,4,Fiber optic,No,0,60.98,232.45,1
+661,Month-to-month,10,Fiber optic,Yes,0,64.78,633.36,0
+662,One year,2,None,No,2,15.0,28.85,1
+663,Month-to-month,6,DSL,No,2,32.56,194.4,1
+664,Month-to-month,11,Fiber optic,Yes,2,71.33,780.1,1
+665,One year,37,None,Yes,0,23.67,859.68,0
+666,One year,28,Fiber optic,Yes,0,65.5,1749.36,1
+667,Two year,9,Fiber optic,No,1,53.16,455.7,1
+668,One year,53,Fiber optic,No,0,58.54,3095.13,0
+669,One year,4,Fiber optic,No,0,58.49,223.01,0
+670,Month-to-month,47,Fiber optic,Yes,2,61.75,2848.75,1
+671,One year,28,Fiber optic,No,1,56.08,1552.89,0
+672,One year,50,DSL,No,4,26.68,1326.94,0
+673,Month-to-month,28,Fiber optic,Yes,2,72.49,1993.31,1
+674,Month-to-month,22,DSL,Yes,1,45.97,986.94,0
+675,Month-to-month,43,None,No,2,21.13,884.78,0
+676,One year,19,DSL,No,3,37.09,690.7,1
+677,Month-to-month,11,Fiber optic,No,0,57.33,623.65,1
+678,Month-to-month,29,Fiber optic,No,1,54.52,1555.69,0
+679,One year,9,Fiber optic,No,1,62.09,531.46,1
+680,One year,5,Fiber optic,No,3,49.47,244.27,1
+681,Month-to-month,72,DSL,Yes,3,48.29,3397.3,0
+682,One year,18,None,Yes,1,29.4,512.78,0
+683,Month-to-month,4,Fiber optic,Yes,1,58.5,224.46,0
+684,Month-to-month,5,DSL,No,1,31.07,150.3,1
+685,Month-to-month,41,Fiber optic,No,3,52.78,2116.82,0
+686,Month-to-month,24,Fiber optic,No,1,52.89,1243.16,0
+687,Month-to-month,23,None,No,1,15.0,328.74,0
+688,One year,14,Fiber optic,No,2,63.55,870.09,0
+689,One year,56,Fiber optic,No,0,58.0,3208.38,0
+690,Two year,40,Fiber optic,No,2,64.63,2524.69,0
+691,Month-to-month,36,DSL,No,1,34.4,1212.58,0
+692,One year,35,DSL,Yes,2,44.39,1542.53,0
+693,Month-to-month,6,None,Yes,1,28.21,166.72,0
+694,Month-to-month,56,DSL,No,0,29.53,1595.26,0
+695,One year,41,Fiber optic,Yes,1,62.16,2478.77,0
+696,Month-to-month,15,DSL,No,2,31.21,453.99,1
+697,One year,18,Fiber optic,No,1,54.96,954.22,0
+698,Month-to-month,33,DSL,No,1,38.65,1275.16,0
+699,Month-to-month,8,Fiber optic,Yes,1,58.53,455.66,1
+700,One year,8,Fiber optic,No,0,59.9,456.47,0
+701,Month-to-month,72,None,Yes,0,31.49,2234.94,1
+702,Month-to-month,12,Fiber optic,No,1,51.46,593.89,0
+703,Month-to-month,5,DSL,No,0,35.9,176.89,0
+704,One year,17,None,Yes,0,27.52,464.84,0
+705,Month-to-month,17,None,Yes,1,31.33,519.15,0
+706,Month-to-month,3,Fiber optic,No,1,58.08,174.02,1
+707,Two year,39,None,No,3,18.8,724.83,0
+708,Month-to-month,6,DSL,Yes,1,41.63,249.3,1
+709,Month-to-month,5,DSL,No,3,40.94,200.0,1
+710,Month-to-month,13,None,No,1,23.46,300.01,1
+711,Two year,1,DSL,No,2,35.7,34.28,0
+712,Month-to-month,1,None,Yes,1,32.8,31.3,0
+713,Month-to-month,18,Fiber optic,Yes,0,58.45,1041.39,1
+714,Month-to-month,72,Fiber optic,Yes,2,65.86,4614.45,1
+715,One year,26,Fiber optic,No,0,52.37,1350.74,0
+716,One year,1,DSL,No,0,37.14,36.46,1
+717,Month-to-month,35,None,No,1,27.44,960.07,1
+718,Month-to-month,21,None,No,0,23.51,471.92,1
+719,Two year,29,Fiber optic,No,0,58.09,1683.55,0
+720,Two year,1,Fiber optic,Yes,1,64.32,62.1,1
+721,One year,5,None,Yes,4,33.6,160.46,1
+722,Month-to-month,36,Fiber optic,No,1,58.93,2069.03,1
+723,One year,6,Fiber optic,Yes,0,63.27,373.56,0
+724,Month-to-month,14,Fiber optic,Yes,2,64.38,859.43,1
+725,Two year,1,DSL,No,1,37.03,35.77,1
+726,Month-to-month,1,None,Yes,1,22.49,22.33,0
+727,Month-to-month,58,Fiber optic,Yes,0,71.84,4072.24,0
+728,Month-to-month,58,None,Yes,0,27.39,1509.75,0
+729,One year,6,None,Yes,2,35.72,213.67,0
+730,One year,24,Fiber optic,Yes,0,51.56,1187.83,0
+731,One year,12,None,No,2,19.1,224.5,0
+732,One year,46,Fiber optic,Yes,1,66.08,2961.9,0
+733,One year,58,DSL,No,2,31.54,1747.23,0
+734,Month-to-month,51,DSL,No,1,33.58,1712.13,0
+735,Two year,14,Fiber optic,No,1,45.05,602.38,0
+736,Month-to-month,6,Fiber optic,Yes,1,65.83,380.9,1
+737,Month-to-month,60,DSL,No,2,36.62,2104.12,0
+738,One year,13,None,No,2,25.88,327.71,1
+739,One year,72,DSL,Yes,1,39.85,2828.06,0
+740,Month-to-month,11,Fiber optic,Yes,0,61.89,671.73,0
+741,Month-to-month,37,Fiber optic,No,3,47.93,1725.3,1
+742,Month-to-month,12,DSL,Yes,1,46.06,538.78,1
+743,Two year,10,DSL,No,1,41.98,416.44,1
+744,Month-to-month,63,Fiber optic,Yes,0,61.31,3772.83,0
+745,One year,32,Fiber optic,No,5,56.04,1712.52,1
+746,One year,72,Fiber optic,No,1,49.38,3388.83,0
+747,Month-to-month,36,DSL,No,0,38.88,1373.2,1
+748,Month-to-month,4,Fiber optic,No,3,54.79,210.9,1
+749,Month-to-month,2,Fiber optic,Yes,1,64.49,128.97,1
+750,Month-to-month,6,Fiber optic,No,3,54.22,320.25,1
+751,Two year,12,Fiber optic,No,1,58.7,675.84,0
+752,Two year,8,None,Yes,3,29.57,232.04,0
+753,Month-to-month,44,Fiber optic,No,0,52.18,2220.12,1
+754,Month-to-month,0,DSL,Yes,2,44.68,0.0,1
+755,Month-to-month,3,Fiber optic,No,1,59.0,173.42,1
+756,One year,30,DSL,No,2,41.47,1205.79,0
+757,Month-to-month,10,None,No,1,20.93,199.52,1
+758,Month-to-month,17,Fiber optic,No,4,58.29,969.12,1
+759,One year,35,None,No,0,24.14,817.2,0
+760,One year,33,Fiber optic,Yes,1,75.32,2453.48,1
+761,One year,38,DSL,Yes,0,44.81,1660.62,0
+762,Month-to-month,43,None,No,2,19.67,827.72,1
+763,Month-to-month,72,Fiber optic,No,1,53.99,3802.86,0
+764,Month-to-month,10,DSL,No,3,36.08,343.3,0
+765,One year,2,Fiber optic,No,1,64.73,124.18,0
+766,Two year,72,None,No,1,29.42,2032.34,1
+767,Month-to-month,16,DSL,No,2,30.04,462.81,0
+768,Month-to-month,43,DSL,Yes,2,38.54,1627.91,0
+769,Month-to-month,24,None,No,2,17.36,403.03,0
+770,Month-to-month,3,Fiber optic,No,3,48.1,139.87,0
+771,Month-to-month,17,DSL,No,1,36.83,617.81,1
+772,One year,51,Fiber optic,No,2,51.92,2530.49,0
+773,One year,14,Fiber optic,Yes,3,61.96,850.54,1
+774,Month-to-month,1,DSL,Yes,0,44.58,43.46,1
+775,Two year,3,None,Yes,3,21.08,63.03,1
+776,Month-to-month,0,DSL,No,1,40.15,0.0,1
+777,Two year,13,None,No,2,27.22,345.9,0
+778,Two year,28,DSL,No,0,41.73,1132.14,0
+779,Two year,14,DSL,No,2,34.73,468.25,1
+780,Month-to-month,5,Fiber optic,Yes,2,73.82,363.39,0
+781,Month-to-month,61,Fiber optic,No,0,54.58,3244.7,1
+782,Month-to-month,3,DSL,No,0,35.13,101.01,1
+783,Month-to-month,26,None,No,2,20.23,510.85,1
+784,Month-to-month,44,None,No,4,28.8,1229.38,1
+785,Two year,10,Fiber optic,No,2,47.54,464.89,0
+786,Month-to-month,18,None,No,0,16.46,289.67,0
+787,One year,50,Fiber optic,No,1,58.99,2803.59,0
+788,Month-to-month,48,None,No,1,19.92,952.95,0
+789,Month-to-month,27,Fiber optic,No,0,47.45,1259.25,0
+790,Month-to-month,10,None,No,0,31.28,305.71,1
+791,One year,1,Fiber optic,No,3,60.86,59.15,0
+792,Month-to-month,61,DSL,Yes,0,46.63,2711.36,0
+793,Month-to-month,3,Fiber optic,Yes,0,68.03,197.52,0
+794,Month-to-month,3,Fiber optic,Yes,1,61.27,177.49,1
+795,Month-to-month,55,DSL,Yes,0,48.63,2655.02,0
+796,One year,25,Fiber optic,Yes,2,57.71,1419.22,1
+797,One year,23,DSL,No,0,36.16,804.98,0
+798,One year,21,Fiber optic,Yes,0,55.39,1117.04,0
+799,Month-to-month,7,DSL,No,2,30.96,206.43,1
+800,Month-to-month,28,DSL,No,4,42.99,1151.46,1
+801,Month-to-month,36,DSL,No,3,32.58,1163.32,1
+802,Two year,9,Fiber optic,No,2,49.55,443.22,0
+803,One year,0,DSL,No,0,46.57,0.0,0
+804,One year,17,None,No,2,15.37,258.84,0
+805,Two year,22,Fiber optic,No,2,51.8,1112.68,0
+806,Two year,55,Fiber optic,Yes,2,65.73,3488.7,0
+807,One year,14,DSL,No,2,26.65,363.31,0
+808,Month-to-month,72,None,Yes,0,25.95,1782.45,0
+809,Two year,40,DSL,No,1,36.72,1453.58,0
+810,Month-to-month,24,Fiber optic,Yes,0,69.77,1668.05,0
+811,One year,11,DSL,No,2,33.95,362.44,0
+812,Month-to-month,18,Fiber optic,Yes,0,59.85,1072.9,1
+813,Month-to-month,19,DSL,No,1,42.02,765.69,1
+814,Month-to-month,18,Fiber optic,No,2,56.99,997.38,1
+815,Month-to-month,47,Fiber optic,No,2,60.81,2814.37,1
+816,Month-to-month,4,Fiber optic,No,1,53.83,204.85,1
+817,One year,18,DSL,No,1,37.6,670.72,0
+818,One year,29,None,No,2,23.33,663.14,0
+819,Two year,5,DSL,No,1,32.21,157.09,0
+820,Month-to-month,72,Fiber optic,No,1,49.37,3534.18,0
+821,Month-to-month,13,Fiber optic,Yes,0,56.52,709.54,1
+822,One year,16,Fiber optic,No,2,52.76,835.67,0
+823,Month-to-month,17,Fiber optic,No,3,44.58,754.27,1
+824,Month-to-month,41,None,No,0,18.18,736.88,0
+825,Month-to-month,13,Fiber optic,No,0,53.04,667.7,0
+826,Month-to-month,3,Fiber optic,Yes,0,63.82,186.71,0
+827,Month-to-month,12,Fiber optic,Yes,0,59.88,702.03,0
+828,Two year,9,Fiber optic,No,3,54.31,472.14,0
+829,One year,14,Fiber optic,Yes,1,62.56,847.15,0
+830,One year,9,DSL,Yes,0,46.06,404.87,0
+831,One year,8,Fiber optic,Yes,1,56.8,433.71,1
+832,Month-to-month,4,Fiber optic,Yes,6,69.81,272.56,1
+833,Two year,30,None,No,0,28.02,802.97,0
+834,Month-to-month,10,Fiber optic,No,4,61.31,605.34,1
+835,One year,15,DSL,Yes,0,44.71,638.45,0
+836,Month-to-month,19,Fiber optic,Yes,0,58.66,1080.18,0
+837,Month-to-month,3,DSL,Yes,2,47.18,135.08,1
+838,Month-to-month,0,DSL,Yes,2,35.11,0.0,1
+839,One year,25,Fiber optic,No,1,52.77,1300.22,0
+840,Month-to-month,40,DSL,Yes,2,35.78,1362.82,0
+841,Month-to-month,2,Fiber optic,Yes,1,59.79,119.18,1
+842,Month-to-month,6,Fiber optic,No,0,53.83,319.5,1
+843,Month-to-month,10,DSL,No,3,30.5,301.22,0
+844,One year,61,Fiber optic,No,2,61.86,3678.92,0
+845,Month-to-month,45,None,No,3,24.29,1052.63,0
+846,Month-to-month,12,DSL,No,0,25.29,294.6,0
+847,One year,65,None,Yes,2,26.5,1663.87,0
+848,Month-to-month,33,Fiber optic,No,1,45.08,1473.11,0
+849,Month-to-month,20,None,No,2,24.32,469.24,1
+850,Two year,72,DSL,No,1,37.75,2716.21,0
+851,Month-to-month,9,None,Yes,1,37.76,329.25,0
+852,Month-to-month,3,Fiber optic,Yes,3,65.4,195.19,0
+853,Month-to-month,9,DSL,No,1,42.26,361.5,1
+854,Month-to-month,17,DSL,No,3,37.72,616.11,1
+855,Month-to-month,38,Fiber optic,Yes,1,56.66,2068.73,1
+856,Month-to-month,33,Fiber optic,No,3,50.9,1642.11,1
+857,Two year,36,Fiber optic,No,0,54.03,1903.49,0
+858,One year,0,Fiber optic,No,1,59.89,0.0,1
+859,Month-to-month,14,Fiber optic,Yes,1,56.28,785.02,1
+860,Month-to-month,17,Fiber optic,No,4,51.62,846.7,0
+861,Month-to-month,63,None,Yes,0,26.99,1634.82,0
+862,One year,17,None,Yes,1,36.66,595.05,0
+863,One year,66,Fiber optic,Yes,2,50.5,3266.57,0
+864,One year,18,Fiber optic,Yes,1,65.76,1169.65,0
+865,Month-to-month,24,Fiber optic,Yes,1,71.23,1673.1,0
+866,Month-to-month,5,Fiber optic,Yes,5,71.43,340.13,1
+867,Two year,1,Fiber optic,Yes,2,57.79,55.57,1
+868,Month-to-month,14,Fiber optic,Yes,1,62.28,832.88,0
+869,Month-to-month,0,Fiber optic,Yes,2,63.18,0.0,1
+870,Month-to-month,4,None,No,0,19.25,73.62,1
+871,Two year,27,DSL,No,2,37.49,966.07,0
+872,Month-to-month,15,Fiber optic,No,3,60.68,869.13,1
+873,Month-to-month,35,None,No,1,15.0,513.8,0
+874,Two year,16,DSL,No,1,30.28,474.5,0
+875,Month-to-month,44,Fiber optic,No,2,49.43,2158.88,1
+876,Month-to-month,12,None,No,4,18.4,213.8,0
+877,Month-to-month,14,None,No,1,16.56,229.61,0
+878,Month-to-month,4,Fiber optic,No,1,52.55,201.65,1
+879,Month-to-month,0,None,Yes,1,29.6,0.0,1
+880,Month-to-month,16,DSL,Yes,1,54.57,861.75,0
+881,Month-to-month,20,Fiber optic,Yes,1,55.23,1093.82,0
+882,Month-to-month,3,Fiber optic,No,1,56.85,165.04,1
+883,Month-to-month,42,Fiber optic,No,1,53.69,2246.05,0
+884,Two year,17,DSL,Yes,2,41.32,674.58,0
+885,Two year,23,Fiber optic,No,0,60.35,1377.87,1
+886,One year,18,Fiber optic,No,1,59.74,1046.13,1
+887,One year,72,Fiber optic,No,2,55.09,3950.92,0
+888,Two year,4,DSL,No,0,31.7,121.5,1
+889,Month-to-month,38,DSL,No,0,34.62,1262.26,1
+890,Month-to-month,18,DSL,No,0,30.79,549.86,0
+891,Month-to-month,8,None,Yes,0,26.51,202.24,1
+892,One year,30,None,No,2,26.41,758.46,1
+893,Month-to-month,9,Fiber optic,Yes,1,60.78,521.17,1
+894,One year,1,Fiber optic,Yes,3,63.65,60.95,0
+895,Month-to-month,72,Fiber optic,No,2,58.56,4043.18,1
+896,Month-to-month,2,Fiber optic,No,3,53.22,105.73,1
+897,Two year,4,DSL,No,2,39.04,154.38,0
+898,Month-to-month,72,DSL,Yes,1,51.81,3678.52,0
+899,One year,27,None,Yes,1,34.78,921.44,0
+900,Month-to-month,25,DSL,No,2,40.27,1002.38,1
+901,One year,34,Fiber optic,No,1,52.51,1703.03,0
+902,Two year,12,DSL,No,1,30.06,345.04,0
+903,One year,7,Fiber optic,No,1,62.71,423.62,1
+904,Month-to-month,5,DSL,No,1,33.57,161.02,1
+905,Month-to-month,29,DSL,No,2,29.4,843.17,1
+906,One year,32,DSL,No,5,44.0,1407.68,1
+907,Month-to-month,7,None,No,4,15.0,103.67,1
+908,Two year,20,None,Yes,1,31.08,593.58,0
+909,One year,63,Fiber optic,No,2,50.12,3140.7,1
+910,One year,4,Fiber optic,No,1,42.35,163.36,1
+911,One year,21,None,No,2,17.2,350.41,1
+912,Month-to-month,21,Fiber optic,Yes,1,63.5,1284.37,1
+913,Month-to-month,17,Fiber optic,No,3,61.69,1014.07,1
+914,Month-to-month,5,Fiber optic,Yes,2,56.95,274.87,1
+915,One year,9,None,No,3,15.39,132.22,0
+916,Month-to-month,50,Fiber optic,Yes,0,56.73,2719.42,0
+917,Month-to-month,39,Fiber optic,Yes,0,69.16,2688.91,0
+918,Two year,6,Fiber optic,No,1,54.06,309.11,0
+919,One year,20,Fiber optic,Yes,1,66.68,1275.19,0
+920,Two year,65,Fiber optic,No,1,51.07,3234.77,0
+921,Month-to-month,34,DSL,Yes,5,45.48,1516.84,1
+922,One year,11,DSL,No,1,38.52,412.66,0
+923,One year,8,None,No,1,23.63,180.92,0
+924,Two year,3,DSL,No,2,30.28,88.2,0
+925,Two year,62,DSL,No,2,31.36,1895.14,0
+926,Month-to-month,1,Fiber optic,No,1,55.72,53.65,1
+927,Two year,14,DSL,No,4,42.7,593.73,1
+928,Month-to-month,11,DSL,No,1,37.98,406.94,1
+929,One year,64,Fiber optic,No,2,53.21,3242.96,0
+930,Two year,8,DSL,No,1,36.41,285.17,0
+931,Month-to-month,9,DSL,No,4,30.7,268.22,1
+932,One year,17,Fiber optic,No,1,59.74,1013.86,0
+933,Two year,14,Fiber optic,No,1,47.82,661.2,1
+934,One year,39,DSL,No,2,41.77,1612.57,1
+935,One year,9,Fiber optic,Yes,1,73.21,655.12,1
+936,One year,8,None,No,1,21.78,171.12,1
+937,One year,57,None,No,4,23.4,1274.44,0
+938,Two year,30,Fiber optic,No,1,54.13,1601.29,0
+939,One year,29,None,Yes,2,24.86,685.88,0
+940,Month-to-month,10,None,No,1,20.76,205.38,1
+941,Month-to-month,22,None,No,1,15.18,326.84,1
+942,Month-to-month,3,Fiber optic,No,0,53.33,154.99,0
+943,Two year,50,Fiber optic,No,2,55.02,2647.86,0
+944,Two year,4,None,No,1,21.53,85.63,0
+945,One year,11,DSL,No,1,39.02,417.61,0
+946,Two year,62,Fiber optic,Yes,1,58.05,3585.15,0
+947,Two year,11,DSL,Yes,2,47.77,507.85,0
+948,Month-to-month,52,None,No,2,21.62,1082.11,1
+949,Two year,7,Fiber optic,No,0,58.24,396.96,0
+950,Month-to-month,26,DSL,No,0,41.6,1080.43,0
+951,Two year,23,None,No,0,26.63,597.75,1
+952,Month-to-month,5,Fiber optic,No,0,60.41,299.84,0
+953,Month-to-month,26,DSL,No,1,35.5,903.74,0
+954,Month-to-month,46,Fiber optic,No,3,63.71,2912.23,1
+955,One year,2,DSL,Yes,2,44.51,85.84,0
+956,Two year,18,Fiber optic,No,3,64.71,1152.41,0
+957,One year,6,DSL,No,3,38.27,219.64,0
+958,Month-to-month,1,Fiber optic,No,0,57.47,54.73,1
+959,Month-to-month,2,Fiber optic,No,1,57.62,112.74,1
+960,Month-to-month,16,Fiber optic,Yes,1,66.15,1034.64,0
+961,Two year,19,DSL,No,0,36.68,694.35,0
+962,One year,4,DSL,No,2,31.95,122.29,0
+963,One year,72,None,No,2,15.0,1026.65,0
+964,Two year,16,DSL,Yes,0,34.08,540.84,0
+965,Month-to-month,10,None,No,0,15.94,154.46,1
+966,Month-to-month,5,DSL,No,4,35.51,174.75,0
+967,Month-to-month,11,Fiber optic,No,2,55.82,587.25,1
+968,Month-to-month,16,None,No,0,15.0,234.3,1
+969,Two year,66,Fiber optic,No,2,55.52,3646.56,0
+970,One year,24,Fiber optic,No,1,46.26,1101.51,1
+971,Month-to-month,1,None,Yes,0,29.14,28.77,1
+972,One year,18,None,No,0,18.08,309.36,0
+973,One year,3,None,Yes,3,25.34,73.4,0
+974,Month-to-month,24,Fiber optic,No,1,50.86,1192.77,0
+975,Month-to-month,18,None,Yes,3,25.02,440.0,0
+976,Two year,0,DSL,Yes,2,50.39,0.0,1
+977,One year,2,DSL,No,1,28.82,56.99,0
+978,Month-to-month,6,Fiber optic,No,2,46.34,268.16,0
+979,One year,26,None,No,1,20.01,515.17,0
+980,One year,27,Fiber optic,No,1,62.23,1618.52,0
+981,Month-to-month,42,DSL,No,0,33.71,1401.49,1
+982,Month-to-month,22,Fiber optic,No,1,52.92,1135.9,0
+983,Two year,1,DSL,No,0,33.8,33.1,0
+984,One year,23,Fiber optic,No,1,60.51,1350.19,0
+985,One year,70,Fiber optic,Yes,2,73.45,5072.68,0
+986,Month-to-month,7,DSL,No,2,30.92,215.68,0
+987,Month-to-month,14,Fiber optic,No,3,50.03,680.3,1
+988,Two year,21,DSL,No,1,35.88,734.15,0
+989,Month-to-month,32,None,No,0,25.86,806.81,0
+990,Two year,2,Fiber optic,Yes,0,61.52,119.88,0
+991,Month-to-month,6,Fiber optic,No,1,49.42,295.95,0
+992,One year,13,DSL,No,2,32.86,418.66,1
+993,Month-to-month,17,Fiber optic,No,2,57.47,973.65,1
+994,Two year,3,None,No,3,25.12,74.72,0
+995,Month-to-month,48,Fiber optic,No,0,46.5,2165.19,0
+996,Month-to-month,42,Fiber optic,No,0,51.56,2094.4,0
+997,Month-to-month,4,DSL,Yes,2,38.95,153.06,0
+998,One year,22,DSL,No,1,33.68,737.44,0
+999,One year,9,None,No,2,18.36,158.84,0
+1000,One year,25,None,Yes,1,31.89,775.8,0
+1001,Month-to-month,23,Fiber optic,No,2,46.03,1041.8,0
+1002,Month-to-month,36,Fiber optic,No,1,51.68,1840.51,0
+1003,One year,26,Fiber optic,No,3,56.28,1432.49,1
+1004,Two year,21,Fiber optic,No,2,58.87,1185.41,0
+1005,Month-to-month,7,DSL,No,0,47.46,325.47,0
+1006,Month-to-month,6,DSL,No,1,42.0,250.16,1
+1007,Month-to-month,12,Fiber optic,No,0,51.12,608.99,1
+1008,Month-to-month,17,Fiber optic,No,1,50.69,831.95,1
+1009,Month-to-month,6,None,Yes,4,28.27,165.17,1
+1010,One year,23,Fiber optic,Yes,0,68.66,1507.45,1
+1011,Month-to-month,11,None,No,2,17.83,193.74,1
+1012,Two year,10,DSL,Yes,2,38.25,381.85,0
+1013,Month-to-month,11,DSL,No,1,33.88,358.47,0
+1014,One year,34,None,No,0,20.72,676.29,0
+1015,One year,10,Fiber optic,No,1,61.23,599.0,1
+1016,Month-to-month,44,DSL,No,4,38.08,1599.8,1
+1017,Month-to-month,10,DSL,Yes,2,43.96,418.42,0
+1018,Month-to-month,16,Fiber optic,No,2,60.37,919.57,1
+1019,Two year,16,DSL,No,2,44.98,719.32,0
+1020,Month-to-month,11,DSL,No,1,31.92,340.16,0
+1021,Two year,66,Fiber optic,No,1,52.55,3381.4,0
+1022,Month-to-month,3,DSL,Yes,1,35.61,101.93,0
+1023,One year,10,DSL,No,2,31.79,308.76,0
+1024,Month-to-month,2,DSL,No,1,35.31,67.71,1
+1025,Month-to-month,45,Fiber optic,No,2,51.02,2272.65,0
+1026,One year,29,DSL,No,4,32.27,894.97,0
+1027,Two year,1,DSL,Yes,0,42.48,40.75,0
+1028,Month-to-month,31,Fiber optic,Yes,4,54.55,1617.53,1
+1029,One year,19,Fiber optic,Yes,1,63.27,1146.7,0
+1030,Month-to-month,4,Fiber optic,Yes,1,56.31,221.82,0
+1031,Month-to-month,9,Fiber optic,No,1,61.88,556.72,0
+1032,Two year,16,Fiber optic,Yes,1,64.01,1015.46,0
+1033,Two year,13,Fiber optic,Yes,1,62.36,796.71,0
+1034,Two year,5,Fiber optic,Yes,1,65.95,323.64,0
+1035,Two year,57,Fiber optic,No,2,63.74,3531.29,0
+1036,Two year,19,DSL,No,4,35.82,652.9,1
+1037,One year,7,Fiber optic,No,3,60.52,412.35,1
+1038,Month-to-month,72,None,No,1,17.28,1212.06,0
+1039,Month-to-month,5,Fiber optic,Yes,1,60.15,298.92,1
+1040,Month-to-month,72,Fiber optic,No,2,56.05,3896.41,0
+1041,Month-to-month,0,Fiber optic,No,0,53.35,0.0,1
+1042,One year,19,DSL,Yes,0,44.7,813.34,1
+1043,Two year,6,None,No,1,19.62,117.64,0
+1044,One year,0,Fiber optic,Yes,1,62.96,0.0,1
+1045,One year,32,None,No,1,15.0,478.37,0
+1046,Month-to-month,0,Fiber optic,No,0,58.42,0.0,1
+1047,Two year,12,Fiber optic,No,3,47.99,562.16,0
+1048,Month-to-month,10,Fiber optic,No,2,58.91,581.59,1
+1049,One year,60,Fiber optic,Yes,1,60.19,3483.46,0
+1050,Two year,10,Fiber optic,No,0,55.42,547.33,0
+1051,Month-to-month,8,DSL,No,1,33.45,261.3,1
+1052,Month-to-month,13,Fiber optic,No,0,52.3,671.38,0
+1053,One year,4,None,Yes,1,25.31,96.37,0
+1054,Two year,34,Fiber optic,No,1,52.8,1788.36,0
+1055,Two year,41,None,No,0,21.45,866.45,0
+1056,Month-to-month,72,Fiber optic,No,3,54.36,3860.59,0
+1057,One year,12,Fiber optic,No,4,58.98,704.72,1
+1058,Month-to-month,20,Fiber optic,No,3,64.99,1288.94,1
+1059,Month-to-month,72,DSL,Yes,1,37.07,2660.54,0
+1060,Month-to-month,8,Fiber optic,No,2,49.9,389.22,0
+1061,Month-to-month,4,DSL,No,4,41.11,156.67,1
+1062,Month-to-month,7,DSL,Yes,0,42.89,290.03,0
+1063,Month-to-month,3,DSL,No,0,31.62,92.73,1
+1064,Two year,23,Fiber optic,Yes,3,66.73,1522.8,0
+1065,Two year,15,Fiber optic,Yes,3,56.85,851.48,1
+1066,One year,17,Fiber optic,No,3,59.53,983.04,0
+1067,Month-to-month,54,Fiber optic,No,3,55.18,2857.23,0
+1068,Month-to-month,16,Fiber optic,No,2,59.59,929.53,1
+1069,Month-to-month,25,Fiber optic,No,0,57.32,1432.92,0
+1070,Two year,28,Fiber optic,Yes,0,63.95,1785.13,0
+1071,Two year,1,Fiber optic,No,2,52.17,51.93,1
+1072,Two year,9,Fiber optic,No,3,60.88,543.72,1
+1073,Two year,2,Fiber optic,Yes,4,56.39,108.26,1
+1074,One year,2,Fiber optic,No,0,55.78,108.76,1
+1075,One year,30,Fiber optic,Yes,1,69.23,2019.85,1
+1076,Month-to-month,7,DSL,Yes,1,47.41,324.66,0
+1077,One year,1,Fiber optic,No,0,51.83,51.36,0
+1078,Month-to-month,14,Fiber optic,No,2,62.39,847.64,1
+1079,Month-to-month,24,DSL,No,1,36.27,835.35,1
+1080,Month-to-month,43,DSL,Yes,0,53.27,2199.9,0
+1081,Month-to-month,3,Fiber optic,Yes,0,74.33,217.65,0
+1082,Month-to-month,20,Fiber optic,No,0,58.9,1151.08,1
+1083,Month-to-month,43,Fiber optic,No,2,62.54,2638.29,1
+1084,Month-to-month,48,Fiber optic,No,1,50.78,2414.05,0
+1085,Month-to-month,56,DSL,No,1,40.64,2187.09,0
+1086,Two year,23,DSL,No,4,34.1,767.39,0
+1087,Month-to-month,14,DSL,No,2,36.32,485.9,1
+1088,Month-to-month,3,DSL,Yes,2,42.57,127.56,1
+1089,Month-to-month,28,DSL,Yes,2,39.21,1072.38,0
+1090,Two year,27,Fiber optic,No,2,61.52,1658.59,0
+1091,Month-to-month,72,None,No,1,15.0,1042.07,0
+1092,One year,0,DSL,No,1,36.45,0.0,1
+1093,Two year,2,DSL,No,2,36.98,73.39,0
+1094,One year,7,None,Yes,3,19.83,136.09,0
+1095,Month-to-month,25,DSL,No,4,31.11,776.68,1
+1096,Month-to-month,2,Fiber optic,No,2,59.42,113.98,0
+1097,One year,39,DSL,Yes,3,52.04,1990.48,0
+1098,Month-to-month,41,Fiber optic,No,2,57.2,2281.36,1
+1099,One year,16,Fiber optic,No,3,60.03,924.96,0
+1100,Month-to-month,4,DSL,Yes,2,43.96,174.22,1
+1101,Month-to-month,27,DSL,Yes,2,44.35,1179.49,1
+1102,Month-to-month,24,Fiber optic,No,1,51.11,1213.05,0
+1103,One year,72,Fiber optic,No,1,50.87,3659.22,1
+1104,Two year,11,Fiber optic,No,0,55.4,579.08,0
+1105,Month-to-month,32,None,No,1,15.25,470.66,0
+1106,Two year,72,Fiber optic,No,2,60.19,4174.01,0
+1107,One year,15,DSL,No,4,37.21,537.01,1
+1108,Month-to-month,41,DSL,No,3,29.5,1151.74,1
+1109,Two year,51,Fiber optic,No,1,46.08,2285.03,0
+1110,Month-to-month,15,DSL,Yes,2,47.57,689.49,1
+1111,One year,30,DSL,No,2,30.34,881.11,0
+1112,Month-to-month,66,None,No,1,15.0,968.9,0
+1113,One year,6,None,No,6,15.0,86.4,0
+1114,One year,2,DSL,No,6,34.95,68.51,0
+1115,One year,19,DSL,Yes,1,47.06,875.89,1
+1116,Two year,16,None,Yes,1,28.38,440.37,0
+1117,One year,27,Fiber optic,No,2,55.86,1448.85,0
+1118,One year,24,DSL,Yes,1,42.35,972.7,1
+1119,Month-to-month,7,None,Yes,2,29.56,204.26,0
+1120,Month-to-month,10,Fiber optic,No,0,45.76,446.88,0
+1121,One year,23,DSL,Yes,1,39.68,872.01,0
+1122,One year,20,DSL,No,1,39.85,791.73,0
+1123,Month-to-month,7,DSL,Yes,1,43.3,300.26,0
+1124,Month-to-month,15,DSL,Yes,2,42.96,623.88,0
+1125,Two year,34,Fiber optic,Yes,1,60.3,1995.49,0
+1126,Month-to-month,2,None,No,1,21.31,41.69,1
+1127,Month-to-month,6,Fiber optic,No,2,46.34,277.4,0
+1128,Two year,12,Fiber optic,Yes,1,66.86,770.46,1
+1129,Month-to-month,18,None,Yes,1,30.94,545.9,1
+1130,Month-to-month,4,DSL,Yes,1,49.02,189.75,0
+1131,Two year,61,Fiber optic,Yes,2,70.89,4233.64,0
+1132,Month-to-month,35,None,Yes,1,33.3,1119.39,1
+1133,Month-to-month,23,Fiber optic,No,4,53.33,1208.49,1
+1134,Month-to-month,6,Fiber optic,Yes,1,59.66,356.69,0
+1135,Month-to-month,36,Fiber optic,No,2,56.15,1933.67,0
+1136,Two year,17,Fiber optic,No,0,62.04,1031.83,0
+1137,Month-to-month,30,None,No,2,20.14,587.92,0
+1138,One year,13,None,Yes,1,31.18,387.79,1
+1139,Month-to-month,8,DSL,No,1,35.99,278.22,0
+1140,Month-to-month,72,DSL,No,2,37.4,2609.76,0
+1141,One year,43,DSL,Yes,1,40.62,1743.57,0
+1142,Month-to-month,11,Fiber optic,No,3,56.55,616.08,1
+1143,Two year,72,Fiber optic,No,0,51.77,3595.92,0
+1144,One year,7,Fiber optic,Yes,0,66.97,445.36,0
+1145,Month-to-month,38,Fiber optic,Yes,2,70.43,2642.21,0
+1146,Month-to-month,42,Fiber optic,Yes,1,69.3,2851.67,0
+1147,Month-to-month,64,DSL,Yes,2,45.29,2818.13,0
+1148,One year,29,DSL,No,1,27.38,767.78,0
+1149,Two year,43,DSL,No,1,27.57,1128.28,0
+1150,One year,1,Fiber optic,No,2,55.45,55.06,1
+1151,One year,10,DSL,No,1,34.25,341.45,0
+1152,Month-to-month,14,Fiber optic,Yes,2,62.51,859.25,0
+1153,Month-to-month,4,Fiber optic,No,0,61.52,241.5,0
+1154,Month-to-month,13,None,No,0,25.55,332.1,1
+1155,One year,17,Fiber optic,No,0,46.04,769.82,0
+1156,One year,49,Fiber optic,Yes,2,69.35,3364.87,0
+1157,One year,1,Fiber optic,No,3,50.59,48.38,0
+1158,Month-to-month,3,Fiber optic,No,0,59.05,169.84,0
+1159,Month-to-month,15,Fiber optic,No,1,58.51,840.38,1
+1160,Month-to-month,10,DSL,No,0,40.67,398.63,1
+1161,One year,72,None,No,0,23.44,1673.19,0
+1162,Two year,9,DSL,No,1,28.7,256.57,0
+1163,One year,42,Fiber optic,No,3,64.1,2624.04,0
+1164,Month-to-month,22,None,No,1,26.76,588.24,1
+1165,Month-to-month,72,Fiber optic,Yes,2,55.57,3951.55,0
+1166,Month-to-month,13,Fiber optic,Yes,3,56.93,708.29,0
+1167,Month-to-month,4,DSL,Yes,0,41.26,162.12,0
+1168,Two year,14,None,No,1,23.64,324.16,0
+1169,Two year,2,Fiber optic,No,2,57.15,112.64,1
+1170,One year,16,None,No,1,24.04,369.11,1
+1171,Month-to-month,39,Fiber optic,Yes,2,58.26,2171.74,0
+1172,Month-to-month,10,None,No,1,15.0,145.35,0
+1173,Two year,11,Fiber optic,No,4,58.02,625.04,1
+1174,Month-to-month,26,Fiber optic,Yes,1,61.16,1532.0,1
+1175,Month-to-month,12,Fiber optic,Yes,2,60.3,698.08,1
+1176,Two year,5,DSL,No,4,37.93,187.16,1
+1177,Month-to-month,2,DSL,No,4,28.07,53.8,1
+1178,Two year,28,DSL,Yes,4,44.41,1197.67,0
+1179,Month-to-month,1,Fiber optic,No,4,66.6,63.79,1
+1180,Month-to-month,70,DSL,No,0,38.32,2671.02,0
+1181,Month-to-month,62,Fiber optic,No,0,49.21,2912.47,0
+1182,Month-to-month,16,Fiber optic,Yes,1,66.55,1029.13,1
+1183,Month-to-month,54,Fiber optic,Yes,2,64.82,3487.51,0
+1184,One year,35,None,Yes,4,23.81,799.7,0
+1185,Month-to-month,14,None,Yes,1,28.02,379.33,0
+1186,Month-to-month,4,None,No,2,20.5,79.29,1
+1187,Month-to-month,7,None,No,2,20.69,141.95,1
+1188,Two year,1,Fiber optic,Yes,4,66.39,63.26,0
+1189,Month-to-month,9,DSL,No,1,23.24,208.97,1
+1190,Month-to-month,20,Fiber optic,No,0,51.1,976.3,0
+1191,Month-to-month,4,None,No,2,21.61,86.05,0
+1192,One year,11,Fiber optic,No,4,51.62,560.79,0
+1193,Month-to-month,72,Fiber optic,Yes,2,61.56,4261.19,1
+1194,Month-to-month,31,DSL,Yes,3,38.16,1173.38,1
+1195,Month-to-month,2,Fiber optic,No,4,52.09,103.33,1
+1196,One year,1,DSL,Yes,0,44.7,43.04,0
+1197,Month-to-month,3,None,No,0,19.9,58.87,1
+1198,One year,3,Fiber optic,No,2,53.37,155.03,1
+1199,Month-to-month,16,DSL,No,1,35.48,547.89,1
+1200,Two year,9,Fiber optic,Yes,0,67.43,586.07,0
+1201,Month-to-month,27,Fiber optic,No,2,44.6,1173.63,0
+1202,Month-to-month,1,DSL,No,3,41.57,40.12,1
+1203,Month-to-month,3,DSL,Yes,1,46.14,136.97,1
+1204,Month-to-month,31,DSL,Yes,2,40.38,1191.75,0
+1205,One year,39,DSL,No,0,29.61,1149.01,0
+1206,Month-to-month,4,None,No,2,18.65,73.99,0
+1207,Month-to-month,29,Fiber optic,Yes,2,63.59,1829.77,1
+1208,Month-to-month,48,None,No,0,15.11,704.53,1
+1209,Month-to-month,20,DSL,No,1,35.29,691.48,1
+1210,Two year,2,Fiber optic,Yes,3,62.32,123.66,1
+1211,Two year,32,None,No,2,19.56,598.95,1
+1212,One year,21,None,No,0,15.0,303.88,0
+1213,Two year,7,Fiber optic,No,2,57.66,395.81,1
+1214,Month-to-month,3,DSL,No,2,29.5,86.59,1
+1215,Month-to-month,6,None,No,0,15.0,85.86,1
+1216,Month-to-month,69,Fiber optic,No,1,54.79,3667.9,1
+1217,Month-to-month,38,None,Yes,0,33.22,1205.67,0
+1218,Month-to-month,44,None,No,0,15.0,631.54,0
+1219,Two year,13,DSL,Yes,3,45.93,585.09,1
+1220,Month-to-month,28,DSL,Yes,1,37.93,1059.2,1
+1221,Month-to-month,3,None,No,1,23.27,67.06,1
+1222,Month-to-month,2,Fiber optic,No,1,55.1,108.61,1
+1223,One year,12,None,Yes,3,21.94,252.76,0
+1224,Month-to-month,60,Fiber optic,Yes,1,58.6,3490.81,0
+1225,Month-to-month,14,None,Yes,1,31.73,424.75,1
+1226,Month-to-month,19,DSL,Yes,2,47.12,884.79,1
+1227,Month-to-month,10,DSL,Yes,0,37.22,356.58,1
+1228,Two year,31,None,Yes,4,17.86,532.15,0
+1229,Month-to-month,2,DSL,No,3,40.19,78.41,0
+1230,Month-to-month,18,DSL,Yes,1,44.79,790.4,0
+1231,Two year,29,Fiber optic,Yes,1,61.87,1794.1,0
+1232,Month-to-month,3,DSL,No,4,34.33,98.28,1
+1233,One year,41,Fiber optic,Yes,0,65.91,2665.77,0
+1234,Month-to-month,72,DSL,Yes,4,43.05,2996.75,0
+1235,One year,1,Fiber optic,Yes,2,57.29,55.64,0
+1236,Month-to-month,36,None,No,1,21.69,745.65,1
+1237,One year,19,DSL,No,2,32.67,615.32,1
+1238,Month-to-month,21,Fiber optic,No,0,48.82,1000.08,1
+1239,Month-to-month,19,Fiber optic,No,1,46.05,864.49,1
+1240,Month-to-month,3,DSL,Yes,1,46.69,136.25,1
+1241,Two year,0,None,No,2,16.67,0.0,1
+1242,Month-to-month,44,DSL,No,0,32.48,1406.73,0
+1243,One year,11,Fiber optic,No,1,58.64,619.85,0
+1244,One year,34,None,Yes,1,38.35,1244.03,0
+1245,Two year,9,None,No,0,15.0,128.93,0
+1246,Month-to-month,33,Fiber optic,No,0,50.17,1590.12,0
+1247,Two year,6,Fiber optic,No,0,51.78,309.09,0
+1248,Two year,7,None,Yes,1,22.46,156.87,0
+1249,Two year,0,DSL,No,0,44.35,0.0,0
+1250,One year,12,DSL,No,4,25.1,290.39,1
+1251,Month-to-month,36,None,Yes,2,28.15,972.0,0
+1252,Month-to-month,14,DSL,Yes,0,38.96,540.06,0
+1253,One year,3,None,No,2,15.0,42.81,1
+1254,Month-to-month,16,None,Yes,1,25.41,395.47,1
+1255,One year,2,DSL,Yes,1,39.11,74.64,1
+1256,Month-to-month,15,Fiber optic,Yes,1,63.08,938.11,1
+1257,Month-to-month,0,None,Yes,1,28.24,0.0,1
+1258,Two year,10,Fiber optic,Yes,1,63.26,626.2,0
+1259,Month-to-month,10,Fiber optic,Yes,0,71.91,687.77,1
+1260,Month-to-month,42,DSL,No,0,34.7,1431.47,1
+1261,Month-to-month,1,DSL,No,2,35.33,35.26,0
+1262,Month-to-month,11,DSL,No,2,36.08,391.38,1
+1263,One year,4,Fiber optic,No,1,57.6,218.92,0
+1264,Two year,9,DSL,No,0,40.49,363.75,0
+1265,Month-to-month,5,None,No,0,16.15,79.8,1
+1266,Two year,72,Fiber optic,No,1,53.99,3748.41,0
+1267,One year,56,Fiber optic,Yes,0,63.21,3379.52,0
+1268,Month-to-month,72,DSL,No,0,32.3,2293.1,0
+1269,One year,1,DSL,No,2,31.33,30.25,1
+1270,One year,43,Fiber optic,No,4,60.06,2534.57,0
+1271,Month-to-month,18,None,No,1,25.23,446.78,0
+1272,Two year,9,Fiber optic,Yes,3,62.65,541.04,1
+1273,Month-to-month,4,Fiber optic,No,1,56.34,220.72,1
+1274,Month-to-month,5,Fiber optic,Yes,4,61.4,296.43,1
+1275,One year,30,Fiber optic,Yes,1,65.72,1937.67,1
+1276,Month-to-month,9,Fiber optic,No,1,56.71,488.3,1
+1277,One year,15,DSL,No,0,35.54,520.15,0
+1278,Month-to-month,33,Fiber optic,No,1,56.07,1821.56,1
+1279,Two year,4,None,No,1,21.07,81.45,1
+1280,Month-to-month,11,Fiber optic,Yes,3,65.18,689.49,1
+1281,Month-to-month,12,None,Yes,3,24.09,275.97,1
+1282,Month-to-month,51,Fiber optic,No,1,47.39,2312.28,0
+1283,Month-to-month,45,Fiber optic,Yes,1,68.48,3054.99,1
+1284,Two year,9,Fiber optic,No,1,57.82,501.96,1
+1285,One year,16,DSL,Yes,1,40.44,616.91,0
+1286,Month-to-month,26,DSL,No,2,33.19,831.57,1
+1287,Month-to-month,40,Fiber optic,No,1,56.19,2157.19,0
+1288,One year,16,Fiber optic,Yes,0,73.0,1136.07,0
+1289,One year,13,Fiber optic,No,3,60.09,777.74,0
+1290,Month-to-month,13,DSL,No,1,37.5,486.79,0
+1291,Two year,50,Fiber optic,No,2,49.61,2453.66,1
+1292,Month-to-month,28,DSL,No,3,38.76,1060.47,0
+1293,One year,41,DSL,No,1,28.66,1141.62,0
+1294,Month-to-month,41,DSL,Yes,6,45.07,1827.23,1
+1295,Month-to-month,38,None,No,1,33.47,1231.74,1
+1296,Month-to-month,25,Fiber optic,No,4,61.42,1489.79,1
+1297,Month-to-month,2,Fiber optic,No,0,50.54,96.06,1
+1298,Month-to-month,31,Fiber optic,No,3,56.38,1710.73,1
+1299,One year,3,Fiber optic,Yes,0,66.48,195.1,0
+1300,Two year,65,DSL,No,3,34.49,2218.61,0
+1301,Month-to-month,25,Fiber optic,Yes,8,61.09,1519.47,0
+1302,Month-to-month,5,DSL,No,2,32.04,155.06,0
+1303,One year,23,DSL,Yes,2,39.09,869.56,0
+1304,Month-to-month,32,DSL,Yes,0,31.94,981.07,1
+1305,One year,2,Fiber optic,Yes,1,60.86,116.6,0
+1306,One year,7,None,No,1,24.05,165.88,0
+1307,Month-to-month,21,DSL,No,2,28.72,579.27,1
+1308,Month-to-month,22,Fiber optic,Yes,0,61.72,1343.07,0
+1309,Month-to-month,12,DSL,No,2,36.04,430.97,1
+1310,One year,36,Fiber optic,No,2,53.96,1906.5,0
+1311,Month-to-month,6,None,Yes,0,33.61,200.86,1
+1312,Month-to-month,48,Fiber optic,No,1,53.16,2549.77,0
+1313,Month-to-month,5,DSL,Yes,0,47.09,225.81,0
+1314,Month-to-month,30,None,No,0,18.83,548.49,0
+1315,One year,46,DSL,No,1,36.95,1692.26,0
+1316,Month-to-month,72,DSL,No,3,34.29,2427.13,0
+1317,One year,1,DSL,Yes,0,53.98,53.13,0
+1318,Month-to-month,34,Fiber optic,No,1,50.0,1627.35,0
+1319,One year,58,DSL,No,3,32.53,1837.34,0
+1320,One year,3,None,Yes,2,20.33,60.92,0
+1321,Month-to-month,3,DSL,Yes,1,46.04,134.99,1
+1322,Two year,18,DSL,No,2,37.57,648.15,0
+1323,Month-to-month,10,None,No,6,20.74,206.73,1
+1324,Month-to-month,1,Fiber optic,No,1,54.03,53.77,1
+1325,One year,33,Fiber optic,Yes,1,67.43,2189.37,0
+1326,Month-to-month,14,None,No,4,15.0,205.44,0
+1327,Month-to-month,8,Fiber optic,No,0,69.35,549.95,1
+1328,Month-to-month,31,Fiber optic,No,1,56.3,1678.56,1
+1329,Two year,19,Fiber optic,Yes,1,65.08,1236.48,0
+1330,Month-to-month,9,Fiber optic,No,0,50.27,442.27,0
+1331,Month-to-month,46,DSL,No,0,30.39,1357.96,0
+1332,Two year,13,DSL,Yes,2,41.65,540.13,0
+1333,Month-to-month,46,Fiber optic,No,1,52.86,2332.99,1
+1334,Two year,7,Fiber optic,No,2,53.29,362.97,1
+1335,One year,12,DSL,No,2,30.04,347.38,1
+1336,Two year,19,None,Yes,0,27.15,507.7,0
+1337,Month-to-month,51,Fiber optic,No,0,49.25,2424.87,0
+1338,Month-to-month,44,None,Yes,0,30.33,1286.12,1
+1339,Month-to-month,32,DSL,Yes,5,44.02,1369.93,0
+1340,One year,33,DSL,Yes,0,41.8,1335.46,0
+1341,Month-to-month,5,DSL,No,2,32.5,161.78,1
+1342,One year,29,Fiber optic,No,3,60.77,1680.94,1
+1343,Two year,52,None,Yes,1,19.81,1018.09,0
+1344,Two year,72,Fiber optic,No,1,57.28,3924.69,0
+1345,One year,0,Fiber optic,No,1,54.47,0.0,0
+1346,One year,14,Fiber optic,Yes,0,69.63,963.58,0
+1347,Month-to-month,28,Fiber optic,No,0,60.72,1628.23,1
+1348,Month-to-month,5,None,No,1,15.0,71.46,1
+1349,One year,16,None,No,3,19.19,307.03,0
+1350,Month-to-month,69,Fiber optic,No,2,48.9,3326.69,0
+1351,Month-to-month,12,DSL,No,0,31.4,363.35,0
+1352,Month-to-month,6,Fiber optic,Yes,0,63.21,369.89,0
+1353,Month-to-month,12,Fiber optic,Yes,3,67.61,787.23,1
+1354,Month-to-month,6,Fiber optic,No,1,56.24,322.93,1
+1355,Month-to-month,37,Fiber optic,No,2,58.11,2062.06,0
+1356,One year,10,Fiber optic,Yes,2,70.15,674.96,1
+1357,Two year,16,Fiber optic,No,0,60.63,930.54,0
+1358,Month-to-month,8,None,No,2,17.93,136.96,1
+1359,Two year,1,DSL,No,2,28.0,27.96,0
+1360,Month-to-month,72,Fiber optic,No,2,50.08,3551.86,0
+1361,One year,21,Fiber optic,No,0,52.21,1091.49,0
+1362,Month-to-month,20,DSL,Yes,1,36.64,732.15,1
+1363,Month-to-month,37,DSL,No,1,34.54,1263.59,1
+1364,Month-to-month,40,DSL,Yes,1,46.05,1797.73,1
+1365,One year,12,None,Yes,1,29.92,347.12,0
+1366,Month-to-month,11,Fiber optic,No,3,57.6,611.47,1
+1367,Month-to-month,2,None,No,3,16.7,32.62,1
+1368,Two year,51,Fiber optic,No,0,53.75,2663.23,0
+1369,Month-to-month,8,DSL,No,3,34.25,268.17,1
+1370,Two year,9,None,Yes,1,35.93,319.39,1
+1371,Two year,2,None,No,2,15.0,29.08,0
+1372,Month-to-month,13,DSL,No,2,29.32,367.93,1
+1373,Month-to-month,16,DSL,No,1,31.89,494.36,0
+1374,Month-to-month,6,None,No,0,22.76,130.7,1
+1375,Month-to-month,3,None,Yes,1,23.07,66.84,1
+1376,Month-to-month,14,DSL,No,3,42.31,578.04,0
+1377,One year,12,None,No,2,21.83,250.49,0
+1378,One year,12,None,No,3,23.57,274.86,1
+1379,Month-to-month,6,None,No,2,19.78,113.05,1
+1380,Month-to-month,8,DSL,No,2,32.33,249.8,1
+1381,Month-to-month,25,Fiber optic,No,4,51.26,1271.51,0
+1382,Month-to-month,4,None,No,2,26.34,100.69,1
+1383,Two year,1,DSL,No,5,23.49,22.61,1
+1384,Month-to-month,7,Fiber optic,No,2,49.51,338.81,0
+1385,Month-to-month,41,Fiber optic,No,5,57.15,2273.42,1
+1386,One year,0,Fiber optic,No,2,57.67,0.0,0
+1387,Month-to-month,11,Fiber optic,Yes,0,64.77,686.93,0
+1388,Two year,15,Fiber optic,No,2,50.66,722.91,1
+1389,One year,16,Fiber optic,Yes,3,60.75,959.71,0
+1390,One year,5,DSL,Yes,1,40.37,192.33,0
+1391,One year,43,Fiber optic,No,0,51.02,2107.1,0
+1392,Month-to-month,71,DSL,Yes,1,47.46,3246.08,1
+1393,Month-to-month,72,Fiber optic,No,0,66.97,4758.55,0
+1394,Month-to-month,21,None,No,0,19.53,403.68,1
+1395,Month-to-month,7,DSL,No,3,39.67,266.5,1
+1396,One year,19,Fiber optic,No,2,66.42,1246.82,1
+1397,Month-to-month,18,Fiber optic,No,1,55.48,949.85,0
+1398,One year,2,None,No,1,19.23,37.16,1
+1399,Two year,4,DSL,Yes,1,39.54,156.38,0
+1400,Month-to-month,36,Fiber optic,No,1,58.12,2048.84,0
+1401,Two year,10,Fiber optic,No,1,68.09,649.53,0
+1402,Month-to-month,72,DSL,No,5,40.27,2886.81,1
+1403,Month-to-month,6,DSL,No,2,36.53,212.51,1
+1404,One year,62,Fiber optic,No,1,55.5,3321.22,0
+1405,One year,6,Fiber optic,No,2,56.65,325.49,0
+1406,One year,2,Fiber optic,No,3,61.98,121.17,1
+1407,One year,1,None,No,2,17.67,16.95,1
+1408,Month-to-month,21,Fiber optic,No,2,49.35,1000.21,0
+1409,Month-to-month,7,DSL,Yes,3,44.8,312.31,1
+1410,Month-to-month,10,DSL,No,1,40.87,400.05,1
+1411,Month-to-month,33,Fiber optic,No,1,55.07,1807.68,0
+1412,Month-to-month,46,DSL,No,0,31.9,1458.87,0
+1413,Month-to-month,22,Fiber optic,Yes,3,61.33,1320.13,1
+1414,One year,72,Fiber optic,No,2,55.56,3843.98,0
+1415,Month-to-month,28,DSL,No,1,32.5,898.37,1
+1416,Month-to-month,72,None,No,3,27.26,1933.77,0
+1417,One year,53,Fiber optic,Yes,2,67.47,3534.48,1
+1418,Month-to-month,26,Fiber optic,No,1,58.2,1441.54,1
+1419,One year,28,DSL,No,2,35.35,988.63,0
+1420,Month-to-month,4,DSL,No,1,38.12,146.34,1
+1421,Month-to-month,1,None,No,2,15.0,14.3,0
+1422,One year,22,Fiber optic,No,1,58.69,1245.77,1
+1423,One year,6,None,Yes,2,19.89,118.44,1
+1424,Month-to-month,54,Fiber optic,No,0,57.65,3026.18,0
+1425,Two year,23,Fiber optic,No,0,55.72,1275.46,0
+1426,Month-to-month,26,None,No,1,22.35,553.27,1
+1427,One year,0,DSL,No,1,37.53,0.0,0
+1428,Month-to-month,40,DSL,No,0,32.05,1261.12,0
+1429,Month-to-month,7,Fiber optic,Yes,2,63.15,429.68,0
+1430,Month-to-month,12,Fiber optic,No,1,47.69,568.06,1
+1431,Month-to-month,6,None,No,3,21.76,130.37,0
+1432,Month-to-month,17,Fiber optic,No,0,60.26,975.43,1
+1433,One year,23,None,No,1,18.92,418.12,1
+1434,Month-to-month,40,DSL,No,2,29.3,1138.59,0
+1435,Month-to-month,2,Fiber optic,No,2,44.74,86.18,1
+1436,Two year,59,Fiber optic,Yes,1,67.48,3817.53,0
+1437,Month-to-month,13,None,Yes,1,27.46,354.59,0
+1438,Month-to-month,19,Fiber optic,No,2,53.5,979.8,1
+1439,Two year,13,Fiber optic,Yes,2,68.84,885.69,0
+1440,Month-to-month,26,Fiber optic,No,1,54.69,1367.38,0
+1441,Two year,22,DSL,Yes,2,48.01,1056.01,1
+1442,Two year,12,Fiber optic,Yes,2,63.13,749.32,0
+1443,Month-to-month,36,Fiber optic,No,2,52.71,1805.67,1
+1444,Month-to-month,20,Fiber optic,No,2,62.74,1210.17,0
+1445,One year,72,DSL,No,1,39.61,2733.8,0
+1446,Month-to-month,53,Fiber optic,Yes,0,68.8,3547.72,0
+1447,Month-to-month,12,None,No,2,21.85,256.26,0
+1448,Month-to-month,8,Fiber optic,No,1,41.08,319.52,1
+1449,Month-to-month,13,None,No,2,17.17,218.2,1
+1450,Month-to-month,18,Fiber optic,Yes,3,67.44,1171.94,1
+1451,One year,8,Fiber optic,No,2,60.55,461.46,0
+1452,Two year,55,DSL,No,2,37.57,2056.32,0
+1453,Month-to-month,10,None,No,1,23.99,238.63,0
+1454,Month-to-month,26,Fiber optic,No,2,58.59,1483.99,1
+1455,Month-to-month,6,DSL,Yes,1,40.55,232.58,1
+1456,Two year,31,DSL,Yes,2,48.95,1491.43,0
+1457,Month-to-month,27,Fiber optic,Yes,1,71.07,1881.13,0
+1458,One year,42,DSL,No,0,33.94,1377.65,0
+1459,Month-to-month,14,DSL,No,0,36.56,505.65,1
+1460,Month-to-month,1,DSL,No,2,36.37,35.66,1
+1461,Month-to-month,44,Fiber optic,Yes,0,66.12,2770.28,0
+1462,Two year,40,Fiber optic,Yes,2,67.8,2645.57,1
+1463,Month-to-month,20,Fiber optic,No,2,51.76,995.1,1
+1464,Month-to-month,13,None,No,2,15.51,191.81,0
+1465,One year,5,None,No,3,22.6,111.42,0
+1466,Month-to-month,24,Fiber optic,No,1,57.6,1350.9,0
+1467,One year,12,Fiber optic,No,2,59.16,700.13,1
+1468,Month-to-month,0,Fiber optic,No,1,55.65,0.0,1
+1469,Month-to-month,2,DSL,Yes,1,39.19,75.93,1
+1470,One year,2,None,No,1,26.95,51.44,0
+1471,Month-to-month,1,Fiber optic,Yes,0,60.27,59.23,1
+1472,Month-to-month,2,DSL,No,1,47.55,92.42,0
+1473,Month-to-month,8,None,Yes,1,28.83,226.02,0
+1474,One year,15,DSL,Yes,3,40.7,581.29,0
+1475,Two year,23,None,Yes,0,22.78,509.72,0
+1476,Two year,32,None,No,2,23.17,713.4,0
+1477,Month-to-month,2,None,Yes,2,30.84,58.62,1
+1478,Month-to-month,20,DSL,No,2,35.3,699.41,1
+1479,Month-to-month,13,DSL,Yes,5,38.13,489.89,1
+1480,Month-to-month,31,Fiber optic,No,1,53.36,1632.99,1
+1481,One year,20,None,Yes,1,22.86,454.02,0
+1482,Two year,32,Fiber optic,Yes,1,56.55,1799.73,0
+1483,One year,1,DSL,Yes,0,47.19,46.85,0
+1484,Month-to-month,1,Fiber optic,No,1,59.57,58.51,1
+1485,Two year,54,DSL,Yes,0,41.24,2176.25,0
+1486,One year,12,Fiber optic,No,0,44.44,522.28,0
+1487,Month-to-month,59,DSL,No,0,25.71,1507.08,1
+1488,One year,62,Fiber optic,Yes,3,74.0,4376.36,0
+1489,One year,0,Fiber optic,No,1,57.73,0.0,1
+1490,One year,9,DSL,Yes,1,46.29,397.25,0
+1491,Month-to-month,3,None,No,0,21.02,60.21,1
+1492,Month-to-month,63,DSL,No,3,29.67,1780.72,0
+1493,One year,14,None,No,2,15.0,204.58,1
+1494,Month-to-month,72,DSL,No,0,39.72,2752.24,0
+1495,One year,26,Fiber optic,No,2,55.23,1410.74,0
+1496,Two year,23,Fiber optic,No,0,53.36,1182.51,1
+1497,Two year,18,DSL,Yes,1,41.09,735.1,0
+1498,One year,56,Fiber optic,No,2,58.31,3259.0,0
+1499,One year,60,None,No,2,17.18,1020.08,0
+1500,One year,43,Fiber optic,No,2,52.89,2273.29,1
+1501,Month-to-month,19,DSL,Yes,1,45.53,831.18,1
+1502,One year,13,DSL,No,4,36.82,475.45,1
+1503,Month-to-month,47,DSL,No,4,30.0,1353.48,0
+1504,Month-to-month,13,DSL,No,0,40.25,520.34,0
+1505,Month-to-month,12,DSL,No,1,40.19,477.78,1
+1506,One year,19,DSL,No,3,37.12,678.0,0
+1507,Month-to-month,26,Fiber optic,Yes,1,62.54,1598.81,0
+1508,Month-to-month,28,Fiber optic,No,3,58.1,1618.76,0
+1509,Month-to-month,7,DSL,No,3,26.33,182.67,1
+1510,Two year,72,Fiber optic,No,2,55.37,3932.12,1
+1511,Month-to-month,10,DSL,No,4,34.31,335.25,0
+1512,Month-to-month,4,DSL,Yes,4,33.86,131.52,1
+1513,Month-to-month,25,Fiber optic,No,2,46.13,1096.79,0
+1514,Two year,52,DSL,No,0,36.69,1829.05,0
+1515,One year,5,None,Yes,2,29.41,143.09,0
+1516,Month-to-month,2,DSL,Yes,4,41.35,80.04,1
+1517,Month-to-month,10,Fiber optic,Yes,3,66.0,647.44,1
+1518,Two year,20,DSL,No,2,28.3,548.92,0
+1519,Month-to-month,27,None,No,1,15.0,389.04,0
+1520,Month-to-month,67,Fiber optic,No,2,56.75,3714.37,0
+1521,Month-to-month,26,Fiber optic,No,3,54.71,1361.05,1
+1522,Month-to-month,12,DSL,No,0,27.74,329.59,0
+1523,Month-to-month,5,Fiber optic,No,0,58.92,291.78,1
+1524,Month-to-month,15,DSL,Yes,0,40.49,579.23,1
+1525,Month-to-month,41,Fiber optic,No,1,58.32,2330.33,0
+1526,One year,3,DSL,No,0,33.94,97.64,0
+1527,Month-to-month,15,None,No,0,18.83,277.3,1
+1528,Month-to-month,9,DSL,No,3,29.49,264.7,1
+1529,Two year,49,DSL,No,4,39.32,1837.25,1
+1530,Month-to-month,15,Fiber optic,No,1,57.64,854.7,1
+1531,Month-to-month,22,DSL,Yes,0,40.92,859.49,1
+1532,One year,72,DSL,No,2,46.33,3248.01,0
+1533,Month-to-month,22,DSL,No,3,40.7,851.79,0
+1534,Month-to-month,7,Fiber optic,No,2,52.55,356.99,0
+1535,Month-to-month,16,DSL,No,2,39.1,615.24,1
+1536,Two year,63,None,No,2,15.0,910.57,0
+1537,One year,17,Fiber optic,No,1,49.64,815.22,0
+1538,Month-to-month,35,None,No,3,20.28,703.8,1
+1539,Month-to-month,72,DSL,Yes,2,46.17,3199.97,0
+1540,Two year,26,Fiber optic,Yes,0,55.92,1390.12,0
+1541,Two year,2,Fiber optic,No,1,54.26,107.7,0
+1542,Month-to-month,17,DSL,No,0,38.88,636.52,0
+1543,Month-to-month,6,None,No,2,25.95,149.37,1
+1544,Month-to-month,14,None,No,1,24.99,338.81,1
+1545,Month-to-month,16,Fiber optic,No,0,50.59,776.99,1
+1546,Two year,10,Fiber optic,Yes,2,55.27,542.98,0
+1547,One year,2,Fiber optic,No,1,54.22,108.38,0
+1548,Month-to-month,72,Fiber optic,No,3,51.86,3643.36,0
+1549,Month-to-month,4,None,No,2,19.96,79.15,1
+1550,Month-to-month,48,DSL,Yes,2,49.98,2366.2,0
+1551,Month-to-month,12,DSL,No,2,28.89,335.52,0
+1552,Month-to-month,6,Fiber optic,Yes,4,65.5,388.17,1
+1553,Month-to-month,4,DSL,No,1,38.17,145.54,1
+1554,One year,28,DSL,No,1,31.35,869.15,0
+1555,Month-to-month,3,Fiber optic,No,1,54.79,163.85,1
+1556,Month-to-month,38,DSL,No,2,39.28,1439.06,0
+1557,One year,6,Fiber optic,No,4,55.32,327.91,0
+1558,Month-to-month,17,Fiber optic,No,3,63.84,1050.56,0
+1559,Month-to-month,45,Fiber optic,No,4,67.88,3021.43,1
+1560,Month-to-month,54,None,Yes,0,30.03,1571.37,0
+1561,One year,19,Fiber optic,Yes,0,57.1,1043.61,0
+1562,Month-to-month,31,Fiber optic,Yes,3,62.55,1928.75,0
+1563,One year,17,Fiber optic,Yes,1,59.88,990.73,0
+1564,Month-to-month,22,Fiber optic,No,1,47.94,1019.35,1
+1565,One year,20,DSL,No,2,38.08,741.28,0
+1566,Month-to-month,69,None,No,3,17.92,1181.93,1
+1567,Month-to-month,10,DSL,Yes,2,41.53,403.96,0
+1568,Two year,14,None,No,0,15.0,202.5,0
+1569,One year,13,DSL,Yes,0,40.21,512.5,1
+1570,Month-to-month,9,DSL,Yes,2,44.63,392.93,1
+1571,Month-to-month,17,Fiber optic,No,1,55.25,923.4,1
+1572,Month-to-month,17,None,Yes,3,28.81,468.44,1
+1573,Month-to-month,17,Fiber optic,No,1,50.24,849.56,1
+1574,Month-to-month,72,Fiber optic,Yes,1,55.98,3922.12,0
+1575,Month-to-month,48,DSL,No,1,40.07,1905.03,1
+1576,One year,8,Fiber optic,Yes,2,69.42,544.91,0
+1577,Two year,22,DSL,No,3,30.26,653.75,0
+1578,Month-to-month,32,Fiber optic,No,1,54.92,1715.18,1
+1579,Month-to-month,8,None,No,2,15.0,116.52,0
+1580,Two year,16,DSL,No,1,43.49,680.96,1
+1581,Two year,11,Fiber optic,No,2,53.52,562.77,1
+1582,Month-to-month,9,DSL,No,0,31.45,277.2,0
+1583,One year,42,Fiber optic,Yes,3,61.93,2520.21,1
+1584,Month-to-month,12,None,Yes,1,32.98,384.11,1
+1585,Two year,60,DSL,No,0,28.02,1678.75,0
+1586,Month-to-month,72,Fiber optic,No,4,54.49,3853.0,0
+1587,Month-to-month,40,DSL,Yes,0,39.79,1587.24,0
+1588,Month-to-month,72,Fiber optic,No,4,51.6,3703.08,0
+1589,Month-to-month,29,DSL,No,1,36.85,1036.22,0
+1590,Two year,61,Fiber optic,No,3,62.54,3809.0,0
+1591,Month-to-month,5,Fiber optic,Yes,2,59.04,289.27,1
+1592,Month-to-month,5,DSL,No,0,39.62,191.91,1
+1593,Month-to-month,7,Fiber optic,No,1,52.78,368.92,1
+1594,One year,26,DSL,No,3,33.07,826.87,1
+1595,Two year,2,DSL,No,0,34.03,66.06,1
+1596,Two year,10,DSL,Yes,2,41.71,406.4,0
+1597,Month-to-month,17,Fiber optic,No,0,49.33,803.25,1
+1598,One year,47,Fiber optic,No,2,54.52,2560.28,0
+1599,Month-to-month,19,Fiber optic,No,0,61.99,1172.1,0
+1600,Month-to-month,21,DSL,No,1,32.94,670.18,1
+1601,Month-to-month,61,None,No,0,29.71,1784.48,0
+1602,Month-to-month,61,DSL,No,1,30.61,1861.23,0
+1603,Month-to-month,1,Fiber optic,No,3,59.82,57.22,1
+1604,One year,72,DSL,Yes,0,41.95,2967.09,0
+1605,Month-to-month,11,DSL,No,0,32.97,362.59,1
+1606,Two year,4,Fiber optic,Yes,2,64.9,248.62,1
+1607,One year,17,DSL,Yes,1,43.68,723.65,0
+1608,One year,49,DSL,Yes,3,39.85,1889.66,0
+1609,Month-to-month,1,Fiber optic,No,0,50.57,50.06,0
+1610,Month-to-month,27,DSL,No,1,40.89,1096.24,1
+1611,Two year,10,Fiber optic,No,2,52.05,498.9,1
+1612,Month-to-month,15,Fiber optic,No,4,46.24,670.8,1
+1613,One year,25,Fiber optic,No,1,53.3,1328.93,1
+1614,Month-to-month,2,Fiber optic,No,1,63.99,122.91,1
+1615,Two year,13,None,No,3,15.0,193.17,1
+1616,Month-to-month,19,DSL,No,3,29.6,551.42,0
+1617,One year,9,DSL,No,2,37.42,324.91,0
+1618,One year,14,None,No,2,17.53,244.6,0
+1619,One year,8,DSL,Yes,1,37.61,298.37,0
+1620,Month-to-month,69,DSL,No,0,31.75,2154.42,1
+1621,Month-to-month,69,Fiber optic,No,2,59.2,3893.08,0
+1622,Month-to-month,72,Fiber optic,No,0,54.59,3783.94,0
+1623,Month-to-month,5,DSL,Yes,2,42.6,210.89,1
+1624,Month-to-month,2,Fiber optic,No,2,57.41,110.53,1
+1625,Two year,54,Fiber optic,Yes,1,56.21,2898.53,0
+1626,One year,2,DSL,No,0,29.65,58.79,1
+1627,Two year,3,Fiber optic,No,3,53.0,152.44,0
+1628,Month-to-month,18,Fiber optic,Yes,2,63.55,1121.09,1
+1629,Month-to-month,6,Fiber optic,No,2,50.62,297.81,0
+1630,Month-to-month,37,DSL,Yes,2,47.45,1724.23,0
+1631,Month-to-month,52,Fiber optic,No,0,55.44,2875.54,1
+1632,Month-to-month,49,DSL,No,0,36.23,1723.42,1
+1633,Two year,1,DSL,No,3,33.43,32.51,0
+1634,Month-to-month,4,DSL,Yes,1,40.97,159.94,0
+1635,Month-to-month,72,DSL,Yes,0,37.14,2557.99,0
+1636,Two year,4,DSL,No,1,40.1,159.25,0
+1637,Month-to-month,13,Fiber optic,No,0,48.79,624.64,1
+1638,Month-to-month,24,Fiber optic,Yes,0,57.74,1323.68,1
+1639,Two year,6,None,No,0,15.81,90.45,0
+1640,Two year,62,DSL,No,3,32.78,1982.84,0
+1641,One year,23,DSL,No,0,42.21,926.42,0
+1642,Month-to-month,1,Fiber optic,Yes,1,56.46,55.2,1
+1643,Month-to-month,3,Fiber optic,Yes,2,62.7,186.57,0
+1644,Month-to-month,4,None,No,1,23.33,89.37,0
+1645,Month-to-month,19,None,No,3,15.35,286.07,0
+1646,Two year,24,DSL,Yes,2,45.7,1081.74,0
+1647,One year,2,Fiber optic,No,3,51.63,98.95,0
+1648,One year,31,Fiber optic,Yes,1,65.19,2005.62,0
+1649,One year,9,DSL,No,4,35.98,310.31,0
+1650,Month-to-month,10,None,No,2,15.0,148.12,1
+1651,One year,43,Fiber optic,No,2,64.64,2715.66,1
+1652,Month-to-month,27,None,No,3,24.6,643.07,1
+1653,Month-to-month,1,Fiber optic,No,4,57.74,55.56,1
+1654,One year,8,DSL,No,2,47.42,375.54,0
+1655,Month-to-month,1,DSL,No,1,32.5,30.96,1
+1656,Month-to-month,26,Fiber optic,No,0,55.35,1429.35,1
+1657,Month-to-month,22,Fiber optic,No,2,49.42,1071.92,1
+1658,One year,43,DSL,No,0,33.8,1388.99,0
+1659,Two year,12,DSL,No,1,40.42,482.49,0
+1660,Two year,7,DSL,Yes,3,49.41,333.02,0
+1661,Month-to-month,30,DSL,Yes,0,43.03,1276.19,0
+1662,Month-to-month,14,DSL,No,2,30.74,416.66,1
+1663,One year,0,DSL,Yes,2,43.33,0.0,1
+1664,Month-to-month,15,Fiber optic,Yes,1,67.45,993.47,0
+1665,Month-to-month,11,None,Yes,2,25.33,270.08,0
+1666,Two year,35,DSL,No,0,38.47,1313.91,0
+1667,Month-to-month,12,Fiber optic,No,3,55.27,633.42,1
+1668,One year,55,Fiber optic,Yes,0,63.17,3344.48,0
+1669,Two year,29,Fiber optic,No,3,45.58,1300.98,0
+1670,Month-to-month,59,DSL,No,3,37.59,2154.7,1
+1671,Month-to-month,7,Fiber optic,No,1,53.97,375.23,0
+1672,Month-to-month,34,DSL,No,4,40.45,1345.85,0
+1673,One year,28,DSL,No,2,37.12,1024.54,1
+1674,One year,4,None,Yes,1,31.06,120.46,1
+1675,Two year,18,DSL,No,3,35.39,633.51,1
+1676,Two year,23,Fiber optic,No,2,55.01,1251.44,1
+1677,Month-to-month,26,Fiber optic,No,0,56.04,1401.91,1
+1678,Month-to-month,1,Fiber optic,No,0,43.22,41.5,1
+1679,Two year,13,DSL,No,1,32.26,400.92,0
+1680,Month-to-month,30,Fiber optic,No,1,53.71,1592.41,1
+1681,Two year,52,DSL,Yes,0,36.96,1904.27,1
+1682,One year,64,Fiber optic,No,2,51.95,3319.71,0
+1683,Month-to-month,72,DSL,No,2,38.63,2691.97,1
+1684,Two year,72,DSL,Yes,4,39.73,2853.13,0
+1685,One year,40,DSL,No,2,29.79,1186.58,0
+1686,One year,14,DSL,No,1,32.5,449.12,0
+1687,Two year,1,DSL,Yes,1,43.83,42.29,0
+1688,Month-to-month,49,None,No,2,19.02,914.91,0
+1689,Two year,10,Fiber optic,No,4,58.01,568.86,1
+1690,Month-to-month,48,Fiber optic,No,3,55.31,2651.88,0
+1691,Month-to-month,1,DSL,Yes,4,39.32,37.82,1
+1692,Two year,29,None,No,3,20.88,577.24,0
+1693,Month-to-month,2,Fiber optic,No,1,67.17,132.7,1
+1694,Month-to-month,72,DSL,No,0,36.19,2601.45,1
+1695,One year,25,DSL,Yes,1,44.99,1115.37,0
+1696,One year,9,Fiber optic,No,1,52.48,463.34,0
+1697,Month-to-month,4,Fiber optic,No,4,59.45,233.47,1
+1698,Month-to-month,2,DSL,No,2,33.97,64.74,1
+1699,Month-to-month,11,Fiber optic,No,0,58.91,621.87,1
+1700,One year,28,DSL,Yes,2,35.2,983.24,0
+1701,Month-to-month,9,DSL,Yes,0,35.33,315.86,1
+1702,Month-to-month,8,None,No,2,17.71,139.17,1
+1703,Month-to-month,4,None,Yes,1,26.75,103.09,1
+1704,Two year,30,DSL,No,2,38.71,1137.11,0
+1705,Month-to-month,15,Fiber optic,No,2,46.52,664.29,0
+1706,Month-to-month,34,DSL,No,0,42.96,1414.17,1
+1707,Month-to-month,4,DSL,Yes,2,41.04,159.61,1
+1708,One year,17,Fiber optic,Yes,1,64.63,1078.19,0
+1709,Two year,2,Fiber optic,No,1,55.19,110.19,0
+1710,Two year,22,DSL,No,1,33.21,707.64,0
+1711,One year,72,Fiber optic,No,1,54.78,3852.95,0
+1712,One year,72,Fiber optic,Yes,1,62.98,4387.26,0
+1713,Month-to-month,9,None,No,1,15.0,134.63,1
+1714,One year,2,DSL,No,2,33.12,64.14,1
+1715,Month-to-month,6,Fiber optic,No,0,61.39,360.1,0
+1716,Month-to-month,23,None,Yes,0,34.6,765.33,1
+1717,Month-to-month,11,DSL,No,0,40.26,426.66,1
+1718,Month-to-month,18,DSL,No,1,35.3,632.7,1
+1719,Month-to-month,14,Fiber optic,Yes,1,66.96,909.52,1
+1720,One year,5,None,No,2,19.48,93.47,0
+1721,Month-to-month,58,Fiber optic,Yes,1,56.76,3227.07,0
+1722,Month-to-month,17,None,No,3,24.49,404.26,1
+1723,Month-to-month,15,Fiber optic,No,1,51.74,766.46,1
+1724,Month-to-month,2,Fiber optic,Yes,4,74.24,148.37,0
+1725,Month-to-month,8,Fiber optic,Yes,1,66.23,526.12,0
+1726,Month-to-month,14,None,No,2,16.04,220.0,1
+1727,Month-to-month,5,DSL,Yes,3,50.22,247.92,0
+1728,Month-to-month,6,DSL,Yes,4,45.15,263.54,0
+1729,One year,34,Fiber optic,Yes,3,60.83,2038.6,0
+1730,One year,0,Fiber optic,No,5,53.29,0.0,1
+1731,Two year,11,None,No,6,24.73,263.55,1
+1732,Month-to-month,44,Fiber optic,No,3,52.16,2242.11,1
+1733,Two year,63,Fiber optic,Yes,3,59.77,3683.98,0
+1734,Month-to-month,26,None,Yes,3,37.23,954.62,1
+1735,Month-to-month,10,DSL,No,0,37.35,358.39,1
+1736,One year,1,Fiber optic,Yes,0,61.9,60.01,1
+1737,One year,24,Fiber optic,No,1,55.29,1304.07,1
+1738,Month-to-month,3,DSL,No,1,32.63,96.6,0
+1739,Month-to-month,24,Fiber optic,No,0,52.84,1257.56,1
+1740,Month-to-month,3,None,No,4,21.38,62.46,1
+1741,Month-to-month,35,Fiber optic,No,0,52.0,1783.54,0
+1742,One year,33,Fiber optic,Yes,5,61.06,1962.91,1
+1743,Month-to-month,17,Fiber optic,Yes,0,50.8,859.39,1
+1744,Month-to-month,10,DSL,No,1,40.41,388.47,1
+1745,Month-to-month,1,DSL,No,0,37.77,36.12,1
+1746,Month-to-month,7,DSL,Yes,1,45.32,316.47,0
+1747,Two year,10,None,No,1,19.29,184.89,0
+1748,Month-to-month,7,DSL,No,1,24.62,166.44,1
+1749,One year,4,DSL,Yes,2,47.31,186.73,0
+1750,Month-to-month,21,DSL,No,4,40.97,844.83,0
+1751,Month-to-month,16,DSL,No,2,34.52,548.93,1
+1752,One year,10,Fiber optic,Yes,0,64.02,621.05,0
+1753,One year,3,DSL,No,0,35.56,103.79,0
+1754,Month-to-month,21,Fiber optic,Yes,2,60.28,1265.65,1
+1755,Two year,23,Fiber optic,No,3,51.35,1170.95,0
+1756,Month-to-month,5,DSL,Yes,2,43.81,216.63,1
+1757,One year,24,Fiber optic,Yes,2,59.33,1372.35,0
+1758,Month-to-month,3,Fiber optic,No,0,56.31,161.04,1
+1759,Month-to-month,34,Fiber optic,Yes,0,63.88,2075.99,0
+1760,One year,15,Fiber optic,Yes,1,61.47,893.03,0
+1761,Two year,61,DSL,No,1,36.6,2215.74,0
+1762,One year,23,Fiber optic,No,6,51.64,1187.15,1
+1763,Month-to-month,72,Fiber optic,No,2,61.99,4261.59,0
+1764,One year,54,DSL,No,0,44.64,2400.85,1
+1765,Month-to-month,41,Fiber optic,No,1,51.55,2023.9,0
+1766,Month-to-month,4,DSL,No,1,33.32,129.9,1
+1767,Month-to-month,20,Fiber optic,Yes,2,57.15,1099.55,1
+1768,Month-to-month,8,Fiber optic,Yes,1,57.98,452.06,1
+1769,Month-to-month,10,Fiber optic,No,4,51.39,497.14,0
+1770,Two year,48,DSL,No,2,38.84,1790.29,0
+1771,One year,23,DSL,Yes,1,42.0,938.87,0
+1772,One year,7,None,No,2,18.0,123.67,1
+1773,Two year,11,DSL,Yes,0,48.7,529.34,1
+1774,Month-to-month,27,Fiber optic,Yes,1,68.81,1765.88,1
+1775,Month-to-month,1,Fiber optic,Yes,2,64.03,63.51,1
+1776,Month-to-month,7,DSL,Yes,5,37.65,253.17,1
+1777,One year,31,DSL,No,0,31.16,964.13,0
+1778,Two year,0,Fiber optic,No,4,56.96,0.0,0
+1779,Month-to-month,2,DSL,Yes,1,49.41,98.02,1
+1780,Month-to-month,29,Fiber optic,No,2,54.15,1502.89,1
+1781,Two year,20,DSL,No,1,37.85,739.2,1
+1782,Month-to-month,72,None,Yes,1,38.05,2734.27,0
+1783,Month-to-month,0,Fiber optic,No,0,50.46,0.0,1
+1784,Month-to-month,10,DSL,Yes,3,48.96,465.17,1
+1785,One year,7,None,No,1,17.75,123.26,1
+1786,One year,5,DSL,No,2,34.22,166.59,0
+1787,Two year,33,None,No,3,23.31,737.81,0
+1788,One year,48,DSL,Yes,2,36.62,1690.47,0
+1789,Month-to-month,8,DSL,Yes,2,42.3,321.88,0
+1790,Month-to-month,26,Fiber optic,Yes,2,56.2,1402.87,0
+1791,Two year,48,DSL,Yes,3,46.67,2152.7,0
+1792,Two year,41,Fiber optic,No,3,55.16,2191.22,0
+1793,One year,22,None,No,0,25.01,541.2,0
+1794,Two year,26,Fiber optic,Yes,3,60.31,1514.56,0
+1795,Month-to-month,30,Fiber optic,No,0,50.06,1450.03,0
+1796,Month-to-month,21,Fiber optic,Yes,3,56.9,1167.46,0
+1797,Two year,11,DSL,No,0,34.61,378.01,0
+1798,Month-to-month,16,Fiber optic,No,1,58.37,891.54,0
+1799,Two year,9,Fiber optic,Yes,2,58.16,520.31,0
+1800,Month-to-month,9,DSL,No,0,44.64,387.17,1
+1801,Month-to-month,5,DSL,Yes,2,43.29,210.44,1
+1802,Two year,55,None,No,1,17.9,971.4,0
+1803,Month-to-month,24,DSL,No,2,35.31,826.72,1
+1804,One year,18,DSL,No,4,33.39,576.54,0
+1805,Two year,3,Fiber optic,No,1,53.4,154.02,0
+1806,Month-to-month,72,DSL,Yes,5,41.59,2871.84,0
+1807,Month-to-month,72,None,No,0,30.4,2171.29,0
+1808,One year,14,DSL,No,1,34.97,475.0,0
+1809,Two year,28,Fiber optic,No,1,51.73,1376.46,1
+1810,Month-to-month,2,DSL,Yes,1,39.56,76.46,1
+1811,One year,6,Fiber optic,No,4,58.91,342.11,0
+1812,Month-to-month,17,DSL,Yes,0,41.6,680.8,1
+1813,One year,17,Fiber optic,No,2,59.33,992.61,0
+1814,Two year,22,Fiber optic,Yes,2,68.0,1421.29,0
+1815,Month-to-month,18,Fiber optic,Yes,2,60.07,1036.74,1
+1816,Month-to-month,8,Fiber optic,No,0,53.11,412.83,0
+1817,Month-to-month,29,Fiber optic,No,3,57.0,1608.36,0
+1818,Month-to-month,6,DSL,Yes,2,41.58,239.1,1
+1819,Month-to-month,3,None,Yes,2,24.1,71.63,1
+1820,Month-to-month,45,Fiber optic,No,1,48.88,2144.91,0
+1821,Month-to-month,29,None,Yes,3,31.26,882.39,0
+1822,Month-to-month,0,None,No,4,16.89,0.0,1
+1823,Month-to-month,20,Fiber optic,No,3,59.09,1162.9,0
+1824,One year,18,Fiber optic,No,0,52.67,906.09,0
+1825,Month-to-month,41,DSL,No,3,37.09,1489.88,0
+1826,Two year,68,DSL,No,0,44.85,2909.42,0
+1827,Month-to-month,4,None,Yes,1,32.86,127.3,1
+1828,Month-to-month,13,DSL,No,2,36.16,451.43,1
+1829,Month-to-month,32,Fiber optic,No,2,48.89,1531.84,1
+1830,One year,10,Fiber optic,Yes,1,76.85,732.09,0
+1831,Month-to-month,0,Fiber optic,No,0,68.76,0.0,1
+1832,Two year,10,DSL,Yes,0,39.41,385.88,1
+1833,Month-to-month,35,Fiber optic,Yes,2,59.87,2030.52,0
+1834,One year,16,DSL,No,1,43.55,685.77,1
+1835,One year,6,Fiber optic,Yes,3,62.53,358.59,1
+1836,Two year,42,DSL,No,1,30.03,1209.36,1
+1837,Month-to-month,3,Fiber optic,No,0,49.01,144.54,0
+1838,One year,69,None,No,2,28.59,1877.85,1
+1839,Month-to-month,10,DSL,No,0,29.89,291.22,1
+1840,One year,8,DSL,Yes,0,51.82,396.66,1
+1841,Month-to-month,39,DSL,No,1,37.05,1426.98,1
+1842,Month-to-month,43,None,Yes,1,23.87,1019.28,1
+1843,One year,16,Fiber optic,No,1,73.02,1127.28,1
+1844,Two year,5,Fiber optic,No,1,52.85,255.96,1
+1845,Month-to-month,24,DSL,Yes,1,41.03,981.18,0
+1846,One year,28,DSL,No,1,39.36,1095.12,0
+1847,Month-to-month,30,Fiber optic,No,0,46.92,1374.12,1
+1848,Month-to-month,12,None,No,3,17.49,205.24,1
+1849,Two year,12,None,No,1,27.25,315.98,0
+1850,Month-to-month,52,DSL,No,1,43.41,2225.77,1
+1851,One year,17,DSL,No,1,41.66,702.17,0
+1852,One year,41,DSL,Yes,2,50.2,1983.66,0
+1853,One year,23,Fiber optic,No,1,57.36,1310.74,0
+1854,Month-to-month,10,None,Yes,2,24.98,239.7,1
+1855,Month-to-month,2,Fiber optic,No,1,55.08,107.8,1
+1856,Two year,14,DSL,No,3,40.65,565.51,1
+1857,Month-to-month,2,Fiber optic,No,0,59.54,114.29,1
+1858,Month-to-month,9,Fiber optic,No,1,70.5,629.05,1
+1859,One year,8,DSL,Yes,1,43.79,347.8,0
+1860,One year,40,DSL,No,0,39.28,1547.14,0
+1861,Two year,29,DSL,No,2,27.47,787.77,1
+1862,One year,6,None,No,0,15.0,85.98,0
+1863,Month-to-month,56,Fiber optic,Yes,1,65.88,3603.91,0
+1864,Month-to-month,32,DSL,No,1,33.54,1027.82,0
+1865,Month-to-month,68,DSL,No,2,29.85,2023.12,0
+1866,Month-to-month,26,Fiber optic,No,0,51.53,1288.13,0
+1867,Month-to-month,4,DSL,Yes,0,40.23,154.75,1
+1868,Month-to-month,35,Fiber optic,No,1,50.87,1722.52,0
+1869,Two year,37,None,No,4,17.61,648.19,1
+1870,Month-to-month,13,None,Yes,2,19.81,250.5,0
+1871,Month-to-month,16,Fiber optic,Yes,1,61.57,952.24,1
+1872,Month-to-month,34,DSL,No,1,23.28,758.04,0
+1873,Two year,7,DSL,No,0,37.01,257.12,1
+1874,Two year,10,Fiber optic,No,2,58.64,580.43,0
+1875,Month-to-month,38,DSL,No,2,39.18,1423.19,1
+1876,One year,5,DSL,No,2,39.84,194.57,0
+1877,Month-to-month,18,Fiber optic,No,0,52.29,902.58,1
+1878,Month-to-month,5,DSL,No,4,42.09,209.43,1
+1879,Month-to-month,34,Fiber optic,Yes,0,59.63,2024.21,0
+1880,One year,20,Fiber optic,Yes,1,67.67,1307.39,1
+1881,Two year,15,DSL,No,2,37.24,536.94,1
+1882,Month-to-month,38,None,Yes,1,30.18,1092.2,1
+1883,Month-to-month,12,DSL,No,4,37.07,435.02,0
+1884,One year,26,Fiber optic,No,1,54.07,1343.97,0
+1885,Month-to-month,35,DSL,No,1,34.91,1209.62,0
+1886,One year,1,DSL,Yes,0,47.47,45.37,0
+1887,Month-to-month,17,Fiber optic,Yes,1,65.49,1103.03,0
+1888,Month-to-month,4,Fiber optic,Yes,3,74.36,290.07,1
+1889,One year,26,DSL,Yes,0,39.59,984.1,0
+1890,Month-to-month,15,Fiber optic,Yes,1,54.45,786.12,0
+1891,Month-to-month,4,Fiber optic,No,1,55.6,217.28,1
+1892,One year,72,DSL,Yes,1,42.6,2991.13,0
+1893,One year,42,Fiber optic,No,1,51.13,2064.68,0
+1894,Two year,6,DSL,No,0,38.02,217.53,0
+1895,Month-to-month,15,None,Yes,2,20.57,300.51,0
+1896,One year,38,Fiber optic,No,4,55.63,2093.84,0
+1897,One year,63,Fiber optic,No,1,53.65,3376.67,0
+1898,Month-to-month,26,DSL,No,0,38.46,976.98,1
+1899,Two year,8,DSL,Yes,1,41.64,322.51,0
+1900,One year,4,Fiber optic,No,2,53.91,214.7,1
+1901,Month-to-month,13,Fiber optic,Yes,2,64.4,803.66,1
+1902,One year,9,DSL,No,1,32.1,280.22,1
+1903,Month-to-month,22,DSL,Yes,2,49.82,1063.23,1
+1904,Month-to-month,5,DSL,No,2,36.91,177.48,1
+1905,Month-to-month,27,Fiber optic,Yes,1,61.98,1596.48,0
+1906,Month-to-month,34,DSL,No,3,38.42,1273.89,1
+1907,Two year,63,DSL,No,0,38.13,2331.71,0
+1908,One year,10,DSL,No,2,39.23,376.3,0
+1909,Month-to-month,2,Fiber optic,Yes,1,63.25,124.66,1
+1910,Two year,36,Fiber optic,No,0,58.6,2057.73,0
+1911,Month-to-month,40,DSL,No,0,24.97,990.1,0
+1912,Two year,3,None,No,1,18.84,55.6,0
+1913,Two year,11,DSL,No,0,31.38,335.47,0
+1914,Month-to-month,10,None,No,1,29.75,287.42,1
+1915,One year,13,Fiber optic,Yes,2,69.16,880.77,1
+1916,Month-to-month,28,Fiber optic,No,1,52.79,1456.44,0
+1917,Month-to-month,70,Fiber optic,Yes,3,63.48,4280.35,0
+1918,Month-to-month,13,Fiber optic,No,0,60.07,763.45,1
+1919,Month-to-month,44,None,Yes,1,19.43,837.14,0
+1920,Month-to-month,34,None,Yes,0,30.9,1003.16,0
+1921,Month-to-month,12,None,No,0,19.34,231.83,1
+1922,One year,14,Fiber optic,Yes,3,60.35,817.79,1
+1923,Two year,49,Fiber optic,No,2,49.68,2401.75,0
+1924,Month-to-month,62,DSL,Yes,0,40.04,2424.72,0
+1925,Month-to-month,10,DSL,No,0,31.79,314.47,1
+1926,Month-to-month,34,DSL,No,1,35.54,1163.62,1
+1927,One year,4,DSL,Yes,2,56.6,223.88,0
+1928,Month-to-month,3,None,No,1,23.79,70.17,1
+1929,Month-to-month,8,DSL,Yes,1,42.98,326.79,1
+1930,Month-to-month,30,DSL,No,2,35.52,1042.81,1
+1931,Month-to-month,47,DSL,No,1,32.06,1454.94,0
+1932,Month-to-month,5,Fiber optic,No,0,61.13,304.21,0
+1933,Month-to-month,36,Fiber optic,No,1,55.07,1889.74,1
+1934,Month-to-month,7,None,No,0,21.45,148.81,1
+1935,Two year,72,None,No,0,28.28,2020.42,0
+1936,Month-to-month,7,None,No,2,18.78,125.27,1
+1937,Month-to-month,3,None,No,0,23.37,66.76,1
+1938,Month-to-month,1,None,No,0,15.0,14.5,1
+1939,Two year,12,Fiber optic,No,2,52.85,612.79,0
+1940,One year,11,DSL,Yes,2,38.4,401.89,0
+1941,Month-to-month,10,Fiber optic,Yes,0,60.86,590.92,0
+1942,Two year,7,None,Yes,0,31.92,220.15,0
+1943,Month-to-month,24,Fiber optic,No,2,62.4,1486.38,0
+1944,Month-to-month,19,DSL,Yes,0,39.85,720.94,1
+1945,Month-to-month,70,DSL,No,3,36.99,2586.51,0
+1946,Month-to-month,72,Fiber optic,No,3,48.72,3472.2,0
+1947,Two year,36,DSL,Yes,2,40.44,1410.44,0
+1948,Month-to-month,16,None,Yes,1,26.12,416.0,0
+1949,One year,11,Fiber optic,Yes,1,56.32,596.24,0
+1950,Month-to-month,28,DSL,No,0,33.42,892.77,0
+1951,One year,58,Fiber optic,No,2,56.39,3206.67,0
+1952,Month-to-month,13,DSL,No,1,38.54,476.72,1
+1953,Month-to-month,0,DSL,No,3,36.63,0.0,1
+1954,Month-to-month,19,DSL,No,1,38.44,726.06,0
+1955,Month-to-month,3,Fiber optic,Yes,4,76.94,230.02,1
+1956,Month-to-month,52,Fiber optic,Yes,1,66.4,3327.49,0
+1957,Two year,69,DSL,Yes,1,45.84,3109.46,0
+1958,Two year,46,Fiber optic,No,5,63.0,2867.54,0
+1959,Month-to-month,22,DSL,No,0,32.1,673.37,0
+1960,Two year,10,Fiber optic,Yes,1,59.82,580.66,0
+1961,Two year,40,None,No,2,17.23,675.84,0
+1962,One year,11,Fiber optic,Yes,2,60.51,644.51,1
+1963,One year,70,DSL,No,1,40.0,2785.93,0
+1964,One year,27,None,Yes,0,24.94,648.39,0
+1965,One year,4,Fiber optic,No,1,57.34,227.39,0
+1966,Month-to-month,72,Fiber optic,No,2,52.57,3637.58,0
+1967,Two year,1,Fiber optic,No,3,56.01,54.33,1
+1968,Two year,20,DSL,No,3,39.74,757.73,1
+1969,Month-to-month,4,Fiber optic,No,2,57.82,220.78,1
+1970,Two year,4,Fiber optic,No,2,55.15,218.31,0
+1971,One year,16,Fiber optic,Yes,0,62.73,989.54,0
+1972,One year,29,Fiber optic,No,3,49.68,1371.1,0
+1973,Two year,4,DSL,Yes,3,47.34,186.2,0
+1974,Month-to-month,61,None,No,2,21.01,1277.45,0
+1975,Month-to-month,49,Fiber optic,No,4,66.52,3201.8,1
+1976,Month-to-month,0,None,No,0,23.5,0.0,1
+1977,One year,16,None,No,1,24.65,384.15,0
+1978,Month-to-month,72,Fiber optic,Yes,2,62.53,4488.68,1
+1979,Month-to-month,17,None,No,2,18.78,307.64,1
+1980,Month-to-month,44,DSL,No,3,32.19,1366.12,1
+1981,One year,33,None,Yes,1,30.93,982.38,0
+1982,Two year,15,Fiber optic,Yes,1,58.9,850.42,0
+1983,Month-to-month,11,Fiber optic,Yes,3,56.87,603.6,1
+1984,Month-to-month,38,None,No,1,15.0,555.58,0
+1985,Month-to-month,36,Fiber optic,Yes,0,69.08,2367.15,0
+1986,Month-to-month,3,DSL,Yes,0,43.72,126.64,1
+1987,Two year,72,None,Yes,4,24.75,1740.63,0
+1988,Month-to-month,11,Fiber optic,No,1,54.76,593.16,1
+1989,One year,21,Fiber optic,No,1,51.06,1064.88,0
+1990,Month-to-month,39,DSL,Yes,4,42.49,1587.81,0
+1991,One year,19,None,No,0,15.48,280.46,1
+1992,Month-to-month,7,DSL,Yes,2,39.96,268.63,0
+1993,Month-to-month,29,Fiber optic,Yes,2,74.46,2074.67,1
+1994,One year,71,None,Yes,1,25.17,1775.96,0
+1995,Month-to-month,43,Fiber optic,Yes,2,69.28,2900.95,0
+1996,Month-to-month,0,Fiber optic,No,2,53.82,0.0,0
+1997,Two year,54,DSL,No,3,45.59,2343.98,1
+1998,One year,35,None,No,4,19.75,668.01,0
+1999,Month-to-month,8,DSL,Yes,1,40.26,318.81,1
+2000,Month-to-month,1,Fiber optic,No,0,53.01,51.8,1

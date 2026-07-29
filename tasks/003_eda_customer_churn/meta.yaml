@@ -1,0 +1,8 @@
+id: 3
+title: "Explore a telecom churn dataset and pitch the 3 most useful signals"
+topic: eda_visualization
+subtopics: [descriptive_stats, distributions_relationships, visualization_craft, insight_writing]
+difficulty: medium
+estimated_minutes: 25
+status: ready
+tags: [seaborn, matplotlib, groupby, correlation, churn]

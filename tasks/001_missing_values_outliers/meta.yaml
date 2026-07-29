@@ -1,0 +1,8 @@
+id: 1
+title: "Clean a messy retail orders export"
+topic: data_cleaning
+subtopics: [missing_data, duplicates_consistency, type_conversion_parsing, outliers]
+difficulty: medium
+estimated_minutes: 25
+status: ready
+tags: [pandas, regex, fillna, iqr]

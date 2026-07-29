@@ -1,0 +1,8 @@
+id: 2
+title: "Top products, running revenue, and repeat customers (SQL + pandas)"
+topic: data_querying
+subtopics: [sql_joins, sql_window_functions, sql_aggregation, groupby_agg, merge]
+difficulty: medium
+estimated_minutes: 25
+status: ready
+tags: [sql, duckdb, groupby, merge, window_functions]

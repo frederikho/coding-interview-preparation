@@ -1,0 +1,8 @@
+id: 0
+title: "Template — not a real task"
+topic: data_cleaning         # data_cleaning | data_querying | eda_visualization | ml_modeling
+subtopics: [example_subtopic]
+difficulty: medium           # easy | medium | hard
+estimated_minutes: 20
+status: draft                # draft | ready | in_progress | done
+tags: []
