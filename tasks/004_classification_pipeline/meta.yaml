@@ -5,4 +5,5 @@ subtopics: [pipelines_columntransformer, train_test_discipline, classification_e
 difficulty: hard
 estimated_minutes: 35
 status: ready
+style: business_framed
 tags: [sklearn, pipeline, columntransformer, logistic_regression, random_forest, roc_auc]

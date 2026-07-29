@@ -1,0 +1,17 @@
+id: 5
+title: "Scores dataset: drop NaN rows and a collinear column (exact I/O contract)"
+topic: data_cleaning
+subtopics: [missing_data, type_conversion_parsing, exact_io_contract, dtype_preservation]
+difficulty: easy
+estimated_minutes: 10
+status: ready
+tags: [pandas, dropna, dtype, autograded]
+style: exact_io_contract   # vs. this repo's default business-framed style — see task.md
+
+# Autograder config for tools/check_task.py. Only present on tasks with a fixed,
+# byte-for-byte-checkable expected output (most real platform questions are like this;
+# open-ended EDA/ML tasks in this repo are not, and omit this block).
+check:
+  enabled: true
+  output_file: processed_scores.csv     # where your submission must write its result, relative to this task folder
+  key_column: student_id                # used to align rows regardless of row order

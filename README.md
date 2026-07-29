@@ -29,10 +29,28 @@ tools/
   new_task.py               scaffold a new task folder
   reveal_solution.py         copy a solution into its task folder once you're ready
   run_notebook.py            execute a notebook headlessly (for a quick compare)
+  check_task.py               self-grade a submission against a task's expected output (autograded tasks only)
   build_index.py             regenerate tasks/INDEX.md from all the meta.yaml files
   task_prompt_template.md    the prompt to hand an LLM to write a new task's content
   nbutil.py                  tiny helper for building .ipynb files programmatically
 ```
+
+## Two task styles
+
+- **`business_framed`** (tasks 001-004) — a sentence of context, an open-ended deliverable list,
+  graded by your own judgment against the hidden solution.
+- **`exact_io_contract`** (task 005) — terse, no framing, fixed input/output filenames, lettered
+  sub-steps, strict dtype requirements, and a real autograder. This is the closer match to how
+  the actual platform's questions are phrased (see task 005's brief and notes for a worked
+  example of the classic "NaN forces float64" dtype trap) — prefer this style when generating new
+  tasks unless you specifically want to practice the more open-ended judgment calls.
+
+For `exact_io_contract` tasks, self-check your output with:
+```bash
+python tools/check_task.py 005
+```
+It reports each check (columns, row count, dtypes, values) pass/fail independently, mirroring
+the platform's per-step partial scoring.
 
 ## Setup
 

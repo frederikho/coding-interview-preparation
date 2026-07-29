@@ -5,4 +5,5 @@ subtopics: [descriptive_stats, distributions_relationships, visualization_craft,
 difficulty: medium
 estimated_minutes: 25
 status: ready
+style: business_framed
 tags: [seaborn, matplotlib, groupby, correlation, churn]

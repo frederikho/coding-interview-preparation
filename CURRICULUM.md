@@ -66,6 +66,11 @@ fast, without looking up syntax. Use it two ways:
 - Extract structured info from strings: regex with `.str.extract`, `.str.split`, splitting a
   combined "City, State" column into two.
 - Convert currency/percent strings (`"$1,200.50"`, `"15%"`) into numeric columns.
+- **Dtype-preservation trap:** any `NaN` in a nominally-integer column silently promotes it to
+  `float64` on load (pandas' legacy dtype system has no integer `NaN`). If a spec requires the
+  column stay `int` after cleaning, dropping/filling the `NaN`s isn't enough — you also need an
+  explicit `.astype(int)` afterward. Graders that check dtypes exactly (see `tasks/005_.../`)
+  will fail a technically-correct-looking `float64` column that should be `int64`.
 
 **Outliers**
 - Detect via IQR rule, z-score, percentile clipping, boxplots.

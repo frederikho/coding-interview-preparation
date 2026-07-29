@@ -5,4 +5,5 @@ subtopics: [missing_data, duplicates_consistency, type_conversion_parsing, outli
 difficulty: medium
 estimated_minutes: 25
 status: ready
+style: business_framed
 tags: [pandas, regex, fillna, iqr]
