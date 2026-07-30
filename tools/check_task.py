@@ -55,7 +55,9 @@ def main():
         sys.exit(f"error: {task_dir.name} has no autograder — this task is graded by judgment, not exact match")
 
     output_file = check_cfg["output_file"]
-    key_column = check_cfg["key_column"]
+    # key_column may be a single column name or a comma-separated composite key, e.g.
+    # "store_id,start_date" for tasks where no single column is unique per row.
+    key_columns = [c.strip() for c in str(check_cfg["key_column"]).split(",")]
     submission_path = Path(args.submission) if args.submission else task_dir / output_file
 
     sol_dir = ROOT / "solutions" / task_dir.name
@@ -85,14 +87,17 @@ def main():
     ok = len(submission) == len(expected)
     results.append(report("row count matches", ok, f"expected {len(expected)} rows, got {len(submission)}"))
 
-    # 3. key column has no duplicates / matches expected set (order-agnostic)
-    ok = set(submission[key_column]) == set(expected[key_column])
-    results.append(report(f"'{key_column}' values match expected set (row-order agnostic)", ok))
+    # 3. key column(s) match expected set (row-order agnostic)
+    key_label = ", ".join(f"'{c}'" for c in key_columns)
+    sub_keys = set(submission[key_columns].itertuples(index=False, name=None))
+    exp_keys = set(expected[key_columns].itertuples(index=False, name=None))
+    ok = sub_keys == exp_keys
+    results.append(report(f"{key_label} values match expected set (row-order agnostic)", ok))
 
     # align for the remaining checks
     common_cols = sorted(exp_cols)
-    sub_aligned = submission.sort_values(key_column).reset_index(drop=True)[common_cols]
-    exp_aligned = expected.sort_values(key_column).reset_index(drop=True)[common_cols]
+    sub_aligned = submission.sort_values(key_columns).reset_index(drop=True)[common_cols]
+    exp_aligned = expected.sort_values(key_columns).reset_index(drop=True)[common_cols]
 
     # 4. dtypes
     dtype_mismatches = [

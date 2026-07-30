@@ -1,0 +1,14 @@
+id: 6
+title: "A/B test: checkout redesign conversion and order value"
+topic: statistics
+subtopics: [hypothesis_testing, ab_testing, chi_square, t_test, exact_io_contract]
+difficulty: medium
+estimated_minutes: 20
+status: ready
+style: exact_io_contract
+tags: [scipy, chi2_contingency, ttest_ind, autograded]
+
+check:
+  enabled: true
+  output_file: summary.csv
+  key_column: metric

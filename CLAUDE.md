@@ -1,0 +1,1 @@
+- Do not run git commands like add, commit or push. 

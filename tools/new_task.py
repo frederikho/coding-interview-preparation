@@ -24,7 +24,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 from nbutil import write_notebook, md, code  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
-TOPICS = {"data_cleaning", "data_querying", "eda_visualization", "ml_modeling"}
+TOPICS = {"data_cleaning", "data_querying", "eda_visualization", "ml_modeling", "statistics"}
 
 
 def slugify(title: str) -> str:
@@ -60,7 +60,7 @@ def main():
 
     meta = f"""id: {task_id}
 title: "{args.title}"
-topic: {args.topic}         # primary topic: data_cleaning | data_querying | eda_visualization | ml_modeling
+topic: {args.topic}         # primary topic: data_cleaning | data_querying | eda_visualization | ml_modeling | statistics
 subtopics: []                # e.g. [missing_values, outliers] — see CURRICULUM.md section headers
 difficulty: {args.difficulty}       # easy | medium | hard
 estimated_minutes: {args.minutes}

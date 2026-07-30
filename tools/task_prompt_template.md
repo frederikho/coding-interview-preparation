@@ -24,7 +24,7 @@ There are **two task styles** in this repo — pick one per task (see `tasks/003
 > (as style references for the two task styles) in this repo.
 >
 > Write a new practice task for `tasks/<FOLDER>/`:
-> - Topic: `[data_cleaning | data_querying | eda_visualization | ml_modeling]`
+> - Topic: `[data_cleaning | data_querying | eda_visualization | ml_modeling | statistics]`
 > - Subtopics to target (pick 2-4 precise bullets straight out of CURRICULUM.md): `[...]`
 > - Difficulty: `[easy | medium | hard]`
 > - Style: `[business_framed | exact_io_contract]`
@@ -33,7 +33,9 @@ There are **two task styles** in this repo — pick one per task (see `tasks/003
 > Requirements:
 > 1. **`meta.yaml`** — fill in `subtopics`, `style`, set `status: ready`. If `exact_io_contract`,
 >    also add a `check:` block (`enabled: true`, `output_file: <name>.csv`, `key_column: <id col>`)
->    — see task 005's `meta.yaml` for the exact shape.
+>    — see task 005's `meta.yaml` for the exact shape. If no single column uniquely identifies a
+>    row (e.g. output is "one row per streak/group"), use a comma-separated composite key, e.g.
+>    `key_column: "store_id,start_date"` — see task 007's `meta.yaml`.
 > 2. **`task.md`** — for `business_framed`: business framing (1-3 sentences), dataset description,
 >    and a numbered list of 3-6 precise, unambiguous deliverables (e.g. "return a dataframe
 >    `result` with columns `[...]`", not vague prose). For `exact_io_contract`: skip the business

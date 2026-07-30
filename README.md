@@ -13,6 +13,10 @@ operations to be fluent in, grounded in public reports of the real assessment fo
 
 ```
 CURRICULUM.md              topic-by-topic checklist — read this first
+quiz/
+  quiz.html                 self-contained MCQ practice page — open directly in a browser
+  questions.yaml             source data for quiz.html — extend this, then rebuild
+  README.md                  how the quiz works, how to add questions
 tasks/
   INDEX.md                 auto-generated status table (run tools/build_index.py to refresh)
   001_.../                 one folder per task
@@ -31,9 +35,23 @@ tools/
   run_notebook.py            execute a notebook headlessly (for a quick compare)
   check_task.py               self-grade a submission against a task's expected output (autograded tasks only)
   build_index.py             regenerate tasks/INDEX.md from all the meta.yaml files
+  build_quiz.py               regenerate quiz/quiz.html from quiz/questions.yaml
   task_prompt_template.md    the prompt to hand an LLM to write a new task's content
   nbutil.py                  tiny helper for building .ipynb files programmatically
 ```
+
+## MCQ practice
+
+The real test has a ~9-15 question multiple-choice section (probability, ML fundamentals, model
+evaluation) separate from the coding problems. Practice that with:
+
+```bash
+open quiz/quiz.html   # or xdg-open on Linux — no server needed, fully offline
+```
+
+Answering any option reveals the correct answer and explanation immediately. See
+[`quiz/README.md`](quiz/README.md) for how to add more questions (also LLM-extendable, same
+pattern as tasks).
 
 ## Two task styles
 

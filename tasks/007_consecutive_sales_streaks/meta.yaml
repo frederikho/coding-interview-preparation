@@ -1,0 +1,14 @@
+id: 7
+title: "Find consecutive-day sales streaks above each store's annual average"
+topic: data_querying
+subtopics: [sql_window_functions, gaps_and_islands, groupby_agg]
+difficulty: hard
+estimated_minutes: 25
+status: ready
+style: exact_io_contract
+tags: [sql, duckdb, window_functions, gaps_and_islands, autograded]
+
+check:
+  enabled: true
+  output_file: streaks.csv
+  key_column: "store_id,start_date"
