@@ -135,3 +135,7 @@ compare, repeat.
 - **Solutions favor speed and correctness over polish**, deliberately mirroring what the real
   test rewards (per public candidate reports: ~60–70% correctness was reportedly enough to
   pass) — don't over-index on making your own code beautiful under time pressure.
+- **Every solution step traces back to an explicit deliverable.** If `solution.ipynb` does
+  something (e.g. outlier correction, not just the "obvious" cleaning), that step is always its
+  own numbered/lettered item in `task.md` — never an undocumented surprise. If you ever spot a
+  solution doing something its `task.md` doesn't ask for, that's a bug — flag it.

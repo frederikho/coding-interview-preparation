@@ -88,3 +88,14 @@ There are **two task styles** in this repo — pick one per task (see `tasks/003
 - **Difficulty calibration:** easy = one clear technique, ~10-15 min. medium = 2-3 techniques
   combined, ~15-25 min. hard = multi-step pipeline or a genuinely tricky edge case, ~25-40 min —
   this roughly matches the real test's per-question time budget.
+- **1:1 traceability between deliverables and solution — no undocumented work.** Every
+  substantive step `solution.ipynb` performs must correspond to an explicit, numbered/lettered
+  item in `task.md`'s deliverables list. If a solution needs to do something the learner wouldn't
+  expect from reading the deliverables alone (e.g. detecting and correcting outliers, not just
+  cleaning what's obviously listed), that step must be its own numbered deliverable, not folded
+  invisibly into another one's code. Concretely: before finalizing a task, check that
+  `solution.ipynb`'s section headers map one-to-one onto `task.md`'s deliverable numbers/letters,
+  and grep the solution for any computation with no corresponding deliverable line. This repo's
+  existing tasks follow this (verified: `tasks/001_.../task.md` deliverable #7 explicitly asks
+  for the outlier-correction step its solution performs — nothing is done that isn't asked for
+  anywhere in this repo's tasks as of this writing) — keep it that way for new tasks.
