@@ -35,7 +35,9 @@ There are **two task styles** in this repo — pick one per task (see `tasks/003
 >    also add a `check:` block (`enabled: true`, `output_file: <name>.csv`, `key_column: <id col>`)
 >    — see task 005's `meta.yaml` for the exact shape. If no single column uniquely identifies a
 >    row (e.g. output is "one row per streak/group"), use a comma-separated composite key, e.g.
->    `key_column: "store_id,start_date"` — see task 007's `meta.yaml`.
+>    `key_column: "store_id,start_date"` — see task 007's `meta.yaml`. If the task bundles several
+>    small lettered parts (see the bundling guideline below), use a `checks:` list instead of a
+>    single `check:` block — see task 008's `meta.yaml`.
 > 2. **`task.md`** — for `business_framed`: business framing (1-3 sentences), dataset description,
 >    and a numbered list of 3-6 precise, unambiguous deliverables (e.g. "return a dataframe
 >    `result` with columns `[...]`", not vague prose). For `exact_io_contract`: skip the business
@@ -72,6 +74,16 @@ There are **two task styles** in this repo — pick one per task (see `tasks/003
 
 ## Guidelines the assistant should follow (paste-worthy, but also just good defaults)
 
+- **Don't fragment tiny drills into many task folders.** If you're generating a set of small,
+  closely related exercises (e.g. "one task per basic SQL clause"), bundle them into a **single**
+  task with lettered parts (a, b, c...) in one `task.md`, one `work.ipynb`, one `solution.ipynb`
+  — not N separate folders. Each folder in this repo carries real overhead (`meta.yaml`, its own
+  `data/`, its own `solutions/.../expected/`); a task folder per single-line SQL query is not
+  worth that overhead. Use a `meta.yaml` `checks:` list (see `tasks/008_.../meta.yaml`) instead
+  of a single `check:` block — each entry gets its own `{name, output_file, key_column}`, and
+  `tools/check_task.py <id>` grades every part in one run (`--part <name>` for just one). Reserve
+  a dedicated folder for tasks substantial enough to warrant their own dataset/narrative/~15+ min
+  of work.
 - **Precision over cleverness.** The real test rewards fast, correct, boring solutions. Tasks
   here should be gradeable at a glance: exact column names, exact return types, exact rounding
   if it matters.

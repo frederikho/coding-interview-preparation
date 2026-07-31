@@ -41,7 +41,12 @@ def render(rows) -> str:
     ]
     for m in rows:
         subtopics = ", ".join(m.get("subtopics") or []) or "—"
-        autograded = "yes" if (m.get("check") or {}).get("enabled") else "—"
+        if m.get("checks"):
+            autograded = f"yes ({len(m['checks'])} parts)"
+        elif (m.get("check") or {}).get("enabled"):
+            autograded = "yes"
+        else:
+            autograded = "—"
         lines.append(
             f"| {m.get('id')} | [{m.get('title', '?')}]({m['_folder']}/task.md) "
             f"| {m.get('topic', '?')} | {m.get('style', 'business_framed')} | {subtopics} "

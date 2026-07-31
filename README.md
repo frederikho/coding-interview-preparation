@@ -68,7 +68,9 @@ For `exact_io_contract` tasks, self-check your output with:
 python tools/check_task.py 005
 ```
 It reports each check (columns, row count, dtypes, values) pass/fail independently, mirroring
-the platform's per-step partial scoring.
+the platform's per-step partial scoring. Some tasks bundle several small lettered parts into one
+task instead of many tiny folders (e.g. `tasks/008_.../`, seven parts a–g) — for those,
+`python tools/check_task.py 008` grades every part in one run, or `--part e` for just one.
 
 ## Setup
 
