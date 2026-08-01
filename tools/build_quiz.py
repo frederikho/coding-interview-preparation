@@ -245,6 +245,28 @@ render();
 """
 
 
+def _validate_string_fields(questions):
+    """Catch a specific, easy-to-hit YAML footgun before it ships: a list item like
+    `- Some label: rest of the sentence` parses as a one-key mapping, not a plain string, because
+    of the unquoted colon-space. That silently turns into "[object Object]" in the rendered page
+    instead of the option text. Fail loudly here instead, with the offending question id.
+    """
+    errors = []
+    for q in questions:
+        for field in ("question", "explanation"):
+            if not isinstance(q.get(field), str):
+                errors.append(f"{q.get('id', '?')}: '{field}' is not a plain string (got {type(q.get(field)).__name__}) — check for an unquoted colon")
+        for i, opt in enumerate(q.get("options") or []):
+            if not isinstance(opt, str):
+                errors.append(f"{q.get('id', '?')}: option {i} is not a plain string (got {type(opt).__name__}) — likely an unquoted 'label: text' colon in that list item; quote the whole option")
+        correct = q.get("correct")
+        n_options = len(q.get("options") or [])
+        if not isinstance(correct, int) or not (0 <= correct < n_options):
+            errors.append(f"{q.get('id', '?')}: 'correct' ({correct!r}) is not a valid index into its {n_options} options")
+    if errors:
+        sys.exit("error: questions.yaml has malformed question(s):\n  " + "\n  ".join(errors))
+
+
 def main():
     data = yaml.safe_load(QUESTIONS_PATH.read_text())
     questions = data.get("questions") or []
@@ -254,6 +276,8 @@ def main():
     ids = [q["id"] for q in questions]
     if len(ids) != len(set(ids)):
         sys.exit("error: duplicate question ids in questions.yaml")
+
+    _validate_string_fields(questions)
 
     topics = sorted({q["topic"] for q in questions})
     topic_options = "\n      ".join(

@@ -160,7 +160,7 @@ questions:
       train/test. What's wrong with this?
     options:
       - Nothing — scalers are stateless
-      - Data leakage: the scaler's mean/std were computed using test-set values, giving the model indirect information about the test set
+      - "Data leakage: the scaler's mean/std were computed using test-set values, giving the model indirect information about the test set"
       - StandardScaler can only be fit on training data by definition, so this would error
       - This is required — scalers must always see the full dataset
     correct: 1
