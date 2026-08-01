@@ -1,0 +1,41 @@
+book_id,title,author,genre,price,stock_quantity,publisher,published_year
+1,Title 001,Author_16,Non-Fiction,32.41,138,Northwind Press,2003
+2,Title 002,Author_14,Sci-Fi,6.79,96,Lighthouse Books,2001
+3,Title 003,Author_10,Non-Fiction,25.6,6,Lighthouse Books,1995
+4,Title 004,Author_21,Non-Fiction,18.96,198,Harbor House,2012
+5,Title 005,Author_9,Fiction,14.33,164,Quill & Ink,2020
+6,Title 006,Author_16,Fiction,36.6,30,Cedar & Pine,2006
+7,Title 007,Author_3,Non-Fiction,34.51,159,Northwind Press,2003
+8,Title 008,Author_10,Fiction,9.96,176,Northwind Press,2012
+9,Title 009,Author_4,Non-Fiction,24.09,70,Northwind Press,1995
+10,Title 010,Author_12,Sci-Fi,9.37,76,Harbor House,2015
+11,Title 011,Author_23,Biography,10.38,92,Northwind Press,2000
+12,Title 012,Author_20,Mystery,37.55,171,Harbor House,2021
+13,Title 013,Author_2,Sci-Fi,10.93,43,Cedar & Pine,1993
+14,Title 014,Author_8,Sci-Fi,17.99,66,Lighthouse Books,2013
+15,Title 015,Author_17,Biography,24.24,148,Cedar & Pine,1992
+16,Title 016,Author_19,Mystery,31.04,81,Lighthouse Books,2005
+17,Title 017,Author_19,Fiction,28.81,95,Northwind Press,2002
+18,Title 018,Author_11,Non-Fiction,19.94,27,Cedar & Pine,2023
+19,Title 019,Author_4,Mystery,25.41,79,Harbor House,2014
+20,Title 020,Author_6,Mystery,39.81,199,Cedar & Pine,2006
+21,Title 021,Author_12,Fiction,6.17,110,Quill & Ink,1993
+22,Title 022,Author_11,Fiction,6.89,172,Harbor House,2014
+23,Title 023,Author_8,Non-Fiction,13.86,82,Quill & Ink,2015
+24,Title 024,Author_22,Non-Fiction,35.76,66,Lighthouse Books,2022
+25,Title 025,Author_4,Non-Fiction,23.77,80,Lighthouse Books,2010
+26,Title 026,Author_14,Fiction,37.6,78,Quill & Ink,2010
+27,Title 027,Author_14,Mystery,7.59,183,Harbor House,2021
+28,Title 028,Author_13,Sci-Fi,24.2,148,Cedar & Pine,2018
+29,Title 029,Author_23,Fiction,14.31,160,Lighthouse Books,1992
+30,Title 030,Author_7,Non-Fiction,20.12,146,Harbor House,2023
+31,Title 031,Author_7,Non-Fiction,34.09,134,Northwind Press,2001
+32,Title 032,Author_21,Biography,35.64,187,Quill & Ink,2023
+33,Title 033,Author_18,Fiction,19.46,180,Cedar & Pine,2001
+34,Title 034,Author_7,Sci-Fi,16.63,185,Northwind Press,2006
+35,Title 035,Author_11,Sci-Fi,32.58,58,Quill & Ink,1997
+36,Title 036,Author_20,Fiction,30.11,169,Harbor House,1995
+37,Title 037,Author_3,Sci-Fi,17.22,102,Lighthouse Books,2007
+38,Title 038,Author_3,Biography,6.82,178,Lighthouse Books,2019
+39,Title 039,Author_23,Non-Fiction,21.02,62,Cedar & Pine,2022
+40,Title 040,Author_11,Fiction,12.69,110,Quill & Ink,2018

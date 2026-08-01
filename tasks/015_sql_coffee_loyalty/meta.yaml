@@ -1,0 +1,35 @@
+id: 15
+title: "SQL intermediate (coffee shop variant): LEFT JOIN to top-N window functions"
+topic: data_querying
+subtopics: [sql_left_join, sql_self_join, sql_subqueries, sql_cte, sql_correlated_subquery, sql_window_functions]
+difficulty: medium
+estimated_minutes: 40
+status: ready
+style: exact_io_contract
+tags: [sql, duckdb, intermediate, autograded, drill_series, multi_part, variant_of_009]
+
+# Multi-part autograder — see tasks/008_.../meta.yaml for the pattern.
+# Run all parts:      python tools/check_task.py 015
+# Run just one part:  python tools/check_task.py 015 --part e
+checks:
+  - name: a
+    output_file: part_a.csv
+    key_column: customer_id
+  - name: b
+    output_file: part_b.csv
+    key_column: customer_id
+  - name: c
+    output_file: part_c.csv
+    key_column: customer_id
+  - name: d
+    output_file: part_d.csv
+    key_column: home_store
+  - name: e
+    output_file: part_e.csv
+    key_column: customer_id
+  - name: f
+    output_file: part_f.csv
+    key_column: customer_id
+  - name: g
+    output_file: part_g.csv
+    key_column: customer_id

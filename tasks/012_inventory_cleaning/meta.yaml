@@ -1,0 +1,14 @@
+id: 12
+title: "Inventory feed: dtype trap, collinear column, percent parsing, invalid rows"
+topic: data_cleaning
+subtopics: [missing_data, type_conversion_parsing, exact_io_contract, dtype_preservation, outliers]
+difficulty: easy
+estimated_minutes: 15
+status: ready
+style: exact_io_contract
+tags: [pandas, dropna, dtype, autograded, variant_of_005]
+
+check:
+  enabled: true
+  output_file: processed_inventory.csv
+  key_column: product_id

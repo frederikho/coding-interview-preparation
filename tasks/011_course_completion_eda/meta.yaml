@@ -1,0 +1,9 @@
+id: 11
+title: "Explore an online course dataset and pitch the 3 most useful completion signals"
+topic: eda_visualization
+subtopics: [descriptive_stats, distributions_relationships, visualization_craft, insight_writing]
+difficulty: medium
+estimated_minutes: 25
+status: ready
+style: business_framed
+tags: [seaborn, matplotlib, groupby, correlation, variant_of_003]

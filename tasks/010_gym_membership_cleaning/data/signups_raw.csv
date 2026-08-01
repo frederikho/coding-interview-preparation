@@ -1,0 +1,560 @@
+signup_id,member_name,membership_type,signup_date,monthly_fee,discount_pct,total_first_payment,status
+200,Member_0033, Basic,16-Apr-2025,$24.44,20%,,Cancelled
+216,Member_0263, Basic,22-Apr-2025,$23.07,0%,23.07,Frozen
+194,Member_0201,Premium,04/14/2025,$65.67,20%,52.54,Frozen
+483,Member_0288,basic,07/31/2025,$26.07,0%,26.07,ACTIVE
+13,Member_0369,PREMIUM,05-Feb-2025,$62.06,0%,62.06,Active
+537,Member_0313,basic,21-Aug-2025,$24.60,0%,24.6,Active
+140,Member_0248,Std,25-Mar-2025,$41.44,25%,31.08,Active
+36,Member_0177,Standard ,2025-02-14,$34.30,10%,30.87,Active
+150,Member_0298,Std,03/28/2025,$39.74,25%,29.8,Active
+240,Member_0266,Family,05/01/2025,$87.99,0%,87.99,ACTIVE
+511,Member_0162,Standard,2025-08-11,$38.95,15%,33.11,Cancelled
+220,Member_0115,PREMIUM,04/24/2025,$65.45,10%,58.9,Active
+237,Member_0164, Basic,2025-04-30,,0%,19.12,Active
+59,Member_0211,Premium,2025-02-22,$68.29,10%,61.46,Active
+321,Member_0099,premium,06/01/2025,$65.24,15%,55.45,Active
+388,Member_0323, family ,26-Jun-2025,$91.27,15%,77.58,Active
+525,Member_0304, Basic,08/16/2025,$22.82,0%,22.82,ACTIVE
+362,Member_0318, family ,2025-06-16,$87.12,25%,65.34,Cancelled
+540,Member_0107,Standard ,2025-08-22,$39.43,0%,39.43,ACTIVE
+259,Member_0139,Standard,2025-05-08,$38.15,25%,28.61,ACTIVE
+129,Member_0182,standard,03/21/2025,,10%,41.26,Active
+510,Member_0170,Family,08/10/2025,$92.32,0%,92.32,Active
+158,Member_0035, Basic,2025-03-31,$29.46,15%,25.04,Frozen
+211,Member_0304,Standard ,20-Apr-2025,$38.59,15%,,Cancelled
+330,Member_0148,BASIC,2025-06-04,,15%,19.92,Active
+372,Member_0366,Premium,06/20/2025,,0%,,Cancelled
+165,Member_0208,Family,04/03/2025,$86.90,20%,,Cancelled
+471,Member_0131,Premium,27-Jul-2025,$65.24,15%,55.45,Frozen
+424,Member_0116,Std,07/09/2025,$37.04,20%,29.63,Active
+444,Member_0082,BASIC,2025-07-17,$26.68,10%,24.01,ACTIVE
+164,Member_0252,standard,2025-04-03,$38.62,10%,,Cancelled
+309,Member_0307,premium,2025-05-27,$65.00,15%,55.25,ACTIVE
+530,Member_0232,PREMIUM,18-Aug-2025,$62.68,15%,53.28,Frozen
+550,Member_0068,BASIC,2025-08-25,$28.81,15%,24.49,active
+242,Member_0111,Standard,02-May-2025,$40.95,0%,40.95,Active
+268,Member_0109,Standard,12-May-2025,$39.84,15%,33.86,Active
+273,Member_0318,PREMIUM,05/14/2025,$62.29,15%,52.95,Active
+500,Member_0160,Standard,07-Aug-2025,$38.07,0%,38.07,Active
+131,Member_0082,Basic,21-Mar-2025,$26.40,0%,26.4,Active
+546,Member_0166,Family,2025-08-24,$90.22,20%,,Cancelled
+286,Member_0275,family,18-May-2025,$85.99,0%,85.99,Frozen
+481,Member_0160,PREMIUM,31-Jul-2025,$64.97,0%,64.97,Active
+250,Member_0226, Basic,05/05/2025,$21.93,20%,17.54,Active
+339,Member_0279,premium,07-Jun-2025,$64.01,15%,54.41,ACTIVE
+451,Member_0242,Family,07/19/2025,$93.45,0%,93.45,Active
+31,Member_0087,Std,12-Feb-2025,$41.75,10%,37.58,Cancelled
+179,Member_0356,PREMIUM,2025-04-08,$63.79,0%,63.79,Active
+297,Member_0209,Family,2025-05-23,$90.45,0%,,Cancelled
+139,Member_0374,Premium,24-Mar-2025,$65.68,25%,49.26,Active
+269,Member_0048,Premium,12-May-2025,$66.94,0%,66.94,Active
+70,Member_0344,Standard ,02/26/2025,$39.22,25%,29.42,Active
+169,Member_0265,,2025-04-05,$68.54,15%,58.26,ACTIVE
+167,Member_0106,basic,04-Apr-2025,$26.03,0%,26.03,active
+137,Member_0154,Standard,24-Mar-2025,$39.43,0%,39.43,Active
+416,Member_0270,PREMIUM,06-Jul-2025,$61.92,0%,61.92,Frozen
+470,Member_0273,Standard,2025-07-26,$40.09,20%,32.07,Active
+401,Member_0118,Standard ,01-Jul-2025,$39.09,10%,35.18,Active
+18,Member_0074,PREMIUM,02/07/2025,$64.62,25%,,Cancelled
+247,Member_0292,,04-May-2025,$88.62,0%,88.62,Active
+275,Member_0030,BASIC,2025-05-14,$22.64,0%,22.64,Active
+355,Member_0334,PREMIUM,06/13/2025,$66.58,10%,59.92,Active
+363,Member_0301,BASIC,16-Jun-2025,$22.47,15%,19.1,Cancelled
+117,Member_0329, family ,03/16/2025,$89.95,15%,76.46,Active
+95,Member_0108, Basic,03/08/2025,$26.67,10%,24.0,Active
+64,Member_0007,basic,24-Feb-2025,$25.87,10%,23.28,ACTIVE
+429,Member_0270,family,2025-07-11,$89.38,25%,67.04,Active
+296,Member_0122,Standard ,2025-05-22,$41.89,10%,37.7,active
+487,Member_0237,BASIC,2025-08-02,$23.30,0%,23.3,Active
+306,Member_0080,PREMIUM,05/26/2025,$64.49,0%,64.49,Active
+308,Member_0385,standard,2025-05-27,$39.21,15%,33.33,Frozen
+294,Member_0349,Basic,21-May-2025,$22.14,25%,16.6,Active
+409,Member_0003,Premium,2025-07-04,$66.41,0%,,Cancelled
+148,Member_0259,basic,2025-03-28,,20%,19.26,Frozen
+532,Member_0208,Basic,2025-08-19,$22.16,15%,,Cancelled
+508,Member_0154, Basic,08/10/2025,$24.50,20%,19.6,active
+156,Member_0287,PREMIUM,03/31/2025,$61.80,0%,61.8,Active
+432,Member_0161,basic,12-Jul-2025,$22.75,10%,20.48,ACTIVE
+545,Member_0327,Std,08/24/2025,$37.57,0%,37.57,ACTIVE
+152,Member_0113, Basic,2025-03-29,$25.25,0%,25.25,Active
+495,Member_0306,Family,08/05/2025,$89.91,0%,89.91,Frozen
+454,Member_0142,standard,2025-07-20,$39.74,0%,,Cancelled
+524,Member_0371,premium,16-Aug-2025,$65.90,10%,59.31,Active
+504,Member_0065,Standard,2025-08-08,,0%,38.45,Active
+316,Member_0088,Standard ,05/30/2025,$40.85,20%,,Cancelled
+455,Member_0325,Basic,21-Jul-2025,$20.39,0%,20.39,Frozen
+89,Member_0298,Basic,06-Mar-2025,$27.12,20%,21.7,active
+35,Member_0085, Basic,02/13/2025,$22.57,0%,22.57,ACTIVE
+124,Member_0079,PREMIUM,2025-03-19,$62.48,0%,62.48,Frozen
+276,Member_0218,Premium,2025-05-15,$62.85,15%,53.42,Active
+186,Member_0367,premium,04/11/2025,$62.85,20%,50.28,active
+387,Member_0190, family ,06/25/2025,$90.30,15%,76.76,active
+382,Member_0221,BASIC,23-Jun-2025,$23.32,15%,19.82,ACTIVE
+373,Member_0223,family,20-Jun-2025,$90.55,10%,81.5,Active
+203,Member_0068,BASIC,04/17/2025,,0%,28.24,Active
+546,Member_0166,Family,2025-08-24,$90.22,20%,,Cancelled
+153,Member_0217,basic,2025-03-30,$23.50,0%,23.5,active
+364,Member_0281,Standard,17-Jun-2025,$39.70,25%,29.78,active
+235,Member_0389,,04/29/2025,$88.99,10%,80.09,Active
+32,Member_0166,PREMIUM,02/12/2025,,15%,55.73,Frozen
+290,Member_0189,Premium,20-May-2025,$64.85,0%,64.85,Active
+180,Member_0121,premium,04/09/2025,$65.19,25%,48.89,Cancelled
+354,Member_0302,Basic,13-Jun-2025,$21.31,25%,15.98,Frozen
+325,Member_0195,Family,2025-06-02,$90.66,0%,90.66,Active
+68,Member_0358,BASIC,2025-02-26,$25.88,10%,23.29,Active
+3,Member_0337,PREMIUM,02/01/2025,$65.20,25%,48.9,Active
+225,Member_0035,Standard ,2025-04-26,$39.25,15%,33.36,Active
+198,Member_0322,basic,04/15/2025,$25.80,0%,25.8,Frozen
+184,Member_0253,BASIC,2025-04-10,$23.45,0%,23.45,Frozen
+210,Member_0223,Family,2025-04-20,$90.51,15%,76.93,Active
+298,Member_0384,PREMIUM,05/23/2025,$63.18,0%,63.18,Active
+509,Member_0027,standard,2025-08-10,$39.13,10%,,Cancelled
+433,Member_0282,Basic,13-Jul-2025,$25.23,25%,18.92,ACTIVE
+378,Member_0285,Premium,22-Jun-2025,$64.59,0%,64.59,ACTIVE
+114,Member_0330,family,15-Mar-2025,$91.60,25%,68.7,Frozen
+448,Member_0079, Basic,2025-07-18,$27.94,0%,27.94,ACTIVE
+507,Member_0003,Family,08/09/2025,$91.06,0%,91.06,Frozen
+347,Member_0114,PREMIUM,2025-06-10,$66.68,0%,66.68,ACTIVE
+453,Member_0202,standard,20-Jul-2025,$39.07,0%,39.07,active
+218,Member_0009,standard,04/23/2025,$38.74,25%,29.06,Active
+395,Member_0047,basic,28-Jun-2025,$25.11,15%,21.34,ACTIVE
+531,Member_0170, Basic,2025-08-18,$21.08,0%,21.08,Active
+527,Member_0144,Basic,08/17/2025,$23.25,10%,20.92,Frozen
+517,Member_0235,family,08/13/2025,$88.78,0%,88.78,Active
+14,Member_0350,premium,05-Feb-2025,$63.55,0%,,Cancelled
+65,Member_0115, family ,25-Feb-2025,$89.44,15%,76.02,Frozen
+41,Member_0265,Std,16-Feb-2025,$41.40,0%,41.4,Active
+75,Member_0262,basic,28-Feb-2025,$23.06,20%,18.45,Active
+418,Member_0007,Standard,07/07/2025,$40.58,0%,40.58,Frozen
+506,Member_0348,basic,2025-08-09,$25.32,10%,22.79,Frozen
+335,Member_0049,Family,06-Jun-2025,$88.83,0%,88.83,Cancelled
+528,Member_0371,Standard ,2025-08-17,$38.88,25%,29.16,Active
+42,Member_0278,premium,02/16/2025,$65.48,10%,58.93,Active
+543,Member_0336,basic,2025-08-23,$24.72,0%,24.72,ACTIVE
+47,Member_0280,Std,2025-02-18,$38.82,0%,38.82,Active
+276,Member_0218,Premium,2025-05-15,$62.85,15%,53.42,Active
+182,Member_0283,Standard,04/09/2025,,0%,40.56,Active
+548,Member_0093,Basic,08/25/2025,$21.80,0%,21.8,Active
+310,Member_0216, Basic,2025-05-27,$23.50,10%,21.15,ACTIVE
+534,Member_0191,Family,2025-08-19,$89.08,20%,71.26,Active
+505,Member_0257,standard,2025-08-09,$41.53,0%,41.53,Frozen
+48,Member_0110,Basic,02/18/2025,$26.40,20%,21.12,Active
+204,Member_0176,premium,18-Apr-2025,$66.76,0%,66.76,ACTIVE
+77,Member_0228,Premium,03/01/2025,$63.52,10%,57.17,Active
+457,Member_0228,PREMIUM,07/22/2025,$64.21,10%,57.79,Active
+293,Member_0004,Std,2025-05-21,$43.08,0%,43.08,Active
+336,Member_0171,Basic,06/06/2025,$24.46,25%,18.34,Active
+492,Member_0064,premium,08/04/2025,$64.20,20%,51.36,Active
+312,Member_0067,Basic,28-May-2025,$23.84,0%,23.84,Frozen
+38,Member_0024,Standard ,2025-02-14,$40.65,10%,36.58,Active
+376,Member_0233,Premium,21-Jun-2025,,0%,67.54,Active
+390,Member_0131,Basic,06/26/2025,$25.30,0%,25.3,Active
+82,Member_0333,Basic,2025-03-03,$24.43,0%,24.43,Active
+104,Member_0245,Standard,11-Mar-2025,$41.54,20%,33.23,Active
+67,Member_0087,Premium,25-Feb-2025,$65.20,0%,65.2,Active
+173,Member_0224,premium,04/06/2025,$63.95,0%,63.95,Active
+206,Member_0136,Std,18-Apr-2025,$42.28,10%,38.05,Frozen
+252,Member_0284,PREMIUM,06-May-2025,$64.64,0%,64.64,Active
+244,Member_0082,basic,05/03/2025,$24.85,20%,19.88,Cancelled
+377,Member_0088,standard,2025-06-22,$39.84,10%,35.86,Active
+106,Member_0320,Std,12-Mar-2025,$41.26,20%,33.01,Active
+15,Member_0230,Std,02/06/2025,$33.99,10%,30.59,Active
+17,Member_0341,Standard,2025-02-07,$40.39,0%,40.39,Active
+23,Member_0251,PREMIUM,02/09/2025,$65.41,0%,65.41,Active
+420,Member_0073, Basic,08-Jul-2025,$24.08,0%,24.08,Active
+271,Member_0107, family ,2025-05-13,,0%,91.16,Active
+22,Member_0060,Std,2025-02-08,$39.85,0%,39.85,ACTIVE
+368,Member_0386,basic,2025-06-18,$27.96,10%,25.16,ACTIVE
+282,Member_0060,Basic,17-May-2025,$25.62,10%,23.06,Active
+234,Member_0011,Standard ,29-Apr-2025,$41.65,10%,37.48,Frozen
+296,Member_0122,Standard ,2025-05-22,$41.89,10%,37.7,active
+486,Member_0386,Standard,01-Aug-2025,$42.92,10%,38.63,Cancelled
+195,Member_0343,family,14-Apr-2025,$89.24,15%,75.85,Active
+8,Member_0255,BASIC,03-Feb-2025,$22.77,10%,20.49,Active
+407,Member_0275,,07/03/2025,$66.26,0%,66.26,ACTIVE
+160,Member_0235,Basic,01-Apr-2025,$28.20,25%,21.15,Active
+171,Member_0265,basic,05-Apr-2025,$24.98,20%,19.98,Frozen
+337,Member_0217,Standard ,07-Jun-2025,$38.70,10%,34.83,Active
+348,Member_0231,family,06/11/2025,$92.41,0%,92.41,Active
+314,Member_0172,Standard,05/29/2025,$39.87,20%,,Cancelled
+103,Member_0136,Standard ,2025-03-11,$40.43,15%,34.37,Active
+279,Member_0327,premium,16-May-2025,$66.42,0%,66.42,ACTIVE
+88,Member_0129,BASIC,05-Mar-2025,$30.25,0%,30.25,Frozen
+359,Member_0285,basic,2025-06-15,$24.09,0%,24.09,Active
+466,Member_0307,Premium,07/25/2025,$64.93,0%,64.93,Frozen
+207,Member_0086, family ,19-Apr-2025,$88.99,0%,88.99,ACTIVE
+94,Member_0378,basic,07-Mar-2025,$27.15,15%,23.08,Cancelled
+7,Member_0243,basic,03-Feb-2025,,10%,25.27,Active
+497,Member_0390,family,2025-08-06,$92.59,0%,92.59,Active
+315,Member_0067,standard,2025-05-29,$39.44,0%,39.44,Active
+439,Member_0234,Family,2025-07-15,$91.30,0%,,Cancelled
+83,Member_0120, Basic,2025-03-03,$23.70,0%,23.7,Active
+454,Member_0142,standard,2025-07-20,$39.74,0%,,Cancelled
+25,Member_0067,standard,02/10/2025,$39.34,0%,39.34,Cancelled
+489,Member_0336,PREMIUM,08/03/2025,$62.43,10%,56.19,Active
+374,Member_0227,family,2025-06-20,$85.68,0%,85.68,active
+292,Member_0281,family,21-May-2025,$89.80,0%,89.8,Active
+391,Member_0084,PREMIUM,27-Jun-2025,$68.80,10%,61.92,Active
+119,Member_0222, Basic,17-Mar-2025,$24.11,0%,,Cancelled
+379,Member_0278,standard,2025-06-22,$38.36,10%,34.52,Active
+170,Member_0344,Basic,05-Apr-2025,$27.65,0%,27.65,Active
+230,Member_0152,BASIC,27-Apr-2025,$24.78,15%,21.06,Active
+126,Member_0340,Basic,2025-03-19,$25.13,0%,25.13,Active
+341,Member_0119,Standard ,08-Jun-2025,,20%,30.73,Active
+44,Member_0041,,2025-02-17,$23.83,10%,21.45,Frozen
+440,Member_0180,premium,07/15/2025,,25%,50.14,Active
+356,Member_0133,standard,14-Jun-2025,$38.52,25%,,Cancelled
+193,Member_0107,PREMIUM,2025-04-14,$66.94,10%,60.25,Active
+176,Member_0115,Family,07-Apr-2025,$95.77,0%,95.77,active
+480,Member_0116,Basic,2025-07-30,$24.43,15%,20.77,ACTIVE
+366,Member_0337,Basic,2025-06-17,$24.79,0%,24.79,Active
+447,Member_0331,PREMIUM,07/18/2025,$65.57,0%,65.57,Active
+66,Member_0226,,25-Feb-2025,$24.21,0%,24.21,Active
+513,Member_0112, Basic,08/12/2025,$25.06,0%,25.06,Active
+430,Member_0172,Premium,11-Jul-2025,$65.27,20%,52.22,ACTIVE
+459,Member_0295,basic,22-Jul-2025,$22.29,0%,22.29,Active
+57,Member_0272,Premium,02/22/2025,$64.19,0%,64.19,Frozen
+456,Member_0286,Std,07/21/2025,$41.67,0%,41.67,Active
+536,Member_0194,standard,20-Aug-2025,$39.65,20%,31.72,Active
+423,Member_0147,PREMIUM,2025-07-09,$64.98,15%,55.23,Active
+205,Member_0356,family,2025-04-18,$85.74,0%,85.74,Frozen
+371,Member_0308, Basic,2025-06-19,$24.66,10%,22.19,Active
+265,Member_0158,,2025-05-11,$27.10,15%,23.04,Cancelled
+352,Member_0071,Basic,06/12/2025,$25.07,0%,25.07,Active
+278,Member_0281,Premium,2025-05-15,$63.77,15%,54.2,Active
+60,Member_0277, family ,2025-02-23,$91.95,20%,73.56,Frozen
+172,Member_0365,basic,04/06/2025,$21.20,15%,18.02,active
+157,Member_0337,Basic,03/31/2025,$25.37,25%,19.03,Active
+219,Member_0301,standard,04/23/2025,$41.10,0%,41.1,active
+253,Member_0389,Family,2025-05-06,$89.23,25%,66.92,Active
+469,Member_0200, Basic,07/26/2025,$24.86,20%,19.89,Active
+281,Member_0357,Basic,17-May-2025,$25.00,10%,,Cancelled
+231,Member_0149,premium,28-Apr-2025,$64.54,20%,51.63,Active
+434,Member_0221,Standard,07/13/2025,$41.38,0%,41.38,Active
+383,Member_0270,BASIC,06/24/2025,$26.09,0%,26.09,Active
+413,Member_0019,family,05-Jul-2025,$85.56,0%,85.56,Active
+97,Member_0349,PREMIUM,09-Mar-2025,$63.09,0%,63.09,Frozen
+370,Member_0033,premium,2025-06-19,$64.97,20%,51.98,Active
+313,Member_0135,Premium,2025-05-29,$64.10,0%,,Cancelled
+71,Member_0178,basic,2025-02-27,$23.76,15%,20.2,Frozen
+161,Member_0350,family,02-Apr-2025,$89.65,0%,89.65,ACTIVE
+120,Member_0151,premium,03/17/2025,$68.48,15%,58.21,active
+199,Member_0118,premium,16-Apr-2025,$64.15,0%,64.15,Active
+427,Member_0149,basic,10-Jul-2025,$24.07,20%,19.26,ACTIVE
+123,Member_0344,standard,03/18/2025,$39.02,15%,33.17,Cancelled
+277,Member_0331,Standard ,05/15/2025,$36.48,0%,36.48,Frozen
+109,Member_0031, Basic,13-Mar-2025,$24.58,0%,,Cancelled
+431,Member_0330, Basic,07/12/2025,$24.09,25%,18.07,ACTIVE
+404,Member_0136,standard,07/02/2025,$37.80,0%,37.8,Frozen
+54,Member_0253,family,2025-02-20,$90.36,0%,90.36,Active
+333,Member_0110,standard,2025-06-05,$37.38,0%,37.38,Frozen
+438,Member_0144,family,07/14/2025,$89.77,10%,80.79,Active
+369,Member_0134,BASIC,19-Jun-2025,$22.03,0%,22.03,Frozen
+535,Member_0042, family ,08/20/2025,$88.52,0%,88.52,active
+255,Member_0015,Basic,2025-05-07,$22.17,0%,22.17,Active
+52,Member_0325,Standard,02/20/2025,$40.03,10%,36.03,ACTIVE
+132,Member_0372,Premium,22-Mar-2025,$66.30,0%,66.3,Active
+476,Member_0078,Basic,07/29/2025,,20%,17.7,Active
+51,Member_0373,family,02/19/2025,$92.96,0%,92.96,Frozen
+118,Member_0321, family ,03/16/2025,$89.94,0%,89.94,Active
+361,Member_0022,Std,16-Jun-2025,$39.25,0%,39.25,Cancelled
+215,Member_0122,Premium,2025-04-22,$62.79,10%,56.51,ACTIVE
+246,Member_0140, family ,2025-05-03,$87.78,10%,79.0,Frozen
+189,Member_0012,Standard ,04/12/2025,$38.41,25%,28.81,Active
+501,Member_0126,BASIC,07-Aug-2025,,10%,20.92,Frozen
+202,Member_0306,PREMIUM,17-Apr-2025,$63.07,0%,63.07,ACTIVE
+267,Member_0219,family,2025-05-11,$93.88,0%,,Cancelled
+394,Member_0325,,28-Jun-2025,$24.74,10%,22.27,Active
+243,Member_0218,basic,2025-05-02,$28.08,0%,28.08,Active
+283,Member_0056,BASIC,17-May-2025,$25.19,0%,25.19,ACTIVE
+73,Member_0032,Basic,28-Feb-2025,$27.37,20%,21.9,Active
+539,Member_0229, Basic,08/21/2025,$21.81,0%,21.81,active
+318,Member_0391,basic,30-May-2025,$25.71,0%,25.71,Active
+304,Member_0091, family ,25-May-2025,$87.13,15%,74.06,Active
+76,Member_0138,family,03/01/2025,$91.20,0%,,Cancelled
+2,Member_0011,premium,2025-02-01,$63.07,15%,53.61,Cancelled
+74,Member_0375,Standard ,28-Feb-2025,$40.39,15%,34.33,Active
+410,Member_0316,Standard,07/04/2025,$44.04,15%,37.43,Active
+338,Member_0223,standard,06/07/2025,,0%,40.98,Active
+417,Member_0175,Standard,07-Jul-2025,$39.48,0%,39.48,Active
+29,Member_0296,standard,11-Feb-2025,$40.96,0%,40.96,Active
+285,Member_0385,BASIC,2025-05-18,$20.71,20%,16.57,active
+503,Member_0059, family ,08-Aug-2025,$92.16,15%,78.34,Active
+134,Member_0024,PREMIUM,22-Mar-2025,$64.87,10%,58.38,Active
+441,Member_0181,BASIC,07/16/2025,$28.51,20%,22.81,Frozen
+254,Member_0051,Standard ,05/06/2025,$36.56,0%,36.56,Frozen
+334,Member_0107,BASIC,2025-06-05,$25.61,0%,25.61,Active
+482,Member_0251,basic,31-Jul-2025,$24.11,0%,24.11,ACTIVE
+272,Member_0372,PREMIUM,05/13/2025,$59.57,0%,59.57,Frozen
+263,Member_0156, Basic,05/10/2025,$24.54,10%,22.09,Active
+163,Member_0193,PREMIUM,2025-04-02,$65.26,10%,58.73,Active
+403,Member_0285,basic,01-Jul-2025,$26.98,25%,20.24,Cancelled
+185,Member_0386,family,2025-04-11,$90.82,25%,68.11,Active
+375,Member_0125,premium,21-Jun-2025,$66.20,25%,49.65,active
+121,Member_0284,Standard,18-Mar-2025,$40.21,0%,40.21,Active
+386,Member_0344,standard,2025-06-25,$36.99,25%,27.74,Active
+504,Member_0065,Standard,2025-08-08,,0%,38.45,Active
+485,Member_0177,family,08/01/2025,$89.75,10%,80.78,Active
+406,Member_0151,standard,07/02/2025,$38.66,15%,32.86,Active
+79,Member_0385,Premium,03/02/2025,$65.64,20%,52.51,Frozen
+467,Member_0296,Family,25-Jul-2025,$92.75,15%,78.84,Active
+260,Member_0243,family,2025-05-09,$92.89,0%,92.89,active
+411,Member_0357,basic,07/04/2025,$25.67,15%,21.82,Active
+30,Member_0058,basic,2025-02-11,$26.18,10%,23.56,Active
+222,Member_0181,Standard,24-Apr-2025,$38.49,25%,28.87,active
+86,Member_0135, Basic,04-Mar-2025,,15%,21.05,Active
+494,Member_0323,Standard ,2025-08-04,$39.97,15%,33.97,Frozen
+80,Member_0258,basic,2025-03-02,$27.19,15%,23.11,Frozen
+523,Member_0275,basic,15-Aug-2025,$25.68,15%,21.83,ACTIVE
+402,Member_0367, Basic,01-Jul-2025,$24.47,0%,24.47,Active
+37,Member_0080,premium,14-Feb-2025,$67.33,20%,53.86,active
+311,Member_0380, Basic,2025-05-28,$22.97,10%,20.67,Cancelled
+178,Member_0091,BASIC,08-Apr-2025,$24.18,20%,19.34,ACTIVE
+241,Member_0125, family ,02-May-2025,$87.03,0%,87.03,Frozen
+62,Member_0355, family ,23-Feb-2025,$91.02,10%,81.92,ACTIVE
+419,Member_0116,standard,07-Jul-2025,$38.36,0%,38.36,Active
+256,Member_0114,standard,07-May-2025,$38.42,0%,38.42,Active
+358,Member_0046,family,06/14/2025,$88.37,25%,66.28,active
+399,Member_0152,Std,06/30/2025,$38.52,0%,38.52,Active
+90,Member_0383, Basic,03/06/2025,$22.76,25%,17.07,Frozen
+393,Member_0168,family,06/28/2025,$93.63,0%,93.63,Active
+213,Member_0170,PREMIUM,04/21/2025,$63.11,10%,56.8,Active
+478,Member_0157,Basic,07/29/2025,$24.54,0%,24.54,Active
+327,Member_0359,Basic,2025-06-03,$25.92,10%,23.33,ACTIVE
+116,Member_0152,basic,16-Mar-2025,$25.19,20%,20.15,Active
+475,Member_0108,family,07/28/2025,$89.85,15%,76.37,active
+261,Member_0111,premium,2025-05-09,$66.15,10%,59.54,Frozen
+115,Member_0281, Basic,03/15/2025,$28.56,0%,28.56,Active
+232,Member_0006,Standard ,04/28/2025,$35.44,25%,26.58,active
+130,Member_0020,Basic,2025-03-21,$26.42,0%,26.42,Active
+10,Member_0222,standard,02/04/2025,$37.72,15%,32.06,ACTIVE
+175,Member_0340,Premium,04/07/2025,$63.30,15%,53.8,active
+85,Member_0031,Std,2025-03-04,$37.44,0%,37.44,Frozen
+300,Member_0076,BASIC,05/24/2025,$25.63,0%,25.63,active
+248,Member_0149,Basic,04-May-2025,$24.63,10%,22.17,Active
+249,Member_0285,family,2025-05-05,$90.21,0%,90.21,Active
+405,Member_0232,premium,2025-07-02,$64.17,0%,,Cancelled
+516,Member_0260,BASIC,2025-08-13,$23.67,15%,20.12,Active
+26,Member_0380, Basic,2025-02-10,$22.79,10%,2051.0,Active
+473,Member_0352, family ,28-Jul-2025,$90.22,25%,67.66,Active
+133,Member_0224,family,22-Mar-2025,$90.03,20%,72.02,active
+155,Member_0045,Standard ,2025-03-30,$38.47,0%,38.47,Active
+149,Member_0132,BASIC,03/28/2025,$23.60,15%,20.06,Active
+1,Member_0178,Family,02/01/2025,$91.26,20%,73.01,Active
+6,Member_0117,Basic,02-Feb-2025,$22.90,15%,19.46,ACTIVE
+144,Member_0336,Premium,26-Mar-2025,$61.66,20%,49.33,active
+533,Member_0007,Std,08/19/2025,$44.31,0%,44.31,ACTIVE
+542,Member_0187,Standard ,08/22/2025,$40.02,0%,40.02,Active
+84,Member_0366, Basic,03/04/2025,$23.61,10%,21.25,Active
+317,Member_0193,BASIC,2025-05-30,$27.03,0%,27.03,Active
+105,Member_0303,Standard ,2025-03-12,$40.02,10%,36.02,Active
+287,Member_0394,basic,2025-05-19,$23.02,10%,20.72,ACTIVE
+128,Member_0058,PREMIUM,2025-03-20,$63.09,0%,63.09,ACTIVE
+127,Member_0321,family,03/20/2025,$88.58,0%,88.58,Cancelled
+238,Member_0174,Std,30-Apr-2025,$40.25,0%,40.25,Active
+526,Member_0268,family,2025-08-16,$92.87,10%,83.58,ACTIVE
+515,Member_0227,standard,12-Aug-2025,$38.92,10%,35.03,active
+24,Member_0374,Standard ,02/09/2025,$38.93,15%,33.09,ACTIVE
+450,Member_0006,Standard ,07/19/2025,$37.61,0%,37.61,Active
+101,Member_0252, Basic,03/10/2025,$23.71,0%,23.71,Active
+381,Member_0174,Standard ,23-Jun-2025,$41.58,0%,41.58,active
+229,Member_0014, family ,2025-04-27,$90.74,10%,81.67,Active
+400,Member_0116,BASIC,2025-06-30,$26.07,0%,26.07,Frozen
+20,Member_0312,Std,2025-02-08,$42.19,20%,33.75,Active
+197,Member_0335,Premium,15-Apr-2025,$64.46,0%,64.46,Active
+408,Member_0248,PREMIUM,03-Jul-2025,$66.49,15%,56.52,Active
+502,Member_0339,basic,2025-08-07,$27.03,15%,22.98,ACTIVE
+93,Member_0194,family,03/07/2025,$89.04,15%,75.68,Active
+365,Member_0276,standard,17-Jun-2025,$38.89,10%,35.0,Frozen
+349,Member_0113, Basic,2025-06-11,$21.59,0%,21.59,Active
+270,Member_0169,PREMIUM,05/12/2025,$66.37,25%,49.78,active
+479,Member_0351,family,2025-07-30,$89.58,0%,89.58,Frozen
+46,Member_0367,PREMIUM,2025-02-17,$66.87,0%,66.87,Active
+472,Member_0048,BASIC,07/27/2025,$22.45,20%,17.96,Active
+291,Member_0031,Family,20-May-2025,$90.37,0%,90.37,Active
+99,Member_0302,Basic,03/09/2025,$25.39,20%,,Cancelled
+162,Member_0136,standard,04/02/2025,$41.19,10%,37.07,ACTIVE
+351,Member_0262, Basic,12-Jun-2025,$25.84,25%,19.38,Active
+141,Member_0080,Std,25-Mar-2025,$43.65,0%,,Cancelled
+538,Member_0272,basic,21-Aug-2025,$25.98,20%,20.78,Active
+446,Member_0292,Premium,2025-07-17,$63.79,25%,47.84,Active
+452,Member_0102,,2025-07-20,$40.54,20%,32.43,Active
+50,Member_0063,basic,02/19/2025,$28.20,10%,25.38,Active
+245,Member_0103,basic,2025-05-03,$21.28,0%,21.28,active
+274,Member_0358,Basic,14-May-2025,$28.96,15%,24.62,Active
+27,Member_0190,Standard ,10-Feb-2025,$37.45,15%,31.83,Frozen
+384,Member_0381, Basic,2025-06-24,$28.09,0%,28.09,Active
+187,Member_0123,BASIC,11-Apr-2025,$24.12,25%,18.09,ACTIVE
+329,Member_0259,Family,2025-06-04,$91.28,0%,91.28,Frozen
+544,Member_0230,Basic,23-Aug-2025,$25.89,20%,20.71,Frozen
+426,Member_0329,basic,07/10/2025,$23.47,10%,21.12,Active
+208,Member_0004,Standard ,04/19/2025,$43.69,0%,43.69,Active
+108,Member_0317, Basic,2025-03-13,$25.46,0%,25.46,Active
+224,Member_0073,Standard ,04/25/2025,$39.26,0%,39.26,active
+425,Member_0042,Std,10-Jul-2025,$43.80,15%,37.23,Active
+458,Member_0208,premium,22-Jul-2025,$62.93,0%,62.93,Active
+397,Member_0130,PREMIUM,29-Jun-2025,$65.15,20%,52.12,Active
+289,Member_0016,BASIC,05/20/2025,$26.49,0%,26.49,Frozen
+518,Member_0325,premium,2025-08-13,$65.98,0%,65.98,Frozen
+353,Member_0063,standard,06/13/2025,$37.33,10%,33.6,Frozen
+147,Member_0120,Basic,27-Mar-2025,$23.05,10%,,Cancelled
+12,Member_0077,premium,02/05/2025,$62.09,25%,46.57,Active
+233,Member_0211, family ,29-Apr-2025,$89.00,0%,89.0,ACTIVE
+428,Member_0269,standard,2025-07-11,$39.93,0%,39.93,ACTIVE
+437,Member_0157,Standard,07/14/2025,$39.34,0%,39.34,Active
+344,Member_0173,,09-Jun-2025,$89.68,15%,76.23,Active
+295,Member_0086,basic,2025-05-22,$21.20,0%,21.2,Frozen
+49,Member_0323,family,02/19/2025,$88.35,25%,66.26,active
+301,Member_0164,basic,24-May-2025,$23.69,10%,21.32,active
+360,Member_0139, Basic,06/15/2025,$18.99,25%,14.24,Cancelled
+63,Member_0138,BASIC,2025-02-24,$28.03,25%,21.02,Cancelled
+491,Member_0159,family,08/03/2025,$89.92,0%,,Cancelled
+514,Member_0319, family ,08/12/2025,$87.58,0%,87.58,Active
+332,Member_0165,Std,05-Jun-2025,$40.90,0%,40.9,active
+196,Member_0025,premium,15-Apr-2025,$64.12,25%,48.09,Active
+107,Member_0195,PREMIUM,12-Mar-2025,$63.91,0%,63.91,Frozen
+58,Member_0016,Basic,2025-02-22,$24.19,15%,20.56,Active
+142,Member_0212,Standard,03/25/2025,$35.92,10%,32.33,Active
+143,Member_0283,Premium,2025-03-26,$68.31,25%,51.23,Active
+168,Member_0298,Premium,04/04/2025,$63.41,0%,63.41,Active
+280,Member_0107,basic,2025-05-16,$25.13,10%,22.62,Frozen
+33,Member_0363,BASIC,13-Feb-2025,$21.92,0%,21.92,Active
+319,Member_0275, Basic,31-May-2025,$23.03,0%,23.03,active
+192,Member_0368, Basic,13-Apr-2025,$22.95,20%,18.36,ACTIVE
+448,Member_0079, Basic,2025-07-18,$27.94,0%,27.94,ACTIVE
+541,Member_0385,Family,08/22/2025,$86.95,10%,78.26,active
+11,Member_0195,Standard ,2025-02-04,$37.54,0%,37.54,Frozen
+151,Member_0373,Standard,03/29/2025,$38.67,0%,38.67,active
+461,Member_0146,BASIC,07/23/2025,$25.06,20%,20.05,Active
+9,Member_0195,family,02/04/2025,$86.51,20%,69.21,Active
+350,Member_0114,family,06/11/2025,$88.28,0%,88.28,Active
+415,Member_0218,PREMIUM,06-Jul-2025,$64.74,10%,,Cancelled
+16,Member_0329,family,2025-02-06,$89.35,10%,80.41,Frozen
+19,Member_0255,premium,2025-02-07,$64.04,15%,54.43,Active
+91,Member_0363, Basic,2025-03-06,$25.96,10%,23.36,Active
+28,Member_0067,Basic,02/11/2025,$23.73,0%,23.73,Frozen
+78,Member_0119,Standard,03/01/2025,$41.36,15%,35.16,ACTIVE
+303,Member_0393,Standard ,25-May-2025,$39.81,20%,31.85,ACTIVE
+110,Member_0048,Standard ,2025-03-13,$39.12,15%,33.25,active
+159,Member_0367,PREMIUM,2025-04-01,$68.58,20%,54.86,Active
+442,Member_0356,basic,16-Jul-2025,$24.32,10%,21.89,active
+262,Member_0165,Std,2025-05-09,$40.31,10%,36.28,ACTIVE
+331,Member_0036,basic,04-Jun-2025,$23.43,0%,23.43,Active
+449,Member_0295,Family,2025-07-19,$88.72,20%,,Cancelled
+221,Member_0396,Premium,2025-04-24,$63.02,15%,53.57,ACTIVE
+313,Member_0135,Premium,2025-05-29,$64.10,0%,,Cancelled
+69,Member_0264,BASIC,26-Feb-2025,$24.89,0%,24.89,Active
+183,Member_0128,Family,10-Apr-2025,$92.71,0%,9271.0,Active
+96,Member_0341,BASIC,08-Mar-2025,$25.68,0%,25.68,Active
+135,Member_0034,Standard,23-Mar-2025,$42.14,25%,31.6,Active
+477,Member_0126,Basic,2025-07-29,$24.25,20%,19.4,Active
+320,Member_0048,Family,2025-05-31,$91.67,20%,7334.0,Active
+547,Member_0053,family,24-Aug-2025,$87.38,10%,78.64,Active
+464,Member_0078,family,07/24/2025,$90.46,0%,90.46,Active
+412,Member_0321,Standard,07/05/2025,$37.51,0%,37.51,Active
+398,Member_0362,premium,06/29/2025,$66.91,0%,66.91,Frozen
+436,Member_0170,Std,2025-07-14,$43.34,0%,43.34,Active
+56,Member_0219,premium,02/21/2025,$64.70,15%,55.0,ACTIVE
+435,Member_0095,premium,07/13/2025,$64.58,0%,64.58,active
+217,Member_0319, family ,2025-04-23,$91.42,0%,91.42,active
+236,Member_0064,Basic,04/30/2025,$30.05,10%,27.04,Active
+136,Member_0395,standard,2025-03-23,$34.44,15%,29.27,active
+414,Member_0340,premium,05-Jul-2025,$65.41,0%,65.41,Active
+340,Member_0123, Basic,06/08/2025,$23.51,25%,17.63,ACTIVE
+34,Member_0175,BASIC,13-Feb-2025,$23.19,0%,23.19,Active
+181,Member_0276, Basic,04/09/2025,$28.17,10%,25.35,ACTIVE
+100,Member_0186,basic,10-Mar-2025,$23.97,0%,23.97,Active
+346,Member_0218,Std,2025-06-10,$38.50,0%,,Cancelled
+474,Member_0328,Standard ,28-Jul-2025,$38.27,25%,28.7,Cancelled
+519,Member_0368,premium,2025-08-14,$65.14,10%,58.63,Active
+239,Member_0236,PREMIUM,01-May-2025,$62.77,0%,62.77,ACTIVE
+326,Member_0213,standard,06/02/2025,$42.06,0%,42.06,Active
+122,Member_0190,Standard ,18-Mar-2025,$39.99,25%,29.99,Active
+61,Member_0259,Standard ,02/23/2025,$40.71,10%,36.64,Active
+191,Member_0366,Premium,2025-04-13,$67.09,0%,67.09,Active
+529,Member_0127,Std,18-Aug-2025,,15%,35.63,Frozen
+468,Member_0022,Standard ,26-Jul-2025,$36.62,10%,32.96,Frozen
+40,Member_0314,,02/15/2025,$23.30,0%,23.3,Active
+102,Member_0078,,10-Mar-2025,$38.27,15%,32.53,Active
+87,Member_0161, Basic,05-Mar-2025,$28.21,0%,28.21,Active
+53,Member_0233, Basic,2025-02-20,,10%,20.68,Active
+21,Member_0206,Basic,08-Feb-2025,$25.42,15%,21.61,Active
+154,Member_0045,Family,2025-03-30,$93.95,0%,93.95,Active
+258,Member_0298,PREMIUM,08-May-2025,$64.53,0%,64.53,Frozen
+305,Member_0149,PREMIUM,2025-05-26,$63.64,20%,50.91,Active
+177,Member_0368,basic,08-Apr-2025,$26.49,0%,26.49,Active
+201,Member_0031,family,04/17/2025,$90.50,10%,81.45,Active
+284,Member_0185,Standard,2025-05-18,$40.65,0%,40.65,Active
+460,Member_0112,BASIC,2025-07-23,$25.90,25%,19.42,active
+490,Member_0385,standard,2025-08-03,$38.85,0%,,Cancelled
+342,Member_0019,Standard,08-Jun-2025,$45.09,15%,38.33,Active
+39,Member_0095,BASIC,02/15/2025,$25.05,0%,25.05,Active
+493,Member_0203,BASIC,2025-08-04,$23.54,0%,23.54,ACTIVE
+226,Member_0234,BASIC,04/26/2025,$23.36,0%,23.36,Active
+212,Member_0090, family ,21-Apr-2025,$91.36,0%,91.36,Frozen
+288,Member_0169,BASIC,19-May-2025,$26.82,15%,22.8,ACTIVE
+111,Member_0138,Basic,2025-03-14,$23.55,10%,2120.0,Active
+145,Member_0354,Basic,2025-03-27,$28.51,15%,24.23,Active
+59,Member_0211,Premium,2025-02-22,$68.29,10%,61.46,Active
+324,Member_0211,Standard ,02-Jun-2025,$41.03,10%,36.93,Active
+235,Member_0389,,04/29/2025,$88.99,10%,80.09,Active
+445,Member_0120,premium,17-Jul-2025,$67.75,20%,54.2,Active
+166,Member_0130,BASIC,2025-04-03,$22.34,10%,2011.0,Active
+299,Member_0258,Family,23-May-2025,$91.36,0%,91.36,Active
+496,Member_0099,basic,08/05/2025,$25.47,10%,22.92,Active
+512,Member_0272,basic,11-Aug-2025,$25.34,20%,20.27,ACTIVE
+422,Member_0335,PREMIUM,07/08/2025,$63.39,15%,53.88,ACTIVE
+488,Member_0206, Basic,08/02/2025,$27.70,10%,24.93,ACTIVE
+188,Member_0359,Basic,04/12/2025,$22.88,0%,22.88,Active
+549,Member_0117,PREMIUM,25-Aug-2025,$63.36,10%,57.02,active
+357,Member_0353,Basic,06/14/2025,$28.75,10%,25.88,Active
+465,Member_0089,Standard ,07/25/2025,$40.94,25%,30.7,Active
+4,Member_0017,Standard,02/02/2025,$41.58,0%,41.58,Active
+146,Member_0133,basic,27-Mar-2025,,25%,17.34,Active
+113,Member_0288,Standard,03/15/2025,$42.08,10%,37.87,Active
+45,Member_0342, Basic,2025-02-17,$25.48,15%,21.66,Active
+498,Member_0338,basic,2025-08-06,$21.98,0%,,Cancelled
+322,Member_0010, family ,2025-06-01,$91.92,0%,91.92,Active
+223,Member_0103,Std,04/25/2025,$39.02,0%,39.02,Active
+251,Member_0234,Standard ,05-May-2025,$39.26,15%,33.37,Active
+98,Member_0106,Basic,2025-03-09,$24.73,25%,18.55,Active
+209,Member_0004,standard,20-Apr-2025,$37.47,20%,29.98,Frozen
+385,Member_0140,Premium,25-Jun-2025,$66.29,0%,66.29,Frozen
+499,Member_0248,basic,2025-08-06,$28.65,10%,2578.0,Active
+125,Member_0004,Premium,2025-03-19,$67.57,15%,57.43,Cancelled
+396,Member_0160,Premium,29-Jun-2025,$65.84,0%,65.84,active
+367,Member_0002,Std,06/18/2025,$45.36,10%,40.82,active
+138,Member_0079,BASIC,24-Mar-2025,$24.79,10%,22.31,active
+389,Member_0301,PREMIUM,06/26/2025,$67.14,10%,60.43,active
+214,Member_0125,standard,2025-04-21,$39.64,0%,39.64,ACTIVE
+522,Member_0330,BASIC,15-Aug-2025,$24.79,0%,24.79,Active
+190,Member_0055,PREMIUM,04/12/2025,$66.56,10%,59.9,Active
+462,Member_0130,Basic,2025-07-23,$25.37,10%,22.83,Active
+345,Member_0065,Basic,2025-06-10,$25.95,15%,22.06,Active
+228,Member_0130,Std,2025-04-27,$41.68,10%,37.51,Active
+392,Member_0112,BASIC,27-Jun-2025,$24.75,25%,18.56,Active
+257,Member_0102,basic,08-May-2025,$26.26,10%,23.63,Frozen
+307,Member_0399,Basic,2025-05-26,$22.47,0%,22.47,Active
+421,Member_0274, Basic,2025-07-08,$27.18,25%,20.38,Cancelled
+380,Member_0294,Standard,23-Jun-2025,$40.75,0%,40.75,Active
+484,Member_0347,PREMIUM,08/01/2025,,25%,,Cancelled
+343,Member_0028,family,2025-06-09,$91.37,20%,73.1,Active
+328,Member_0314,Premium,06/03/2025,$66.19,0%,66.19,active
+323,Member_0355,PREMIUM,06/01/2025,$67.91,0%,,Cancelled
+302,Member_0029,Premium,05/24/2025,$67.33,20%,,Cancelled
+55,Member_0217,Premium,02/21/2025,$65.89,0%,65.89,Active
+266,Member_0024,Standard ,05/11/2025,$37.53,15%,31.9,Active
+112,Member_0113,Std,03/14/2025,$41.02,0%,41.02,Frozen
+174,Member_0228,standard,06-Apr-2025,$40.48,15%,34.41,Active
+92,Member_0079, Basic,2025-03-07,$24.23,15%,20.6,Active
+5,Member_0190,basic,02-Feb-2025,$27.70,10%,24.93,active
+264,Member_0118,basic,10-May-2025,$24.48,0%,24.48,Active
+81,Member_0102, family ,03-Mar-2025,$90.72,10%,81.65,Active
+72,Member_0280,standard,2025-02-27,$35.65,0%,35.65,Active
+443,Member_0127,PREMIUM,07/16/2025,$66.49,0%,66.49,Cancelled
+227,Member_0204,Basic,26-Apr-2025,$25.10,25%,18.83,Cancelled
+520,Member_0348,Basic,08/14/2025,$25.97,0%,25.97,Active
+463,Member_0177,Premium,24-Jul-2025,$65.34,15%,55.54,Active
+43,Member_0171,Standard,2025-02-16,$41.81,0%,41.81,active
+521,Member_0082,Basic,08/15/2025,$26.25,0%,26.25,Active

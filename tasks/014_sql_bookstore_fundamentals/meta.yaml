@@ -1,0 +1,35 @@
+id: 14
+title: "SQL fundamentals (bookstore variant): 7-part progression from WHERE to CASE WHEN"
+topic: data_querying
+subtopics: [sql_select_where, sql_order_by, sql_aggregation, sql_group_by, sql_having, sql_joins, sql_case_when]
+difficulty: easy
+estimated_minutes: 35
+status: ready
+style: exact_io_contract
+tags: [sql, duckdb, beginner, autograded, drill_series, multi_part, variant_of_008]
+
+# Multi-part autograder — see tasks/008_.../meta.yaml for the pattern.
+# Run all parts:      python tools/check_task.py 014
+# Run just one part:  python tools/check_task.py 014 --part e
+checks:
+  - name: a
+    output_file: part_a.csv
+    key_column: book_id
+  - name: b
+    output_file: part_b.csv
+    key_column: book_id
+  - name: c
+    output_file: part_c.csv
+    key_column: metric_set
+  - name: d
+    output_file: part_d.csv
+    key_column: genre
+  - name: e
+    output_file: part_e.csv
+    key_column: genre
+  - name: f
+    output_file: part_f.csv
+    key_column: book_id
+  - name: g
+    output_file: part_g.csv
+    key_column: book_id

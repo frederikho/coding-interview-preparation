@@ -1,0 +1,14 @@
+id: 13
+title: "A/B test: email subject line open rate and revenue per opener"
+topic: statistics
+subtopics: [hypothesis_testing, ab_testing, chi_square, t_test, exact_io_contract]
+difficulty: medium
+estimated_minutes: 20
+status: ready
+style: exact_io_contract
+tags: [scipy, chi2_contingency, ttest_ind, autograded, variant_of_006]
+
+check:
+  enabled: true
+  output_file: summary.csv
+  key_column: metric
