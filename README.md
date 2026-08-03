@@ -1,9 +1,8 @@
-# Coding Interview Preparation — BCG X Data Science Coding Test
+# Coding Interview Preparation — Data Science Coding Test
 
-A self-extending practice repo for the BCG X *Visiting Forward Deployed AI Scientist
-(Internship)* online coding test: **Data Cleaning & Preprocessing**, **Data Querying &
-Retrieval**, **Exploratory Data Analysis & Visualization**, and **Machine Learning & Predictive
-Modeling**.
+A self-extending practice repo for a data science / applied ML internship's online coding
+test: **Data Cleaning & Preprocessing**, **Data Querying & Retrieval**, **Exploratory Data
+Analysis & Visualization**, and **Machine Learning & Predictive Modeling**.
 
 Start with **[`CURRICULUM.md`](CURRICULUM.md)** — the detailed checklist of exactly which
 operations to be fluent in, grounded in public reports of the real assessment format

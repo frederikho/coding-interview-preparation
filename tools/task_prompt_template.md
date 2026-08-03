@@ -28,7 +28,7 @@ There are **two task styles** in this repo — pick one per task (see `tasks/003
 > - Subtopics to target (pick 2-4 precise bullets straight out of CURRICULUM.md): `[...]`
 > - Difficulty: `[easy | medium | hard]`
 > - Style: `[business_framed | exact_io_contract]`
-> - Business framing (if `business_framed`): `[one sentence, or "you choose, keep it realistic for a consulting/FDE context"]`
+> - Business framing (if `business_framed`): `[one sentence, or "you choose, keep it realistic for an applied/client-facing data science context"]`
 >
 > Requirements:
 > 1. **`meta.yaml`** — fill in `subtopics`, `style`, set `status: ready`. If `exact_io_contract`,

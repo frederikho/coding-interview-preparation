@@ -31,7 +31,7 @@ HTML_TEMPLATE = """<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BCG X Coding Test — MCQ Quiz</title>
+<title>Data Science Coding Test — MCQ Quiz</title>
 <style>
   :root {
     --bg: #f7f7f8; --card: #ffffff; --text: #1a1a1a; --muted: #6b6b76;
@@ -102,7 +102,7 @@ HTML_TEMPLATE = """<!doctype html>
 </head>
 <body>
 <div class="wrap">
-  <h1>BCG X Coding Test — MCQ Quiz</h1>
+  <h1>Data Science Coding Test — MCQ Quiz</h1>
   <div class="subtitle">
     %%COUNT%% questions. Answer any option to see the correct answer and explanation
     immediately. Data source: <code>quiz/questions.yaml</code> — add more questions there, then

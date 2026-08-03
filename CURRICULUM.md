@@ -1,13 +1,13 @@
-# Curriculum — BCG X Forward Deployed AI Scientist (Internship) Coding Test
+# Curriculum — Data Science / Applied ML Internship Coding Test
 
-Grounded in public reports of the BCG / BCG X CodeSignal / Data Science Fundamentals (DSF)
-assessment (2024–2026 candidate write-ups). Treat the specifics as "best available intel," not
-an official spec — the point is to be fluent enough with the underlying operations that the exact
-platform or question wording doesn't matter.
+Grounded in public reports of proctored data-science coding assessments (2024–2026 candidate
+write-ups). Treat the specifics as "best available intel," not an official spec — the point is
+to be fluent enough with the underlying operations that the exact platform or question wording
+doesn't matter.
 
 ## What the test actually looks like
 
-- **Format:** proctored online assessment, 90–120 minutes, via CodeSignal (sometimes HackerRank).
+- **Format:** proctored online assessment, 90–120 minutes, via a browser-based coding platform.
   Python (and sometimes R) allowed. Allowed libraries: pandas, numpy, scikit-learn (stdlib + docs
   allowed; no internet search for answers, no AI tools during the real test).
 - **Sections observed across multiple candidate reports (details vary run to run):**
@@ -352,7 +352,7 @@ coding task (`tasks/006_.../`) for the hands-on computation.
   residuals, no severe multicollinearity (check with a correlation matrix or VIF). Know what
   breaking each assumption does to inference (not necessarily to prediction accuracy).
 
-**A/B testing / experimental design** — this is where stats meets the FDE business context
+**A/B testing / experimental design** — this is where stats meets the applied business context
 directly, and a very likely coding-task framing ("did this change actually improve the metric,
 or is it noise?"):
 - Randomization, control vs. treatment group, avoiding selection bias.
