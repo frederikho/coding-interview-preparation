@@ -1,0 +1,41 @@
+order_id,customer_id,customer_name,match_status
+1,11,Customer 11,matched
+2,5,Customer 5,matched
+3,14,Customer 14,matched
+4,14,Customer 14,matched
+5,6,Customer 6,matched
+6,2,Customer 2,matched
+7,4,Customer 4,matched
+8,12,Customer 12,matched
+9,6,Customer 6,matched
+10,7,Customer 7,matched
+11,2,Customer 2,matched
+12,9,Customer 9,matched
+13,11,Customer 11,matched
+14,3,Customer 3,matched
+15,12,Customer 12,matched
+16,14,Customer 14,matched
+17,9,Customer 9,matched
+18,12,Customer 12,matched
+19,13,Customer 13,matched
+20,13,Customer 13,matched
+21,4,Customer 4,matched
+22,2,Customer 2,matched
+23,11,Customer 11,matched
+24,10,Customer 10,matched
+25,1,Customer 1,matched
+26,6,Customer 6,matched
+27,97,,orphaned_customer_id
+28,9,Customer 9,matched
+29,1,Customer 1,matched
+30,99,,orphaned_customer_id
+31,4,Customer 4,matched
+32,15,Customer 15,matched
+33,12,Customer 12,matched
+34,8,Customer 8,matched
+35,11,Customer 11,matched
+36,3,Customer 3,matched
+37,13,Customer 13,matched
+38,5,Customer 5,matched
+39,10,Customer 10,matched
+40,98,,orphaned_customer_id

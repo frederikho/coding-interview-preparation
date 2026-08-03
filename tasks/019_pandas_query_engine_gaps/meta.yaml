@@ -1,0 +1,29 @@
+id: 19
+title: "Pandas as a query engine: query/isin/between, NamedAgg, window ops, merge safety, pivot_table"
+topic: data_querying
+subtopics: [pandas_query_filtering, pandas_named_agg, pandas_window_ops, pandas_merge_validation, pandas_pivot_table]
+difficulty: medium
+estimated_minutes: 35
+status: ready
+style: exact_io_contract
+tags: [pandas, query_engine, time_series, merge, pivot_table, autograded, drill_series, multi_part]
+
+# Multi-part autograder — see tasks/008_.../meta.yaml for the pattern.
+# Run all parts:      python tools/check_task.py 019
+# Run just one part:  python tools/check_task.py 019 --part c
+checks:
+  - name: a
+    output_file: part_a.csv
+    key_column: "date,store_id"
+  - name: b
+    output_file: part_b.csv
+    key_column: store_id
+  - name: c
+    output_file: part_c.csv
+    key_column: date
+  - name: d
+    output_file: part_d.csv
+    key_column: order_id
+  - name: e
+    output_file: part_e.csv
+    key_column: store_id

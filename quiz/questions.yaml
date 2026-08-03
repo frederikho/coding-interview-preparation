@@ -463,8 +463,9 @@ questions:
     topic: probability_statistics
     subtopic: combinatorics
     question: >
-      You draw 3 cards without replacement from a standard 52-card deck. What is the easiest way
-      to compute the probability of drawing AT LEAST one ace?
+      You draw 3 cards without replacement from a standard 52-card deck. Which approach lets you
+      compute the probability of drawing AT LEAST one ace WITHOUT separately computing P(exactly
+      1 ace), P(exactly 2 aces), and P(exactly 3 aces)?
     options:
       - Directly sum P(exactly 1 ace) + P(exactly 2 aces) + P(exactly 3 aces)
       - 1 - P(no aces in all 3 draws)
@@ -473,7 +474,7 @@ questions:
     correct: 1
     explanation: >
       "At least one" is a classic cue to use the complement: 1 - P(none). Here, P(no aces in 3
-      draws) = (48/52)*(47/51)*(46/50), so P(at least one ace) = 1 minus that. Directly summing
-      the exactly-1/exactly-2/exactly-3 cases (option A) gives the same answer but requires much
-      more computation — recognizing the complement shortcut is the actual skill being tested,
-      especially under time pressure.
+      draws) = (48/52)*(47/51)*(46/50), so P(at least one ace) = 1 minus that — a single product,
+      with no need to enumerate the exactly-1/exactly-2/exactly-3 cases separately (option A also
+      arrives at the correct probability, it just requires computing and summing all three of
+      those terms).

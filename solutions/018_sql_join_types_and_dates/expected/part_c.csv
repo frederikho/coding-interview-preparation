@@ -1,0 +1,25 @@
+region_id,region_name,quarter
+1,Northeast,2023-Q1
+1,Northeast,2023-Q2
+1,Northeast,2023-Q3
+1,Northeast,2023-Q4
+2,Southeast,2023-Q1
+2,Southeast,2023-Q2
+2,Southeast,2023-Q3
+2,Southeast,2023-Q4
+3,Midwest,2023-Q1
+3,Midwest,2023-Q2
+3,Midwest,2023-Q3
+3,Midwest,2023-Q4
+4,West,2023-Q1
+4,West,2023-Q2
+4,West,2023-Q3
+4,West,2023-Q4
+5,Southwest,2023-Q1
+5,Southwest,2023-Q2
+5,Southwest,2023-Q3
+5,Southwest,2023-Q4
+6,Pacific Northwest,2023-Q1
+6,Pacific Northwest,2023-Q2
+6,Pacific Northwest,2023-Q3
+6,Pacific Northwest,2023-Q4
