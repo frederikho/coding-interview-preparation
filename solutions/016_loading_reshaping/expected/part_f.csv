@@ -1,0 +1,16 @@
+customer_id,name,tier,lifetime_orders
+1,Alex,Gold,10
+2,Bea,Silver,14
+3,Carl,Platinum,24
+4,Dana,Silver,46
+5,Eli,Silver,57
+6,Fay,Bronze,15
+7,Gus,Gold,41
+8,Hana,Gold,25
+9,Ivo,Gold,59
+10,Joy,Bronze,39
+11,Kaz,Platinum,36
+12,Lia,Platinum,2
+13,Moe,Gold,30
+14,Nia,Bronze,19
+15,Oli,Silver,15

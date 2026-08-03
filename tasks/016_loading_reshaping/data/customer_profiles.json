@@ -1,0 +1,92 @@
+[
+  {
+    "customer_id": 1,
+    "name": "Alex",
+    "tier": "Gold",
+    "lifetime_orders": 10
+  },
+  {
+    "customer_id": 2,
+    "name": "Bea",
+    "tier": "Silver",
+    "lifetime_orders": 14
+  },
+  {
+    "customer_id": 3,
+    "name": "Carl",
+    "tier": "Platinum",
+    "lifetime_orders": 24
+  },
+  {
+    "customer_id": 4,
+    "name": "Dana",
+    "tier": "Silver",
+    "lifetime_orders": 46
+  },
+  {
+    "customer_id": 5,
+    "name": "Eli",
+    "tier": "Silver",
+    "lifetime_orders": 57
+  },
+  {
+    "customer_id": 6,
+    "name": "Fay",
+    "tier": "Bronze",
+    "lifetime_orders": 15
+  },
+  {
+    "customer_id": 7,
+    "name": "Gus",
+    "tier": "Gold",
+    "lifetime_orders": 41
+  },
+  {
+    "customer_id": 8,
+    "name": "Hana",
+    "tier": "Gold",
+    "lifetime_orders": 25
+  },
+  {
+    "customer_id": 9,
+    "name": "Ivo",
+    "tier": "Gold",
+    "lifetime_orders": 59
+  },
+  {
+    "customer_id": 10,
+    "name": "Joy",
+    "tier": "Bronze",
+    "lifetime_orders": 39
+  },
+  {
+    "customer_id": 11,
+    "name": "Kaz",
+    "tier": "Platinum",
+    "lifetime_orders": 36
+  },
+  {
+    "customer_id": 12,
+    "name": "Lia",
+    "tier": "Platinum",
+    "lifetime_orders": 2
+  },
+  {
+    "customer_id": 13,
+    "name": "Moe",
+    "tier": "Gold",
+    "lifetime_orders": 30
+  },
+  {
+    "customer_id": 14,
+    "name": "Nia",
+    "tier": "Bronze",
+    "lifetime_orders": 19
+  },
+  {
+    "customer_id": 15,
+    "name": "Oli",
+    "tier": "Silver",
+    "lifetime_orders": 15
+  }
+]
